@@ -1,6 +1,3 @@
-# PygameShader_Documentation
-PygameShader Sphynx documentation
-
 # PygameShader Documentation
 
 This repository contains the source files used to generate the **PygameShader documentation** with [Sphinx](https://www.sphinx-doc.org/).
