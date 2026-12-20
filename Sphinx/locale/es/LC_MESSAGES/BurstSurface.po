@@ -1,0 +1,1185 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2024, Yoann Berenguer
+# This file is distributed under the same license as the PygameShader
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PygameShader \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 14:42+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: es\n"
+"Language-Team: es <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../BurstSurface.rst:2
+msgid "BurstSurface"
+msgstr ""
+
+#: ../BurstSurface.rst:4
+msgid ":mod:`BurstSurface.pyx`"
+msgstr ""
+
+#: ../BurstSurface.rst:12
+msgid ""
+"Extracts an RGB or RGBA image block from a source image and copies it "
+"into a destination buffer formatted for direct use with Pygame."
+msgstr ""
+
+#: ../BurstSurface.rst:14
+msgid ""
+"The source array follows the ``(width, height, channels)`` indexing "
+"convention, while the destination buffer intentionally uses ``(height, "
+"width, channels)``. This corresponds to swapping the first two source "
+"dimensions, allowing the destination buffer to be passed directly to "
+"``pygame.frombuffer()`` without requiring an additional transpose or "
+"copy."
+msgstr ""
+
+#: ../BurstSurface.rst:16
+msgid ""
+"The function copies either three bytes per pixel for RGB data or four "
+"bytes per pixel for RGBA data, preserving the alpha channel when using "
+"the four-channel format."
+msgstr ""
+
+#: ../BurstSurface.rst:18 ../BurstSurface.rst:104 ../BurstSurface.rst:173
+#: ../BurstSurface.rst:247 ../BurstSurface.rst:299 ../BurstSurface.rst:384
+#: ../BurstSurface.rst:444 ../BurstSurface.rst:500 ../BurstSurface.rst:573
+#: ../BurstSurface.rst:641 ../BurstSurface.rst:700
+msgid "**Example Usage:**"
+msgstr ""
+
+#: ../BurstSurface.rst:60 ../BurstSurface.rst:131 ../BurstSurface.rst:204
+#: ../BurstSurface.rst:270 ../BurstSurface.rst:351 ../BurstSurface.rst:411
+#: ../BurstSurface.rst:466 ../BurstSurface.rst:531 ../BurstSurface.rst:604
+#: ../BurstSurface.rst:667 ../BurstSurface.rst:731
+msgid "**Parameters:**"
+msgstr ""
+
+#: ../BurstSurface.rst
+msgid "Parameters"
+msgstr ""
+
+#: ../BurstSurface.rst:62
+msgid ""
+"C-contiguous source image array with shape ``(width, height, channels)``."
+" The channel count must correspond to ``bytesize``."
+msgstr ""
+
+#: ../BurstSurface.rst:63
+msgid "X-coordinate of the source block's starting position."
+msgstr ""
+
+#: ../BurstSurface.rst:64
+msgid "Y-coordinate of the source block's starting position."
+msgstr ""
+
+#: ../BurstSurface.rst:65
+msgid ""
+"Writable destination buffer with shape ``(height, width, channels)``. Its"
+" first two dimensions intentionally use the reversed order of the source "
+"array to support direct use with ``pygame.frombuffer()``."
+msgstr ""
+
+#: ../BurstSurface.rst:66
+msgid ""
+"Number of bytes per pixel. Supported values are ``3`` for 24-bit RGB and "
+"``4`` for 32-bit RGBA."
+msgstr ""
+
+#: ../BurstSurface.rst:68 ../BurstSurface.rst:139 ../BurstSurface.rst:216
+#: ../BurstSurface.rst:276 ../BurstSurface.rst:359 ../BurstSurface.rst:419
+#: ../BurstSurface.rst:472 ../BurstSurface.rst:541 ../BurstSurface.rst:613
+#: ../BurstSurface.rst:674 ../BurstSurface.rst:738
+msgid "**Returns:**"
+msgstr ""
+
+#: ../BurstSurface.rst
+msgid "Return type"
+msgstr ""
+
+#: ../BurstSurface.rst:72
+msgid ""
+"The destination buffer containing the extracted image block in the "
+"``(height, width, channels)`` layout required for direct use with Pygame."
+msgstr ""
+
+#: ../BurstSurface.rst:74 ../BurstSurface.rst:145 ../BurstSurface.rst:222
+msgid "**Raises:**"
+msgstr ""
+
+#: ../BurstSurface.rst
+msgid "Raises"
+msgstr ""
+
+#: ../BurstSurface.rst:76
+msgid ""
+"If ``bytesize`` is not ``3`` or ``4``, if either array has an "
+"incompatible channel count, if ``src_array`` is not C-contiguous, or if "
+"the starting coordinates are outside the corresponding arrays."
+msgstr ""
+
+#: ../BurstSurface.rst:78 ../BurstSurface.rst:150 ../BurstSurface.rst:227
+#: ../BurstSurface.rst:282 ../BurstSurface.rst:365 ../BurstSurface.rst:425
+#: ../BurstSurface.rst:478 ../BurstSurface.rst:547 ../BurstSurface.rst:619
+#: ../BurstSurface.rst:680 ../BurstSurface.rst:744
+msgid "**Notes:**"
+msgstr ""
+
+#: ../BurstSurface.rst:80
+msgid "The source array uses the ``(width, height, channels)`` layout."
+msgstr ""
+
+#: ../BurstSurface.rst:81
+msgid "The destination array must use the ``(height, width, channels)`` layout."
+msgstr ""
+
+#: ../BurstSurface.rst:82
+msgid ""
+"The destination layout is intentional and must not be changed to "
+"``(width, height, channels)``."
+msgstr ""
+
+#: ../BurstSurface.rst:83
+msgid ""
+"The destination buffer can be passed directly to ``pygame.frombuffer()`` "
+"without an additional transpose or copy."
+msgstr ""
+
+#: ../BurstSurface.rst:84
+msgid "For ``bytesize=3``, RGB pixel data is extracted."
+msgstr ""
+
+#: ../BurstSurface.rst:85
+msgid ""
+"For ``bytesize=4``, RGBA pixel data is extracted and the alpha channel is"
+" preserved."
+msgstr ""
+
+#: ../BurstSurface.rst:86
+msgid ""
+"The function writes the extracted data into the supplied destination "
+"buffer."
+msgstr ""
+
+#: ../BurstSurface.rst:90
+msgid ""
+"Decomposes a Pygame surface into equally sized rectangular blocks and "
+"returns them as a list of independent Pygame surfaces."
+msgstr ""
+
+#: ../BurstSurface.rst:92
+msgid ""
+"The source surface is divided into complete blocks according to the "
+"dimensions specified by ``block_size_``. The source width and height must"
+" be exactly divisible by the requested block width and height. Partial "
+"blocks are not generated."
+msgstr ""
+
+#: ../BurstSurface.rst:94
+msgid ""
+"The function supports 24-bit RGB and 32-bit RGBA pixel formats. By "
+"default, image data is processed as RGB. When ``has_alpha=True``, the "
+"source must be a 32-bit surface with ``pygame.SRCALPHA`` enabled, "
+"allowing the per-pixel alpha information to be preserved."
+msgstr ""
+
+#: ../BurstSurface.rst:96
+msgid ""
+"RGB pixel data is obtained through Pygame's ``get_view('3')`` interface. "
+"For alpha-enabled surfaces, the RGB and alpha data are combined using "
+"``compose_rgba()`` to preserve all four channels."
+msgstr ""
+
+#: ../BurstSurface.rst:98
+msgid ""
+"The source pixel data follows Pygame's ``[width, height, channels]`` "
+"memory layout. Each extracted block is stored in a C-contiguous array "
+"using the ``[height, width, channels]`` layout. This intentional "
+"permutation allows the resulting buffer to be passed directly to "
+"``pygame.image.frombuffer()`` without requiring an additional transpose "
+"or copy."
+msgstr ""
+
+#: ../BurstSurface.rst:100
+msgid ""
+"Blocks are extracted in row-major order: rows are processed from top to "
+"bottom, and blocks within each row are processed from left to right."
+msgstr ""
+
+#: ../BurstSurface.rst:102
+msgid ""
+"If ``force_convert=True``, each generated surface is converted to the "
+"current Pygame display format. RGB surfaces use ``convert()``, while "
+"alpha-enabled surfaces use ``convert_alpha()``."
+msgstr ""
+
+#: ../BurstSurface.rst:133
+msgid ""
+"Source ``pygame.Surface`` to decompose. The surface must use a supported "
+"24-bit or 32-bit pixel format."
+msgstr ""
+
+#: ../BurstSurface.rst:134
+msgid ""
+"Block dimensions specified as ``(width, height)``. Both dimensions must "
+"be greater than zero, must not exceed the corresponding source "
+"dimensions, and must exactly divide the source dimensions."
+msgstr ""
+
+#: ../BurstSurface.rst:135
+msgid ""
+"If ``True``, converts each generated surface to the current Pygame "
+"display format. RGB surfaces use ``convert()``, while alpha-enabled "
+"surfaces use ``convert_alpha()``. Conversion can improve rendering "
+"performance. Defaults to ``False``."
+msgstr ""
+
+#: ../BurstSurface.rst:136
+msgid ""
+"If ``True``, requires a 32-bit source surface with ``pygame.SRCALPHA`` "
+"enabled and preserves its per-pixel alpha information in the extracted "
+"blocks. Defaults to ``False``."
+msgstr ""
+
+#: ../BurstSurface.rst:137
+msgid ""
+"If ``True``, displays diagnostic information about the source surface, "
+"pixel format, dimensions, pixel count, block size, and number of "
+"generated blocks. Defaults to ``False``."
+msgstr ""
+
+#: ../BurstSurface.rst:143
+msgid ""
+"A list of Pygame surfaces containing the extracted image blocks. The "
+"returned surfaces use RGB or RGBA pixel data according to the source "
+"format and selected alpha-processing mode."
+msgstr ""
+
+#: ../BurstSurface.rst:147
+msgid ""
+"If ``surface_`` is not a ``pygame.Surface`` or ``block_size_`` is not a "
+"two-element tuple."
+msgstr ""
+
+#: ../BurstSurface.rst:148
+msgid ""
+"If the source surface uses an unsupported pixel format; if alpha "
+"processing is requested for a surface that is not 32-bit with "
+"``pygame.SRCALPHA`` enabled; if a block dimension is zero or exceeds the "
+"corresponding source dimension; if the source dimensions are not exactly "
+"divisible by the block dimensions; if the Pygame display is not "
+"initialized when conversion is requested; or if the source pixels cannot "
+"be exposed as a contiguous array."
+msgstr ""
+
+#: ../BurstSurface.rst:152
+msgid "The source array uses the ``[width, height, channels]`` memory layout."
+msgstr ""
+
+#: ../BurstSurface.rst:153
+msgid "Each destination block uses the ``[height, width, channels]`` layout."
+msgstr ""
+
+#: ../BurstSurface.rst:154
+msgid ""
+"The destination axis permutation produces the C-contiguous memory layout "
+"required by ``pygame.image.frombuffer()``."
+msgstr ""
+
+#: ../BurstSurface.rst:155
+msgid ""
+"The returned list follows row-major extraction order: top to bottom, then"
+" left to right."
+msgstr ""
+
+#: ../BurstSurface.rst:156
+msgid ""
+"When a 32-bit surface does not have ``pygame.SRCALPHA`` enabled, its "
+"fourth byte is not treated as a valid alpha channel. The surface is "
+"converted to 24-bit RGB."
+msgstr ""
+
+#: ../BurstSurface.rst:157
+msgid ""
+"When a valid ``SRCALPHA`` surface is supplied with ``has_alpha=False``, "
+"it is converted to 24-bit RGB and its alpha channel is discarded."
+msgstr ""
+
+#: ../BurstSurface.rst:158
+msgid ""
+"When ``has_alpha=True``, the source must be a 32-bit surface with "
+"``pygame.SRCALPHA`` enabled."
+msgstr ""
+
+#: ../BurstSurface.rst:159
+msgid "Setting ``force_convert=True`` requires an initialized Pygame display."
+msgstr ""
+
+#: ../BurstSurface.rst:165
+msgid ""
+"Creates an explosion or burst animation by decomposing a Pygame surface "
+"into equally sized square blocks and assigning each block an independent "
+"movement direction and velocity."
+msgstr ""
+
+#: ../BurstSurface.rst:167
+msgid ""
+"The source image is divided into square blocks according to "
+"``block_size_``. Each extracted block is converted into a sprite and "
+"positioned relative to the specified origin coordinates ``(x_, y_)``."
+msgstr ""
+
+#: ../BurstSurface.rst:169
+msgid ""
+"Every generated sprite receives a random movement direction and velocity,"
+" together with its original position and animation state. The resulting "
+"sprites are appended to ``vertex_array_``, which can subsequently be used"
+" by the burst and rebuild animation routines."
+msgstr ""
+
+#: ../BurstSurface.rst:171
+msgid ""
+"The ``max_angle_`` parameter controls the maximum angular range used to "
+"generate the random movement directions. The angle is normalized to one "
+"complete revolution before the movement vectors are calculated."
+msgstr ""
+
+#: ../BurstSurface.rst:206
+msgid "Source ``pygame.Surface`` to decompose into square blocks."
+msgstr ""
+
+#: ../BurstSurface.rst:207
+msgid ""
+"Destination list receiving the generated sprite objects. The list is "
+"modified in-place."
+msgstr ""
+
+#: ../BurstSurface.rst:208
+msgid ""
+"Width and height of each square block in pixels. The source surface "
+"dimensions must be exactly divisible by this value. A value of ``1`` "
+"creates one sprite per pixel."
+msgstr ""
+
+#: ../BurstSurface.rst:209
+msgid ""
+"X-coordinate of the top-left position where the source surface is placed."
+" Defaults to ``0``."
+msgstr ""
+
+#: ../BurstSurface.rst:210
+msgid ""
+"Y-coordinate of the top-left position where the source surface is placed."
+" Defaults to ``0``."
+msgstr ""
+
+#: ../BurstSurface.rst:211
+msgid ""
+"Maximum angle in degrees used to determine the random movement direction "
+"of each block. The value is normalized to one complete revolution before "
+"movement vectors are generated. Defaults to ``359``."
+msgstr ""
+
+#: ../BurstSurface.rst:212
+msgid ""
+"If ``True``, forces conversion of the source surface when extracting "
+"individual blocks. Defaults to ``True``."
+msgstr ""
+
+#: ../BurstSurface.rst:213
+msgid ""
+"If ``True``, preserves the alpha channel when extracting blocks from a "
+"32-bit source surface. Defaults to ``False``."
+msgstr ""
+
+#: ../BurstSurface.rst:214
+msgid ""
+"Enables diagnostic output during surface block extraction. Defaults to "
+"``False``."
+msgstr ""
+
+#: ../BurstSurface.rst:220
+msgid ""
+"The function does not return a value. Generated sprite objects are "
+"appended directly to ``vertex_array_``."
+msgstr ""
+
+#: ../BurstSurface.rst:224
+msgid "If ``image_`` is not a ``pygame.Surface``."
+msgstr ""
+
+#: ../BurstSurface.rst:225
+msgid ""
+"If the source surface uses an unsupported pixel format, has invalid "
+"dimensions, ``block_size_`` is invalid, or the surface dimensions are not"
+" exactly divisible by ``block_size_``."
+msgstr ""
+
+#: ../BurstSurface.rst:229
+msgid "The source surface is divided into square blocks."
+msgstr ""
+
+#: ../BurstSurface.rst:230
+msgid ""
+"Each block becomes an individual sprite with its own random movement "
+"direction and velocity."
+msgstr ""
+
+#: ../BurstSurface.rst:231
+msgid ""
+"Sprite positions are calculated relative to the supplied origin "
+"coordinates ``(x_, y_)``."
+msgstr ""
+
+#: ../BurstSurface.rst:232
+msgid ""
+"The original position and animation state of each sprite are initialized "
+"for subsequent burst and rebuild operations."
+msgstr ""
+
+#: ../BurstSurface.rst:233
+msgid ""
+"The generated sprites are appended to the existing ``vertex_array_`` "
+"list; the list is not described as being cleared or replaced."
+msgstr ""
+
+#: ../BurstSurface.rst:234
+msgid "A ``block_size_`` of ``1`` generates one sprite for every source pixel."
+msgstr ""
+
+#: ../BurstSurface.rst:235
+msgid ""
+"The source dimensions must be exactly divisible by ``block_size_``; "
+"partial blocks are not supported."
+msgstr ""
+
+#: ../BurstSurface.rst:241
+msgid ""
+"Displays an explosion or burst effect by rendering the individual sprites"
+" contained in ``vertex_array_`` onto the specified Pygame surface."
+msgstr ""
+
+#: ../BurstSurface.rst:243
+msgid ""
+"The function iterates through the sprite list and draws each sprite onto "
+"``screen_`` at its respective position. This allows the individual image "
+"fragments or pixels generated by a burst effect to be displayed as part "
+"of an animation."
+msgstr ""
+
+#: ../BurstSurface.rst:245
+msgid ""
+"The ``blend_`` parameter specifies the blending mode applied during "
+"rendering. A value of ``0`` selects normal rendering without additional "
+"blending, while non-zero values may enable additive or other blending "
+"effects, depending on the implementation."
+msgstr ""
+
+#: ../BurstSurface.rst:272
+msgid ""
+"Destination ``pygame.Surface`` on which the explosion or burst effect is "
+"rendered."
+msgstr ""
+
+#: ../BurstSurface.rst:273
+msgid ""
+"List of sprite objects representing the subsurfaces, image fragments, or "
+"pixels generated during the explosion effect. Each sprite is rendered "
+"onto the destination surface."
+msgstr ""
+
+#: ../BurstSurface.rst:274
+msgid ""
+"Blending mode applied when drawing the sprites. Defaults to ``0`` (normal"
+" rendering without additional blending). Non-zero values may specify "
+"additive or other blending modes, depending on the implementation."
+msgstr ""
+
+#: ../BurstSurface.rst:280
+msgid ""
+"The function does not return a value. It renders the sprites from "
+"``vertex_array_`` directly onto ``screen_``."
+msgstr ""
+
+#: ../BurstSurface.rst:284
+msgid ""
+"The function iterates through the supplied sprite list and renders its "
+"elements onto the destination surface."
+msgstr ""
+
+#: ../BurstSurface.rst:285
+msgid "Sprite positions determine where the individual image fragments are drawn."
+msgstr ""
+
+#: ../BurstSurface.rst:286 ../BurstSurface.rst:482
+msgid "The ``blend_`` parameter controls the blending mode used during rendering."
+msgstr ""
+
+#: ../BurstSurface.rst:287
+msgid "The destination surface is modified directly by the rendering operation."
+msgstr ""
+
+#: ../BurstSurface.rst:293
+msgid ""
+"Rebuilds and renders an explosion animation by moving the generated "
+"sprites back toward their original positions."
+msgstr ""
+
+#: ../BurstSurface.rst:295
+msgid ""
+"The rebuilding phase begins when ``current_frame_`` exceeds "
+"``start_frame_``. Each sprite reverses its movement vector once and then "
+"moves toward its original position. The movement stops when the sprite is"
+" sufficiently close to its initial position."
+msgstr ""
+
+#: ../BurstSurface.rst:297
+msgid ""
+"During the rebuilding process, each sprite is updated and rendered "
+"directly onto the destination Pygame surface. The optional ``blend_`` "
+"parameter specifies the blending mode used when drawing the sprites."
+msgstr ""
+
+#: ../BurstSurface.rst:353
+msgid "Destination ``pygame.Surface`` on which the sprites are rendered."
+msgstr ""
+
+#: ../BurstSurface.rst:354
+msgid ""
+"Current animation frame used to control the progression of the rebuild "
+"effect."
+msgstr ""
+
+#: ../BurstSurface.rst:355
+msgid ""
+"Frame at which the rebuilding phase begins. Rebuilding starts when "
+"``current_frame_`` exceeds this value."
+msgstr ""
+
+#: ../BurstSurface.rst:356
+msgid ""
+"List containing the sprites that make up the explosion. Each sprite is "
+"updated and rendered in place."
+msgstr ""
+
+#: ../BurstSurface.rst:357
+msgid ""
+"Pygame blending mode used when rendering the sprites. Defaults to ``0``, "
+"which performs a normal blit without an additional blending mode."
+msgstr ""
+
+#: ../BurstSurface.rst:363
+msgid ""
+"The function updates the sprites in ``sprite_array_`` and renders them "
+"directly onto ``screen_``. It does not return a value."
+msgstr ""
+
+#: ../BurstSurface.rst:367
+msgid "The rebuilding phase starts when ``current_frame_ > start_frame_``."
+msgstr ""
+
+#: ../BurstSurface.rst:368
+msgid ""
+"Each sprite reverses its movement vector once during the rebuilding "
+"process."
+msgstr ""
+
+#: ../BurstSurface.rst:369
+msgid ""
+"Sprites move toward their original positions and stop when sufficiently "
+"close."
+msgstr ""
+
+#: ../BurstSurface.rst:370
+msgid "The sprite objects are updated in place; the list is not replaced."
+msgstr ""
+
+#: ../BurstSurface.rst:371
+msgid ""
+"The ``blend_`` parameter controls the Pygame blending mode used for "
+"rendering."
+msgstr ""
+
+#: ../BurstSurface.rst:372
+msgid ""
+"The function is intended to operate on sprite objects generated by the "
+"burst effect."
+msgstr ""
+
+#: ../BurstSurface.rst:378
+msgid ""
+"Processes a Pygame sprite group and prepares its contents for an "
+"explosion or burst effect."
+msgstr ""
+
+#: ../BurstSurface.rst:380
+msgid ""
+"The function takes a ``pygame.sprite.Group`` and distributes its sprites "
+"or extracted image elements across the region defined by ``screenrect``. "
+"The ``n_`` parameter controls the number of elements to generate for the "
+"effect."
+msgstr ""
+
+#: ../BurstSurface.rst:382
+msgid ""
+"Optional automatic configuration is available through ``auto_n_``, which "
+"determines the number of elements to process based on the sprite group's "
+"size. The ``warn_`` parameter enables warnings when certain processing "
+"conditions are encountered, such as a sprite group that may be too large "
+"to process efficiently."
+msgstr ""
+
+#: ../BurstSurface.rst:413
+msgid ""
+"Number of elements to burst into memory. Controls how many parts are "
+"generated for the explosion effect."
+msgstr ""
+
+#: ../BurstSurface.rst:414
+msgid ""
+"Pygame sprite group (``pygame.sprite.Group``) containing the sprites to "
+"be processed."
+msgstr ""
+
+#: ../BurstSurface.rst:415
+msgid ""
+"``pygame.Rect`` defining the screen region in which the explosion effect "
+"is distributed."
+msgstr ""
+
+#: ../BurstSurface.rst:416
+msgid ""
+"If ``True``, enables warnings when certain processing conditions are "
+"encountered, such as a sprite group that may be too large to process "
+"efficiently. Defaults to ``False``."
+msgstr ""
+
+#: ../BurstSurface.rst:417
+msgid ""
+"If ``True``, automatically determines the number of elements to process "
+"based on the size of the sprite group. Defaults to ``False``."
+msgstr ""
+
+#: ../BurstSurface.rst:423
+msgid ""
+"The function prepares and stores the burst-effect data in memory. It does"
+" not return a value."
+msgstr ""
+
+#: ../BurstSurface.rst:427
+msgid "The function processes the sprites contained in ``sg_``."
+msgstr ""
+
+#: ../BurstSurface.rst:428
+msgid ""
+"The ``screenrect`` parameter defines the region used to position or "
+"distribute the generated elements."
+msgstr ""
+
+#: ../BurstSurface.rst:429
+msgid ""
+"The ``n_`` parameter controls the number of elements generated for the "
+"burst effect."
+msgstr ""
+
+#: ../BurstSurface.rst:430
+msgid ""
+"Setting ``auto_n_=True`` enables automatic element-count configuration "
+"based on the sprite group's size."
+msgstr ""
+
+#: ../BurstSurface.rst:431
+msgid "Setting ``warn_=True`` enables processing warnings."
+msgstr ""
+
+#: ../BurstSurface.rst:432
+msgid ""
+"The generated data is intended for subsequent use by the explosion-effect"
+" rendering routines."
+msgstr ""
+
+#: ../BurstSurface.rst:438
+msgid ""
+"Reconstructs and renders an image or visual effect from previously stored"
+" memory data."
+msgstr ""
+
+#: ../BurstSurface.rst:440
+msgid ""
+"The function processes the vertex data contained in ``vertex_array_`` and"
+" renders the stored image fragments, sprite blocks, or other visual "
+"elements onto the specified Pygame surface."
+msgstr ""
+
+#: ../BurstSurface.rst:442
+msgid ""
+"The ``blend_`` parameter controls the blending mode used during "
+"rendering. A value of ``0`` selects normal rendering without additional "
+"blending, while other values may enable alternative blending effects, "
+"depending on the implementation."
+msgstr ""
+
+#: ../BurstSurface.rst:468
+msgid ""
+"Destination surface or screen on which the reconstructed image is "
+"rendered. Typically a ``pygame.Surface`` representing the display window."
+msgstr ""
+
+#: ../BurstSurface.rst:469
+msgid ""
+"List containing the stored vertex data, such as pixels, sprite blocks, or"
+" fragmented image elements used to reconstruct the visual output."
+msgstr ""
+
+#: ../BurstSurface.rst:470
+msgid ""
+"Blending mode applied when rendering the image. A value of ``0`` selects "
+"normal rendering without additional blending. Other values may select "
+"alternative blending effects, depending on the implementation. Defaults "
+"to ``0``."
+msgstr ""
+
+#: ../BurstSurface.rst:476
+msgid ""
+"The function renders the reconstructed image directly onto ``screen_`` "
+"and does not return a value."
+msgstr ""
+
+#: ../BurstSurface.rst:480
+msgid ""
+"The function uses previously stored data from ``vertex_array_`` to "
+"reconstruct the visual output."
+msgstr ""
+
+#: ../BurstSurface.rst:481
+msgid ""
+"The destination surface is modified by rendering the stored image "
+"elements."
+msgstr ""
+
+#: ../BurstSurface.rst:483
+msgid "A value of ``0`` selects normal rendering without additional blending."
+msgstr ""
+
+#: ../BurstSurface.rst:484
+msgid ""
+"The function is intended for reconstructing visual effects or images that"
+" have previously been fragmented or stored in memory."
+msgstr ""
+
+#: ../BurstSurface.rst:490
+msgid ""
+"Creates an explosion or burst effect by decomposing a Pygame surface into"
+" equally sized square blocks and generating SDL2 texture-backed sprites "
+"with random projection directions and velocities."
+msgstr ""
+
+#: ../BurstSurface.rst:492
+msgid ""
+"The source image is divided into square blocks according to "
+"``block_size_``. Each extracted block is converted into an SDL2 texture-"
+"backed sprite and positioned at its original location relative to the "
+"specified coordinates ``(x_, y_)``."
+msgstr ""
+
+#: ../BurstSurface.rst:494
+msgid ""
+"Each generated sprite receives a random projection angle and velocity. "
+"The resulting sprites are added to ``group_`` for subsequent animation "
+"and rendering through the SDL2 rendering context."
+msgstr ""
+
+#: ../BurstSurface.rst:496
+msgid ""
+"Unlike the standard Pygame surface-based burst implementation, this "
+"function uses SDL2 textures and the supplied SDL2 rendering context to "
+"create and render the individual image blocks."
+msgstr ""
+
+#: ../BurstSurface.rst:498
+msgid "A ``block_size_`` of ``1`` produces individual pixel-sized blocks."
+msgstr ""
+
+#: ../BurstSurface.rst:533
+msgid ""
+"SDL2 rendering context used to create the texture-backed sprites from the"
+" extracted surface blocks."
+msgstr ""
+
+#: ../BurstSurface.rst:534
+msgid ""
+"Source ``pygame.Surface`` containing the image to decompose into square "
+"blocks."
+msgstr ""
+
+#: ../BurstSurface.rst:535
+msgid ""
+"``pygame.sprite.Group`` receiving the generated SDL2 texture-backed "
+"sprites."
+msgstr ""
+
+#: ../BurstSurface.rst:536
+msgid ""
+"Width and height of each square block in pixels. Must be a positive power"
+" of two. The source surface width and height must both be evenly "
+"divisible by this value."
+msgstr ""
+
+#: ../BurstSurface.rst:537
+msgid ""
+"X-coordinate of the top-left corner of the original surface in the SDL2 "
+"rendering coordinate system."
+msgstr ""
+
+#: ../BurstSurface.rst:538
+msgid ""
+"Y-coordinate of the top-left corner of the original surface in the SDL2 "
+"rendering coordinate system."
+msgstr ""
+
+#: ../BurstSurface.rst:539
+msgid ""
+"Maximum projection angle in degrees. Each block receives a random angle "
+"between ``0`` and ``max_angle_``. The value is normalized to the range "
+"``[0, 359]``. Defaults to ``359``."
+msgstr ""
+
+#: ../BurstSurface.rst:545
+msgid ""
+"The function does not return a value. Generated texture-backed sprites "
+"are added directly to ``group_``."
+msgstr ""
+
+#: ../BurstSurface.rst:549
+msgid "The source surface is decomposed into equally sized square blocks."
+msgstr ""
+
+#: ../BurstSurface.rst:550
+msgid "Each block becomes an SDL2 texture-backed sprite."
+msgstr ""
+
+#: ../BurstSurface.rst:551
+msgid ""
+"Sprite positions are initialized relative to the original surface "
+"coordinates ``(x_, y_)``."
+msgstr ""
+
+#: ../BurstSurface.rst:552
+msgid "Each sprite receives a random projection angle and velocity."
+msgstr ""
+
+#: ../BurstSurface.rst:553
+msgid "The generated sprites are added to the supplied ``group_``."
+msgstr ""
+
+#: ../BurstSurface.rst:554
+msgid "The supplied ``render_`` object is used as the SDL2 rendering context."
+msgstr ""
+
+#: ../BurstSurface.rst:555
+msgid "``block_size_`` must be a positive power of two."
+msgstr ""
+
+#: ../BurstSurface.rst:556
+msgid ""
+"The source surface dimensions must be evenly divisible by "
+"``block_size_``; partial blocks are not supported."
+msgstr ""
+
+#: ../BurstSurface.rst:557
+msgid "A block size of ``1`` generates one sprite per source pixel."
+msgstr ""
+
+#: ../BurstSurface.rst:563
+msgid ""
+"Rebuilds an exploded image by moving its SDL2 texture-backed sprites "
+"toward their original positions and rendering them through an SDL2 "
+"rendering context."
+msgstr ""
+
+#: ../BurstSurface.rst:565
+msgid ""
+"This function is the public wrapper for the C-level implementation "
+"``rff_experimental_c``, which handles the sprite animation and rendering "
+"operations."
+msgstr ""
+
+#: ../BurstSurface.rst:567
+msgid ""
+"Each sprite in ``group_`` represents a block or pixel from the original "
+"exploded image. When ``current_frame_`` exceeds ``start_frame``, the "
+"sprite movement vectors are reversed, causing the fragments to travel "
+"back toward their original positions."
+msgstr ""
+
+#: ../BurstSurface.rst:569
+msgid ""
+"Sprites are submitted to the SDL2 renderer only when their rectangles are"
+" contained within ``screenrect_``. When a sprite reaches its original "
+"position, its movement is stopped and its original coordinates are "
+"restored."
+msgstr ""
+
+#: ../BurstSurface.rst:571
+msgid "The function modifies sprite positions and animation states in place."
+msgstr ""
+
+#: ../BurstSurface.rst:606
+msgid ""
+"SDL2 rendering context used to submit the texture-backed sprite images. "
+"The context must provide the ``blit`` operation required by the rendering"
+" system."
+msgstr ""
+
+#: ../BurstSurface.rst:607
+msgid ""
+"``pygame.Rect`` defining the visible screen boundaries. Sprites whose "
+"rectangles are outside this area are not submitted to the SDL2 renderer."
+msgstr ""
+
+#: ../BurstSurface.rst:608
+msgid ""
+"Current animation frame number. The rebuilding phase is activated when "
+"this value exceeds ``start_frame``."
+msgstr ""
+
+#: ../BurstSurface.rst:609
+msgid "Frame number that triggers the rebuilding phase. Must not be zero."
+msgstr ""
+
+#: ../BurstSurface.rst:610
+msgid ""
+"``pygame.sprite.Group`` containing the exploded sprites. Each sprite is "
+"expected to provide the ``image``, ``rect``, ``org``, ``vector``, "
+"``stop``, and ``rebuild_state`` attributes."
+msgstr ""
+
+#: ../BurstSurface.rst:611
+msgid ""
+"SDL2/Pygame blending mode passed to the rendering operation through "
+"``special_flags``. Defaults to ``0``, corresponding to normal blending."
+msgstr ""
+
+#: ../BurstSurface.rst:617
+msgid ""
+"The function does not return a value. Sprite positions and animation "
+"states are modified in place, and visible sprite textures are submitted "
+"to the SDL2 renderer."
+msgstr ""
+
+#: ../BurstSurface.rst:621
+msgid ""
+"This function delegates its animation and rendering operations to the "
+"C-level implementation ``rff_experimental_c``."
+msgstr ""
+
+#: ../BurstSurface.rst:622
+msgid ""
+"The rebuilding phase begins only when ``current_frame_`` exceeds "
+"``start_frame``."
+msgstr ""
+
+#: ../BurstSurface.rst:623
+msgid "Each sprite's movement vector is reversed during the rebuilding phase."
+msgstr ""
+
+#: ../BurstSurface.rst:624
+msgid ""
+"Sprites are submitted to the renderer only when their rectangles are "
+"contained within ``screenrect_``."
+msgstr ""
+
+#: ../BurstSurface.rst:625
+msgid ""
+"When a sprite reaches its original position, its movement is stopped and "
+"its original coordinates are restored."
+msgstr ""
+
+#: ../BurstSurface.rst:626
+msgid ""
+"The sprite group must contain sprites with the attributes required by the"
+" rebuilding implementation."
+msgstr ""
+
+#: ../BurstSurface.rst:627
+msgid ""
+"Rendering uses the SDL2 texture-based path rather than direct rendering "
+"onto a standard Pygame display surface."
+msgstr ""
+
+#: ../BurstSurface.rst:633
+msgid ""
+"Rebuilds an exploded image by processing sprites representing individual "
+"pixels or pixel blocks, including fragments located outside the screen "
+"boundaries."
+msgstr ""
+
+#: ../BurstSurface.rst:635
+msgid ""
+"This function is a public wrapper around the C-level implementation "
+"``rfm_experimental_c``, which performs the core rebuilding operations."
+msgstr ""
+
+#: ../BurstSurface.rst:637
+msgid ""
+"The function processes the sprites contained in ``group_`` and renders "
+"them onto the supplied surface. The screen rectangle is used to determine"
+" whether sprites are within the visible display area. Sprite data and the"
+" rendering surface are modified during execution."
+msgstr ""
+
+#: ../BurstSurface.rst:639
+msgid ""
+"The ``blend_`` parameter specifies the blending mode used when rendering "
+"the sprites."
+msgstr ""
+
+#: ../BurstSurface.rst:669
+msgid ""
+"``pygame.Rect`` defining the screen or display boundaries. Used to check "
+"sprite positions relative to the visible area."
+msgstr ""
+
+#: ../BurstSurface.rst:670
+msgid ""
+"``pygame.Surface`` onto which the sprites are rendered. Typically the "
+"game display or another rendering surface."
+msgstr ""
+
+#: ../BurstSurface.rst:671
+msgid ""
+"``pygame.sprite.Group`` containing the sprites representing the pixels or"
+" image blocks used to rebuild the image."
+msgstr ""
+
+#: ../BurstSurface.rst:672
+msgid ""
+"Blending mode applied when rendering the sprites. Controls how sprite "
+"colors are combined with the existing surface colors. Defaults to ``0``."
+msgstr ""
+
+#: ../BurstSurface.rst:678
+msgid ""
+"The function does not return a value. It modifies the rendering surface "
+"and the sprite group in place."
+msgstr ""
+
+#: ../BurstSurface.rst:682
+msgid "The core rebuilding operations are delegated to ``rfm_experimental_c``."
+msgstr ""
+
+#: ../BurstSurface.rst:683
+msgid ""
+"The sprite group contains the pixels or pixel blocks used to reconstruct "
+"the image."
+msgstr ""
+
+#: ../BurstSurface.rst:684
+msgid ""
+"The screen rectangle defines the display boundaries used during sprite "
+"processing."
+msgstr ""
+
+#: ../BurstSurface.rst:685
+msgid ""
+"The rendering surface and sprite group may both be modified by the "
+"operation."
+msgstr ""
+
+#: ../BurstSurface.rst:686
+msgid ""
+"The ``blend_`` parameter controls the blending mode used for sprite "
+"rendering."
+msgstr ""
+
+#: ../BurstSurface.rst:692
+msgid ""
+"Efficiently reconstructs a Pygame surface by blitting the images of "
+"individual sprites from a sprite group onto the destination surface."
+msgstr ""
+
+#: ../BurstSurface.rst:694
+msgid ""
+"The function processes the sprites contained in ``group_`` and draws each"
+" sprite image onto ``surface_`` using the position specified by its "
+"``rect`` attribute. The operation is performed in place, directly "
+"modifying the destination surface without creating a new surface."
+msgstr ""
+
+#: ../BurstSurface.rst:696
+msgid ""
+"The actual reconstruction is delegated to the optimized C-level "
+"implementation ``build_surface_inplace_fast_c`` for improved execution "
+"performance."
+msgstr ""
+
+#: ../BurstSurface.rst:698
+msgid ""
+"The ``block_width`` and ``block_height`` parameters specify the "
+"dimensions of the blocks used by the reconstruction process."
+msgstr ""
+
+#: ../BurstSurface.rst:733
+msgid ""
+"Destination ``pygame.Surface`` onto which the sprite images are blitted. "
+"The surface is modified directly."
+msgstr ""
+
+#: ../BurstSurface.rst:734
+msgid ""
+"``pygame.sprite.Group`` containing the sprites used to reconstruct the "
+"surface. Each sprite's position is obtained from its ``rect`` attribute."
+msgstr ""
+
+#: ../BurstSurface.rst:735
+msgid ""
+"Width of the blocks used during surface reconstruction. May affect the "
+"tiling logic and processing performance."
+msgstr ""
+
+#: ../BurstSurface.rst:736
+msgid ""
+"Height of the blocks used during surface reconstruction. May affect the "
+"tiling logic and processing performance."
+msgstr ""
+
+#: ../BurstSurface.rst:742
+msgid ""
+"The function does not return a value. The destination surface is "
+"reconstructed directly in place."
+msgstr ""
+
+#: ../BurstSurface.rst:746
+msgid ""
+"The reconstruction is performed by the optimized C-level function "
+"``build_surface_inplace_fast_c``."
+msgstr ""
+
+#: ../BurstSurface.rst:747
+msgid ""
+"Each sprite image is blitted onto the destination surface at the position"
+" specified by its ``rect`` attribute."
+msgstr ""
+
+#: ../BurstSurface.rst:748
+msgid ""
+"The original destination surface is modified; no replacement surface is "
+"returned."
+msgstr ""
+
+#: ../BurstSurface.rst:749
+msgid ""
+"``block_width`` and ``block_height`` define the block dimensions used by "
+"the reconstruction process."
+msgstr ""
+

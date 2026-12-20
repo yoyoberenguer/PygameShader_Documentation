@@ -1,0 +1,390 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2024, Yoann Berenguer
+# This file is distributed under the same license as the PygameShader
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PygameShader \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 14:42+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: es\n"
+"Language-Team: es <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../index.rst:4
+msgid "Welcome to PygameShader's documentation!"
+msgstr ""
+
+#: ../index.rst:9
+msgid "1. Project"
+msgstr ""
+
+#: ../index.rst:11
+msgid ""
+"**PygameShader** is a high-performance extension to the Pygame library, "
+"developed using Python and Cython. It provides a comprehensive collection"
+" of advanced visual effects and image-processing functions designed to "
+"enhance Pygame surfaces, sprites, and textures."
+msgstr ""
+
+#: ../index.rst:15
+msgid ""
+"PygameShader is suitable for a wide range of multimedia applications, "
+"including **2D indie games, arcade games, interactive visual "
+"applications, and real-time image processing**. It can also be used to "
+"manipulate images and game textures during loading or at runtime, as well"
+" as process live video streams and camera feeds."
+msgstr ""
+
+#: ../index.rst:20
+msgid ""
+"By combining Python's flexibility with Cython's execution speed, "
+"PygameShader makes advanced graphical effects and real-time image "
+"manipulation accessible to Pygame developers."
+msgstr ""
+
+#: ../index.rst:23
+msgid "**Features**"
+msgstr ""
+
+#: ../index.rst:25
+msgid ""
+"**Shader Effects** – Enhance your game's visuals with advanced shading "
+"techniques."
+msgstr ""
+
+#: ../index.rst:26
+msgid ""
+"**Real-time Rendering** – Apply effects to the entire game display at "
+"high frame rates."
+msgstr ""
+
+#: ../index.rst:27
+msgid ""
+"**Optimized for Speed** – Efficient **Cython** implementation ensures "
+"smooth performance."
+msgstr ""
+
+#: ../index.rst:28
+msgid ""
+"**Sprite & Surface Customization** – Modify textures and surfaces "
+"dynamically."
+msgstr ""
+
+#: ../index.rst:30
+msgid ""
+"PygameShader provides powerful tools to **improve the visual appeal** of "
+"your game, whether by enhancing sprite textures or applying full-screen "
+"visual effects."
+msgstr ""
+
+#: ../index.rst:34
+msgid "2. GPU Shaders"
+msgstr ""
+
+#: ../index.rst:36
+msgid ""
+"Some scripts have been ported to the **GPU** using **CuPy** and **CUDA "
+"raw kernels**, allowing them to run on **NVIDIA graphics cards (Compute "
+"Capability 3.0 or higher)**."
+msgstr ""
+
+#: ../index.rst:40
+msgid "These shaders are compatible **only with NVIDIA chipsets**."
+msgstr ""
+
+#: ../index.rst:42
+msgid "**Requirements**"
+msgstr ""
+
+#: ../index.rst:44
+msgid "To use GPU shaders, you must have:"
+msgstr ""
+
+#: ../index.rst:46
+msgid "The **CuPy** library installed."
+msgstr ""
+
+#: ../index.rst:47
+msgid "The **CUDA Toolkit** installed."
+msgstr ""
+
+#: ../index.rst:49
+msgid ""
+"For installation instructions, see the `CuPy installation guide "
+"<https://docs.cupy.dev/en/stable/install.html>`_."
+msgstr ""
+
+#: ../index.rst:51
+msgid "**Experimental Status & Performance Considerations**"
+msgstr ""
+
+#: ../index.rst:53
+msgid ""
+"The **GPU shaders are experimental** and may be **limited by PCI Express "
+"bandwidth**, especially for **real-time rendering**."
+msgstr ""
+
+#: ../index.rst:56
+msgid ""
+"For an example of real-time GPU rendering of a ``pygame.Surface``, check "
+"out:"
+msgstr ""
+
+#: ../index.rst:62
+msgid "**Comparison: GLSL vs. CUDA**"
+msgstr ""
+
+#: ../index.rst:64
+msgid ""
+"While **GLSL** outperforms CuPy/CUDA in raw graphics performance, CUDA "
+"excels at **accelerating general-purpose parallel computations** "
+"originally designed for **CPU architectures** (Python & Cython)."
+msgstr ""
+
+#: ../index.rst:69
+msgid "Feature"
+msgstr ""
+
+#: ../index.rst:70
+msgid "GLSL (Shading Language)"
+msgstr ""
+
+#: ../index.rst:71
+msgid "CUDA"
+msgstr ""
+
+#: ../index.rst:72
+msgid "**Primary Use**"
+msgstr ""
+
+#: ../index.rst:73
+msgid "Graphics Rendering"
+msgstr ""
+
+#: ../index.rst:74
+msgid "Compute Shaders"
+msgstr ""
+
+#: ../index.rst:75
+msgid "**Compilation**"
+msgstr ""
+
+#: ../index.rst:76
+msgid "Shader Code"
+msgstr ""
+
+#: ../index.rst:77
+msgid "PTX (NVIDIA Assembly)"
+msgstr ""
+
+#: ../index.rst:78
+msgid "**Flexibility**"
+msgstr ""
+
+#: ../index.rst:79
+msgid "Requires Graphics API"
+msgstr ""
+
+#: ../index.rst:80
+msgid "Independent Execution"
+msgstr ""
+
+#: ../index.rst:82
+msgid ""
+"For further insights, check this `GPU programming guide <https"
+"://carpentries-incubator.github.io/lesson-gpu-"
+"programming/aio/index.html>`_."
+msgstr ""
+
+#: ../index.rst:84
+msgid "**Usage in Python**"
+msgstr ""
+
+#: ../index.rst:86
+msgid "To import GPU shaders:"
+msgstr ""
+
+#: ../index.rst:92
+msgid "**Demo**"
+msgstr ""
+
+#: ../index.rst:94
+msgid "To run demos from the ``Demo`` directory (Press ``ESC`` to quit):"
+msgstr ""
+
+#: ../index.rst:96
+msgid "**CPU Shader Demos**"
+msgstr ""
+
+#: ../index.rst:104
+msgid "**GPU Shader Demos (Requires CuPy & CUDA)**"
+msgstr ""
+
+#: ../index.rst:112
+msgid ""
+"**Easy integration with various library such as Pillow, OpenCV, Scikit-"
+"image**"
+msgstr ""
+
+#: ../index.rst:115
+msgid "**Pygame**"
+msgstr ""
+
+#: ../index.rst:127
+msgid "**Pillow**"
+msgstr ""
+
+#: ../index.rst:151
+msgid "**OpenCV**"
+msgstr ""
+
+#: ../index.rst:170
+msgid "**Scikit-image**"
+msgstr ""
+
+#: ../index.rst:196
+msgid "3. Installation"
+msgstr ""
+
+#: ../index.rst:198
+msgid "**Install via pip**"
+msgstr ""
+
+#: ../index.rst:200
+msgid ""
+"Check the latest version: `PygameShader on PyPI "
+"<https://pypi.org/project/PygameShader/>`_"
+msgstr ""
+
+#: ../index.rst:206
+msgid "**Supported Python Versions:** ``3.6 - 3.15``"
+msgstr ""
+
+#: ../index.rst:212
+msgid "Platform"
+msgstr ""
+
+#: ../index.rst:213
+msgid "Supported architectures"
+msgstr ""
+
+#: ../index.rst:214 ../index.rst:242
+msgid "Windows"
+msgstr ""
+
+#: ../index.rst:215 ../index.rst:217 ../index.rst:219
+msgid "``x86``, ``x86_64``"
+msgstr ""
+
+#: ../index.rst:216 ../index.rst:231
+msgid "Linux"
+msgstr ""
+
+#: ../index.rst:218
+msgid "macOS"
+msgstr ""
+
+#: ../index.rst:221
+msgid "Check installed version:"
+msgstr ""
+
+#: ../index.rst:228
+msgid "**Install from Source**"
+msgstr ""
+
+#: ../index.rst:251
+msgid "Building Cython & C Code"
+msgstr ""
+
+#: ../index.rst:253
+msgid "**When Should You Compile Cython Code?**"
+msgstr ""
+
+#: ../index.rst:255
+msgid ""
+"If you modify any ``.pyx`` or ``.pxd`` files (e.g., ``shader.pyx``, "
+"``shader.pxd``, ``__init__.pxd``), recompile using:"
+msgstr ""
+
+#: ../index.rst:262
+msgid "For a specific Python version, use:"
+msgstr ""
+
+#: ../index.rst:268
+msgid "If compilation fails, ensure:"
+msgstr ""
+
+#: ../index.rst:270
+msgid "**Cython & a C-compiler** (MSVC, MinGW, GCC) are installed."
+msgstr ""
+
+#: ../index.rst:271
+msgid "**Python development headers** are available."
+msgstr ""
+
+#: ../index.rst:273
+msgid ""
+"For Windows users, refer to this guide: `VC++ Compiler Setup "
+"<https://devblogs.microsoft.com/python/unable-to-find-vcvarsall-bat/>`_."
+msgstr ""
+
+#: ../index.rst:277
+msgid "4. OpenMP"
+msgstr ""
+
+#: ../index.rst:279
+msgid ""
+"By default, PygameShader is built with **multi-processing support "
+"(OpenMP)**."
+msgstr ""
+
+#: ../index.rst:281
+msgid "To **disable OpenMP**, update ``config.py``:"
+msgstr ""
+
+#: ../index.rst:289
+msgid "Then rebuild:"
+msgstr ""
+
+#: ../index.rst:298
+msgid "5. Credits"
+msgstr ""
+
+#: ../index.rst:300
+msgid "**Author:** Yoann Berenguer"
+msgstr ""
+
+#: ../index.rst:303
+msgid "6. Dependencies"
+msgstr ""
+
+#: ../index.rst:313
+msgid "pygame-ce for python version > 13.0"
+msgstr ""
+
+#: ../index.rst:316
+msgid "7. License"
+msgstr ""
+
+#: ../index.rst:318
+msgid "**GNU General Public License Version 3 (GPLv3)**"
+msgstr ""
+
+#: ../index.rst:328
+msgid "8. Running Tests"
+msgstr ""
+
+#: ../index.rst:339
+msgid "9. Libraries"
+msgstr ""
+

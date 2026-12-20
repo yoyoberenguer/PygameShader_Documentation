@@ -1,0 +1,165 @@
+/*!* Function names *!*/
+/*.sig-name {*/
+/*    color: #2980b9 !important;*/
+/*    font-weight: bold;*/
+/*}*/
+
+/*!* Function parameters *!*/
+/*.sig-param {*/
+/*    color: #e67e22 !important;*/
+/*    font-weight: bold;*/
+/*}*/
+
+/* Main documentation text */
+body {
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Python code blocks */
+pre, code {
+    font-family: Consolas, monospace;
+}
+
+
+/* Function names */
+.sig-name {
+    color: #2980b9 !important;
+    font-weight: bold;
+    font-size: 1.2em !important;
+}
+
+/* Function parameters */
+.sig-param {
+    color: #e67e22 !important;
+    font-weight: bold;
+    font-size: 1.1em !important;
+}
+
+
+/* Parameter names inside signatures */
+.sig-param .n {
+    color: #e67e22 !important;
+}
+
+/* Default parameter values */
+.sig-default {
+    color: #27ae60 !important;
+}
+
+/* Return annotations and type hints */
+.sig-return,
+.sig-return-typehint {
+    color: #8e44ad !important;
+    font-weight: bold;
+}
+
+/* Class names */
+.sig-class,
+.sig-prename {
+    color: #16a085 !important;
+    font-weight: bold;
+    font-size: 1.2em !important;
+}
+
+/* Module names */
+.sig-name.descname {
+    color: #2980b9 !important;
+}
+
+/* Code block container */
+div.highlight {
+    border-radius: 7px;
+    border: 1px solid #dce3e8;
+    margin: 12px 0 20px 0;
+}
+
+/* Code block background */
+div.highlight pre {
+    padding: 14px;
+    background-color: #eef3f7;
+    line-height: 1.5;
+    font-size: 0.9em;
+}
+
+/* Inline code */
+code.literal {
+    background-color: #eef3f7;
+    color: #c0392b;
+    border-radius: 3px;
+    padding: 2px 5px;
+}
+
+/* Notes */
+.admonition.note {
+    border-left: 4px solid #3498db;
+}
+
+/* Warnings */
+.admonition.warning {
+    border-left: 4px solid #e67e22;
+}
+
+/* Important information */
+.admonition.important {
+    border-left: 4px solid #c0392b;
+}
+
+/* Admonition titles */
+.admonition-title {
+    font-weight: bold;
+}
+
+/* Main headings */
+h1 {
+    color: #2c3e50;
+    border-bottom: 2px solid #2980b9;
+    padding-bottom: 8px;
+}
+
+/* Section headings */
+h2 {
+    color: #2980b9;
+    border-bottom: 1px solid #dce3e8;
+    padding-bottom: 5px;
+}
+
+/* Subsection headings */
+h3 {
+    color: #34495e;
+}
+
+
+/* Field list headings */
+dl.field-list > dt {
+    color: #2980b9;
+    font-weight: bold;
+
+}
+
+/* Field list descriptions */
+dl.field-list > dd {
+    margin-bottom: 8px;
+}
+
+/* Parameter names */
+.field-name {
+    color: #e67e22;
+    font-weight: bold;
+}
+
+/* Inline literal types */
+.sig-paren,
+code {
+    color: #c0392b;
+}
+
+/* Reduce documentation section heading sizes */
+dl.py dt strong,
+dl.py dd strong {
+    font-size: 0.85em;
+}

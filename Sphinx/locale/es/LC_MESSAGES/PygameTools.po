@@ -1,0 +1,1982 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2024, Yoann Berenguer
+# This file is distributed under the same license as the PygameShader
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PygameShader \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 14:42+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: es\n"
+"Language-Team: es <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../PygameTools.rst:2
+msgid "PygameTools"
+msgstr ""
+
+#: ../PygameTools.rst:4
+msgid ":mod:`PygameTools.pyx`"
+msgstr ""
+
+#: ../PygameTools.rst:12
+msgid "Determines whether a Pygame surface has contiguous pixel memory."
+msgstr ""
+
+#: ../PygameTools.rst:14
+msgid ""
+"A surface is considered contiguous when its pixel rows are stored "
+"consecutively in memory without padding between rows. This is verified by"
+" checking whether the surface pitch (row size in bytes) exactly matches "
+"the expected row size calculated from its width and bytes per pixel:"
+msgstr ""
+
+#: ../PygameTools.rst:20
+msgid ""
+"The actual memory-layout check is performed by the Cython function "
+"``is_contiguous_c()``."
+msgstr ""
+
+#: ../PygameTools.rst:22 ../PygameTools.rst:78 ../PygameTools.rst:132
+#: ../PygameTools.rst:200 ../PygameTools.rst:270 ../PygameTools.rst:336
+#: ../PygameTools.rst:421 ../PygameTools.rst:487 ../PygameTools.rst:560
+#: ../PygameTools.rst:636 ../PygameTools.rst:707 ../PygameTools.rst:771
+#: ../PygameTools.rst:869 ../PygameTools.rst:966 ../PygameTools.rst:1041
+#: ../PygameTools.rst:1110 ../PygameTools.rst:1177 ../PygameTools.rst:1242
+#: ../PygameTools.rst:1305
+msgid "**Example Usage:**"
+msgstr ""
+
+#: ../PygameTools.rst:41 ../PygameTools.rst:95 ../PygameTools.rst:164
+#: ../PygameTools.rst:228 ../PygameTools.rst:294 ../PygameTools.rst:374
+#: ../PygameTools.rst:453 ../PygameTools.rst:517 ../PygameTools.rst:590
+#: ../PygameTools.rst:667 ../PygameTools.rst:734 ../PygameTools.rst:816
+#: ../PygameTools.rst:908 ../PygameTools.rst:994 ../PygameTools.rst:1068
+#: ../PygameTools.rst:1131 ../PygameTools.rst:1204 ../PygameTools.rst:1262
+#: ../PygameTools.rst:1341
+msgid "**Parameters:**"
+msgstr ""
+
+#: ../PygameTools.rst
+msgid "Parameters"
+msgstr ""
+
+#: ../PygameTools.rst:43
+msgid "Pygame surface whose pixel memory layout is to be checked."
+msgstr ""
+
+#: ../PygameTools.rst:44
+msgid ""
+"If ``True``, displays the surface memory information used by the "
+"contiguity check. Defaults to ``False``."
+msgstr ""
+
+#: ../PygameTools.rst:46 ../PygameTools.rst:99 ../PygameTools.rst:171
+#: ../PygameTools.rst:238 ../PygameTools.rst:300 ../PygameTools.rst:380
+#: ../PygameTools.rst:458 ../PygameTools.rst:524 ../PygameTools.rst:598
+#: ../PygameTools.rst:674 ../PygameTools.rst:738 ../PygameTools.rst:824
+#: ../PygameTools.rst:915 ../PygameTools.rst:1000 ../PygameTools.rst:1074
+#: ../PygameTools.rst:1137 ../PygameTools.rst:1210 ../PygameTools.rst:1266
+#: ../PygameTools.rst:1345
+msgid "**Returns:**"
+msgstr ""
+
+#: ../PygameTools.rst
+msgid "Return type"
+msgstr ""
+
+#: ../PygameTools.rst:50
+msgid ""
+"Returns ``True`` if the surface pixel memory is contiguous, otherwise "
+"returns ``False``."
+msgstr ""
+
+#: ../PygameTools.rst:52 ../PygameTools.rst:105 ../PygameTools.rst:177
+#: ../PygameTools.rst:244 ../PygameTools.rst:306 ../PygameTools.rst:386
+#: ../PygameTools.rst:530 ../PygameTools.rst:604 ../PygameTools.rst:680
+#: ../PygameTools.rst:830 ../PygameTools.rst:921 ../PygameTools.rst:1006
+#: ../PygameTools.rst:1080 ../PygameTools.rst:1143 ../PygameTools.rst:1216
+#: ../PygameTools.rst:1277 ../PygameTools.rst:1362
+msgid "**Raises:**"
+msgstr ""
+
+#: ../PygameTools.rst
+msgid "Raises"
+msgstr ""
+
+#: ../PygameTools.rst:54
+msgid "If ``surface`` is not a ``pygame.Surface``."
+msgstr ""
+
+#: ../PygameTools.rst:56 ../PygameTools.rst:111 ../PygameTools.rst:183
+#: ../PygameTools.rst:251 ../PygameTools.rst:311 ../PygameTools.rst:392
+#: ../PygameTools.rst:464 ../PygameTools.rst:536 ../PygameTools.rst:610
+#: ../PygameTools.rst:686 ../PygameTools.rst:744 ../PygameTools.rst:838
+#: ../PygameTools.rst:929 ../PygameTools.rst:1016 ../PygameTools.rst:1086
+#: ../PygameTools.rst:1150 ../PygameTools.rst:1222 ../PygameTools.rst:1283
+#: ../PygameTools.rst:1370
+msgid "**Notes:**"
+msgstr ""
+
+#: ../PygameTools.rst:58
+msgid ""
+"Contiguous pixel memory means that each row follows the previous row "
+"without additional padding."
+msgstr ""
+
+#: ../PygameTools.rst:59
+msgid "The expected row size is calculated as ``width * bytes_per_pixel``."
+msgstr ""
+
+#: ../PygameTools.rst:60
+msgid ""
+"The underlying memory-layout validation is performed by "
+"``is_contiguous_c()``."
+msgstr ""
+
+#: ../PygameTools.rst:61
+msgid ""
+"Contiguous memory layout can be useful when working with low-level pixel "
+"operations and buffer-based image processing."
+msgstr ""
+
+#: ../PygameTools.rst:70
+msgid ""
+"Removes the alpha channel from a 32-bit RGBA/BGRA image, converting a "
+"four-channel ``uint8`` image into a three-channel ``uint8`` image."
+msgstr ""
+
+#: ../PygameTools.rst:72
+msgid ""
+"The function copies the first three channels of every pixel into a newly "
+"allocated NumPy array and discards the fourth channel (alpha)."
+msgstr ""
+
+#: ../PygameTools.rst:74
+msgid ""
+"The input buffer is expected to use the ``(w, h, 4)`` layout, where the "
+"last dimension contains the four pixel components. The output array uses "
+"the ``(h, w, 3)`` layout and is allocated as a C-contiguous NumPy array."
+msgstr ""
+
+#: ../PygameTools.rst:76
+msgid ""
+"The actual pixel conversion is performed by ``remove_alpha_c()``, which "
+"operates directly on typed Cython memoryviews to minimize Python "
+"overhead."
+msgstr ""
+
+#: ../PygameTools.rst:97
+msgid ""
+"A three-dimensional, uint8-compatible buffer containing an RGBA or BGRA "
+"image with shape ``(w, h, 4)``. The fourth channel is discarded."
+msgstr ""
+
+#: ../PygameTools.rst:103
+msgid ""
+"A newly allocated, C-contiguous ``uint8`` NumPy array containing the "
+"first three channels of the input image, with shape ``(h, w, 3)``."
+msgstr ""
+
+#: ../PygameTools.rst:107
+msgid ""
+"If ``rgba`` cannot be converted to a three-dimensional ``uint8`` "
+"memoryview."
+msgstr ""
+
+#: ../PygameTools.rst:108
+msgid "If the input image does not contain exactly four channels."
+msgstr ""
+
+#: ../PygameTools.rst:109
+msgid "If the input buffer is empty."
+msgstr ""
+
+#: ../PygameTools.rst:113
+msgid "Supports four-channel RGBA and BGRA image buffers."
+msgstr ""
+
+#: ../PygameTools.rst:114
+msgid "The first three channels are copied without changing their order."
+msgstr ""
+
+#: ../PygameTools.rst:115
+msgid "The fourth channel (alpha) is discarded."
+msgstr ""
+
+#: ../PygameTools.rst:116
+msgid ""
+"The conversion is not zero-copy because the three-channel destination "
+"requires a newly allocated buffer."
+msgstr ""
+
+#: ../PygameTools.rst:117
+msgid "The output is C-contiguous and uses the ``(h, w, 3)`` layout."
+msgstr ""
+
+#: ../PygameTools.rst:118
+msgid ""
+"The low-level conversion is performed by ``remove_alpha_c()`` using typed"
+" Cython memoryviews."
+msgstr ""
+
+#: ../PygameTools.rst:124
+msgid ""
+"Resizes a three-dimensional RGB or RGBA image array using nearest-"
+"neighbor interpolation."
+msgstr ""
+
+#: ../PygameTools.rst:126
+msgid ""
+"The input array is expected to use the ``(w, h, 3)`` layout for RGB data "
+"or ``(w, h, 4)`` for RGBA data. The function generates a resized image "
+"with the requested dimensions and returns a C-contiguous NumPy array "
+"using the ``(h2, w2, bytesize)`` layout."
+msgstr ""
+
+#: ../PygameTools.rst:128
+msgid ""
+"When the input is obtained from Pygame's ``pixels3d()`` or ``array3d()``,"
+" only the RGB color components are available. These functions do not "
+"expose the surface alpha channel, so transparent Pygame surfaces still "
+"provide a three-channel array with shape ``(w, h, 3)``. In this case, "
+"only RGB data is resized."
+msgstr ""
+
+#: ../PygameTools.rst:130
+msgid ""
+"For four-channel input, the array is treated as RGBA data. The fourth "
+"channel is copied to the output only when ``has_alpha`` is set to "
+"``True``."
+msgstr ""
+
+#: ../PygameTools.rst:166
+msgid ""
+"Three-dimensional ``uint8`` array containing RGB or RGBA image data. "
+"Expected layout is ``(w, h, 3)`` or ``(w, h, 4)``."
+msgstr ""
+
+#: ../PygameTools.rst:167 ../PygameTools.rst:233
+msgid "Width of the resized output image in pixels."
+msgstr ""
+
+#: ../PygameTools.rst:168 ../PygameTools.rst:234
+msgid "Height of the resized output image in pixels."
+msgstr ""
+
+#: ../PygameTools.rst:169
+msgid ""
+"If ``True``, copies the fourth channel for RGBA input. Has no effect when"
+" the input contains only three channels. Defaults to ``False``."
+msgstr ""
+
+#: ../PygameTools.rst:175
+msgid ""
+"A C-contiguous ``uint8`` NumPy array with shape ``(h2, w2, bytesize)``, "
+"where ``bytesize`` is the number of input channels (3 or 4)."
+msgstr ""
+
+#: ../PygameTools.rst:179
+msgid ""
+"If the input cannot be interpreted as a compatible three-dimensional "
+"``uint8`` array."
+msgstr ""
+
+#: ../PygameTools.rst:180
+msgid "If the input does not contain exactly 3 or 4 channels."
+msgstr ""
+
+#: ../PygameTools.rst:181
+msgid "If any image dimension is less than 1."
+msgstr ""
+
+#: ../PygameTools.rst:185 ../PygameTools.rst:253
+msgid "Uses nearest-neighbor interpolation."
+msgstr ""
+
+#: ../PygameTools.rst:186
+msgid "Input arrays use the ``(width, height, channels)`` layout."
+msgstr ""
+
+#: ../PygameTools.rst:187
+msgid "Output arrays use the ``(height, width, channels)`` layout."
+msgstr ""
+
+#: ../PygameTools.rst:188
+msgid ""
+"Pygame's ``pixels3d()`` and ``array3d()`` expose RGB data only; they do "
+"not provide the surface alpha channel."
+msgstr ""
+
+#: ../PygameTools.rst:189
+msgid ""
+"For four-channel RGBA input, the alpha channel is copied only when "
+"``has_alpha=True``."
+msgstr ""
+
+#: ../PygameTools.rst:190
+msgid "The output array is C-contiguous."
+msgstr ""
+
+#: ../PygameTools.rst:196
+msgid ""
+"Resizes a packed RGB or RGBA image stored in a one-dimensional contiguous"
+" ``uint8`` buffer using nearest-neighbor interpolation."
+msgstr ""
+
+#: ../PygameTools.rst:198
+msgid ""
+"This public wrapper validates the input buffer, pixel format, image "
+"dimensions, and required buffer size before invoking the optimized Cython"
+" kernel ``resize1d_c``. The kernel performs the actual pixel resizing and"
+" returns a newly allocated buffer containing the resized image."
+msgstr ""
+
+#: ../PygameTools.rst:230
+msgid ""
+"Contiguous one-dimensional ``uint8`` buffer containing the packed source "
+"image pixels."
+msgstr ""
+
+#: ../PygameTools.rst:231
+msgid "Width of the source image in pixels."
+msgstr ""
+
+#: ../PygameTools.rst:232
+msgid "Height of the source image in pixels."
+msgstr ""
+
+#: ../PygameTools.rst:235
+msgid "Number of bytes per pixel. Must be ``3`` for RGB or ``4`` for RGBA."
+msgstr ""
+
+#: ../PygameTools.rst:236
+msgid ""
+"Indicates whether the image contains an alpha channel. Passed to the "
+"internal resize kernel; ``bytesize`` determines the actual number of "
+"bytes copied per pixel. Defaults to ``False``."
+msgstr ""
+
+#: ../PygameTools.rst:242
+msgid ""
+"A newly allocated contiguous one-dimensional ``uint8`` buffer containing "
+"the resized RGB or RGBA image. Its required size is ``w2 * h2 * "
+"bytesize`` bytes."
+msgstr ""
+
+#: ../PygameTools.rst:246
+msgid ""
+"If the input cannot be interpreted as a compatible contiguous one-"
+"dimensional ``uint8`` buffer."
+msgstr ""
+
+#: ../PygameTools.rst:247 ../PygameTools.rst:533
+msgid "If ``bytesize`` is neither ``3`` nor ``4``."
+msgstr ""
+
+#: ../PygameTools.rst:248
+msgid "If any source or output image dimension is less than ``1``."
+msgstr ""
+
+#: ../PygameTools.rst:249
+msgid ""
+"If the input buffer is too small for the specified source dimensions and "
+"pixel format."
+msgstr ""
+
+#: ../PygameTools.rst:254
+msgid "The input buffer must contain packed RGB or RGBA pixel data."
+msgstr ""
+
+#: ../PygameTools.rst:255
+msgid "The output buffer is newly allocated and contiguous."
+msgstr ""
+
+#: ../PygameTools.rst:256
+msgid ""
+"``has_alpha`` is forwarded to the internal kernel; the pixel size is "
+"determined by ``bytesize``."
+msgstr ""
+
+#: ../PygameTools.rst:262
+msgid ""
+"Combines an RGB image array with a separate alpha channel to produce an "
+"RGBA array."
+msgstr ""
+
+#: ../PygameTools.rst:264
+msgid ""
+"This Python-facing wrapper validates the input arrays and allocates the "
+"destination RGBA buffer before delegating pixel composition to the "
+"optimized Cython kernel ``compose_rgba_c``."
+msgstr ""
+
+#: ../PygameTools.rst:266
+msgid ""
+"The input arrays must have matching spatial dimensions. The RGB array "
+"must have the shape ``(w, h, 3)``, while the alpha array must have the "
+"shape ``(w, h)``. The resulting RGBA array contains the three RGB "
+"components from the source image and the corresponding alpha value from "
+"the alpha array."
+msgstr ""
+
+#: ../PygameTools.rst:268
+msgid ""
+"By default, ``transpose=True`` swaps the spatial dimensions of the "
+"output, producing an array with shape ``(h, w, 4)``. Set it to ``False`` "
+"to preserve the input spatial layout and return ``(w, h, 4)``."
+msgstr ""
+
+#: ../PygameTools.rst:296
+msgid ""
+"Three-dimensional ``uint8`` array-like object containing RGB pixel data. "
+"Expected shape is ``(w, h, 3)``, with exactly three components per pixel "
+"in RGB order."
+msgstr ""
+
+#: ../PygameTools.rst:297
+msgid ""
+"Two-dimensional ``uint8`` array-like object containing the alpha channel."
+" Expected shape is ``(w, h)`` and must match the spatial dimensions of "
+"``rgb``."
+msgstr ""
+
+#: ../PygameTools.rst:298
+msgid ""
+"Controls the spatial layout of the output. If ``True`` (default), returns"
+" an array with shape ``(h, w, 4)``. If ``False``, preserves the input "
+"spatial layout and returns ``(w, h, 4)``."
+msgstr ""
+
+#: ../PygameTools.rst:304
+msgid ""
+"An RGBA memoryview containing the RGB components from ``rgb`` and the "
+"corresponding alpha component from ``alpha``. The output shape is ``(h, "
+"w, 4)`` when ``transpose=True`` or ``(w, h, 4)`` when "
+"``transpose=False``."
+msgstr ""
+
+#: ../PygameTools.rst:308
+msgid ""
+"If ``rgb`` or ``alpha`` cannot be converted to the required unsigned-"
+"character Cython memoryview."
+msgstr ""
+
+#: ../PygameTools.rst:309
+msgid "If the spatial dimensions of ``rgb`` and ``alpha`` do not match."
+msgstr ""
+
+#: ../PygameTools.rst:313
+msgid ""
+"Pixel composition is performed by the optimized Cython kernel "
+"``compose_rgba_c``."
+msgstr ""
+
+#: ../PygameTools.rst:314
+msgid ""
+"The destination RGBA buffer is allocated once and populated directly by "
+"the kernel."
+msgstr ""
+
+#: ../PygameTools.rst:315
+msgid "No intermediate RGB or alpha buffer is created."
+msgstr ""
+
+#: ../PygameTools.rst:316
+msgid ""
+"The RGB source does not need to be contiguous because the kernel accesses"
+" it using memoryview strides."
+msgstr ""
+
+#: ../PygameTools.rst:317
+msgid "The destination RGBA array has a contiguous last dimension."
+msgstr ""
+
+#: ../PygameTools.rst:318
+msgid ""
+"The returned memoryview can be passed to graphics APIs that accept an "
+"RGBA byte buffer."
+msgstr ""
+
+#: ../PygameTools.rst:324
+msgid ""
+"Converts a two-dimensional grayscale or alpha array into an RGB buffer "
+"suitable for creating a Pygame surface."
+msgstr ""
+
+#: ../PygameTools.rst:326
+msgid ""
+"Each input value is replicated across the three RGB channels, producing a"
+" grayscale image. When ``invert=True``, each value is inverted using "
+"``255 - value`` before being written to the output buffer."
+msgstr ""
+
+#: ../PygameTools.rst:328
+msgid ""
+"The input array uses the ``(w, h)`` layout, where the first axis "
+"represents the horizontal coordinate and the second represents the "
+"vertical coordinate. The output buffer uses the ``(h, w, 3)`` layout, "
+"with pixels arranged in C-contiguous rows:"
+msgstr ""
+
+#: ../PygameTools.rst:334
+msgid ""
+"The function can allocate its own output buffer or reuse a compatible "
+"preallocated buffer supplied through ``tmp_array``."
+msgstr ""
+
+#: ../PygameTools.rst:376
+msgid ""
+"Two-dimensional ``uint8``-compatible buffer containing grayscale or alpha"
+" values. Expected shape is ``(w, h)``, with values in the range ``0`` to "
+"``255``."
+msgstr ""
+
+#: ../PygameTools.rst:377
+msgid ""
+"Optional preallocated output buffer. Must be a three-dimensional "
+"``uint8``-compatible array with shape ``(h, w, 3)`` and C-contiguous "
+"storage. Reusing this buffer can avoid repeated output allocations in "
+"rendering loops. Defaults to ``None``."
+msgstr ""
+
+#: ../PygameTools.rst:378
+msgid ""
+"If ``True``, inverts each input value using ``255 - value`` before "
+"replicating it across the RGB channels. Defaults to ``False``."
+msgstr ""
+
+#: ../PygameTools.rst:384
+msgid ""
+"An RGB buffer created using ``pygame.image.frombuffer()`` with dimensions"
+" ``(w, h)`` and the ``RGB`` pixel format. The underlying output array has"
+" shape ``(h, w, 3)`` and C-contiguous storage."
+msgstr ""
+
+#: ../PygameTools.rst:388
+msgid ""
+"If ``alpha`` cannot be converted to a two-dimensional ``uint8`` "
+"memoryview."
+msgstr ""
+
+#: ../PygameTools.rst:389
+msgid "If ``tmp_array`` cannot be converted to a suitable memoryview."
+msgstr ""
+
+#: ../PygameTools.rst:390
+msgid ""
+"If the output buffer dimensions do not match the dimensions required by "
+"the input array."
+msgstr ""
+
+#: ../PygameTools.rst:394
+msgid ""
+"The input and output use different axis orders: ``alpha[i, j]`` is "
+"written to ``output[j, i, :]``."
+msgstr ""
+
+#: ../PygameTools.rst:395
+msgid "The output layout is ``(height, width, RGB)``."
+msgstr ""
+
+#: ../PygameTools.rst:396
+msgid "Each grayscale value is copied to all three RGB channels."
+msgstr ""
+
+#: ../PygameTools.rst:397
+msgid ""
+"The implementation uses ``prange`` to parallelize row processing and "
+"``memset()`` to write identical values to the RGB channels."
+msgstr ""
+
+#: ../PygameTools.rst:398
+msgid ""
+"Supplying ``tmp_array`` allows the output buffer to be reused, which is "
+"useful in repeated rendering operations."
+msgstr ""
+
+#: ../PygameTools.rst:399
+msgid "Typical applications include:"
+msgstr ""
+
+#: ../PygameTools.rst:401
+msgid "Visualizing alpha and mask buffers."
+msgstr ""
+
+#: ../PygameTools.rst:402
+msgid "Converting grayscale masks into RGB surfaces."
+msgstr ""
+
+#: ../PygameTools.rst:403
+msgid "Generating texture overlays."
+msgstr ""
+
+#: ../PygameTools.rst:404
+msgid "Previewing transparency regions."
+msgstr ""
+
+#: ../PygameTools.rst:405
+msgid "Preparing image data for rendering pipelines."
+msgstr ""
+
+#: ../PygameTools.rst:406
+msgid "Creating and visualizing binary or grayscale masks."
+msgstr ""
+
+#: ../PygameTools.rst:413
+msgid ""
+"Flattens a three-dimensional ``uint8`` RGB image array into a one-"
+"dimensional C-contiguous buffer."
+msgstr ""
+
+#: ../PygameTools.rst:415
+msgid ""
+"The input array must have the shape ``(height, width, channels)`` and use"
+" the ``uint8`` data type. The function processes the image in H x W x C "
+"order, preserving the original pixel and channel sequence."
+msgstr ""
+
+#: ../PygameTools.rst:417
+msgid ""
+"The destination buffer can either be allocated internally or supplied "
+"through ``buffer``. Providing a preallocated buffer avoids allocating a "
+"new destination buffer and is useful when repeatedly processing image "
+"data."
+msgstr ""
+
+#: ../PygameTools.rst:419
+msgid ""
+"If the input array is not C-contiguous, ``numpy.ascontiguousarray()`` is "
+"used to create a contiguous representation before processing. This "
+"introduces additional memory allocation and copying overhead. For optimal"
+" performance, provide an already C-contiguous input array."
+msgstr ""
+
+#: ../PygameTools.rst:455
+msgid ""
+"Three-dimensional ``uint8`` NumPy array containing image data with shape "
+"``(height, width, channels)``. For optimal performance, the array should "
+"be C-contiguous. Non-contiguous arrays are automatically converted into a"
+" contiguous representation before processing."
+msgstr ""
+
+#: ../PygameTools.rst:456
+msgid ""
+"Optional preallocated one-dimensional C-contiguous ``uint8`` buffer. Its "
+"capacity must be at least ``height * width * channels`` bytes. Supplying "
+"this buffer avoids allocating a new destination buffer."
+msgstr ""
+
+#: ../PygameTools.rst:462
+msgid ""
+"A one-dimensional C-contiguous ``uint8`` NumPy array containing the "
+"flattened image data. The returned array shares the memory of the "
+"destination buffer and does not require an additional copy."
+msgstr ""
+
+#: ../PygameTools.rst:466
+msgid "The input layout is ``(height, width, channels)``."
+msgstr ""
+
+#: ../PygameTools.rst:467
+msgid ""
+"Pixels are flattened in H x W x C order, using the following indexing "
+"relationship:"
+msgstr ""
+
+#: ../PygameTools.rst:473
+msgid ""
+"An already C-contiguous input avoids the additional conversion performed "
+"by ``numpy.ascontiguousarray()``."
+msgstr ""
+
+#: ../PygameTools.rst:474
+msgid ""
+"Reusing a preallocated destination buffer can reduce memory allocations "
+"in repeated image-processing operations."
+msgstr ""
+
+#: ../PygameTools.rst:475
+msgid "The returned array shares the destination buffer's memory."
+msgstr ""
+
+#: ../PygameTools.rst:481
+msgid ""
+"Reconstructs a three-dimensional image array from a one-dimensional "
+"contiguous image buffer."
+msgstr ""
+
+#: ../PygameTools.rst:483
+msgid ""
+"The input buffer is interpreted as an image using the ``(height, width, "
+"bytesize)`` layout, with pixel data stored in row-major H x W x C order. "
+"Each row contains ``width * bytesize`` consecutive bytes."
+msgstr ""
+
+#: ../PygameTools.rst:485
+msgid ""
+"The function allocates a C-contiguous three-dimensional NumPy array and "
+"reconstructs the image by copying complete rows from the input buffer "
+"using ``memcpy()``. This avoids element-wise copying and provides an "
+"efficient way to convert packed image data back into a three-dimensional "
+"array."
+msgstr ""
+
+#: ../PygameTools.rst:519
+msgid ""
+"One-dimensional C-contiguous buffer containing the packed image data. Its"
+" size must be exactly ``height * width * bytesize`` bytes."
+msgstr ""
+
+#: ../PygameTools.rst:520
+msgid "Number of pixels per image row. Must be at least ``1``."
+msgstr ""
+
+#: ../PygameTools.rst:521
+msgid "Number of rows in the image. Must be at least ``1``."
+msgstr ""
+
+#: ../PygameTools.rst:522
+msgid ""
+"Number of bytes per pixel. Supported values are ``3`` for RGB and ``4`` "
+"for RGBA."
+msgstr ""
+
+#: ../PygameTools.rst:528
+msgid ""
+"A C-contiguous three-dimensional ``uint8`` array with shape ``(height, "
+"width, bytesize)`` containing the reconstructed image data."
+msgstr ""
+
+#: ../PygameTools.rst:532 ../PygameTools.rst:606
+msgid "If ``width`` or ``height`` is less than ``1``."
+msgstr ""
+
+#: ../PygameTools.rst:534
+msgid ""
+"If the input buffer size does not exactly match ``height * width * "
+"bytesize``."
+msgstr ""
+
+#: ../PygameTools.rst:538
+msgid ""
+"The input buffer must be contiguous, as required by the ``[::1]`` "
+"memoryview declaration."
+msgstr ""
+
+#: ../PygameTools.rst:539
+msgid "The output array is always C-contiguous."
+msgstr ""
+
+#: ../PygameTools.rst:540
+msgid "Each image row is copied using a single ``memcpy()`` operation."
+msgstr ""
+
+#: ../PygameTools.rst:541
+msgid "The copy operation runs without the GIL."
+msgstr ""
+
+#: ../PygameTools.rst:542
+msgid "Rows are processed independently using ``prange``."
+msgstr ""
+
+#: ../PygameTools.rst:543
+msgid "Supports both RGB and RGBA image data."
+msgstr ""
+
+#: ../PygameTools.rst:550
+msgid "Transposes a flat, interleaved image buffer stored in row-major order."
+msgstr ""
+
+#: ../PygameTools.rst:552
+msgid ""
+"The input image has dimensions ``height x width``. The function "
+"rearranges its pixels so that the output dimensions become ``width x "
+"height``, without changing the number of pixels or bytes per pixel."
+msgstr ""
+
+#: ../PygameTools.rst:554
+msgid ""
+"Each pixel retains its original component sequence. For example, an RGB "
+"pixel remains RGB after transposition; only its spatial position changes."
+msgstr ""
+
+#: ../PygameTools.rst:556
+msgid ""
+"The operation is delegated to the optimized Cython kernel "
+"``transpose_image_buffer_c()``, which performs the transpose without the "
+"GIL and uses parallel execution."
+msgstr ""
+
+#: ../PygameTools.rst:558
+msgid ""
+"Both input and output buffers must be preallocated by the caller and "
+"contain exactly ``width * height * bytesize`` bytes."
+msgstr ""
+
+#: ../PygameTools.rst:592
+msgid "Number of columns in the input image. Must be at least ``1``."
+msgstr ""
+
+#: ../PygameTools.rst:593
+msgid "Number of rows in the input image. Must be at least ``1``."
+msgstr ""
+
+#: ../PygameTools.rst:594
+msgid ""
+"Number of bytes per pixel. For example, ``3`` for RGB/BGR or ``4`` for "
+"RGBA/BGRA."
+msgstr ""
+
+#: ../PygameTools.rst:595
+msgid ""
+"One-dimensional C-contiguous input buffer containing the interleaved "
+"image data in row-major order. Its size must be exactly ``width * height "
+"* bytesize`` bytes."
+msgstr ""
+
+#: ../PygameTools.rst:596
+msgid ""
+"One-dimensional C-contiguous destination buffer for the transposed image."
+" Its size must be exactly ``width * height * bytesize`` bytes."
+msgstr ""
+
+#: ../PygameTools.rst:602
+msgid ""
+"The function returns ``None``. The transposed image data is written "
+"directly into the caller-provided ``t_buffer``."
+msgstr ""
+
+#: ../PygameTools.rst:607
+msgid ""
+"If ``c_buffer`` does not contain exactly ``width * height * bytesize`` "
+"bytes."
+msgstr ""
+
+#: ../PygameTools.rst:608
+msgid ""
+"If ``t_buffer`` does not contain exactly ``width * height * bytesize`` "
+"bytes."
+msgstr ""
+
+#: ../PygameTools.rst:612
+msgid "Both buffers must be one-dimensional and C-contiguous."
+msgstr ""
+
+#: ../PygameTools.rst:613
+msgid ""
+"The typed memoryviews enforce the ``unsigned char`` element type and "
+"contiguous storage."
+msgstr ""
+
+#: ../PygameTools.rst:614
+msgid "The input and output buffers must be allocated by the caller."
+msgstr ""
+
+#: ../PygameTools.rst:615
+msgid "The total buffer size remains unchanged after transposition."
+msgstr ""
+
+#: ../PygameTools.rst:616
+msgid "The actual transpose is performed by ``transpose_image_buffer_c()``."
+msgstr ""
+
+#: ../PygameTools.rst:617
+msgid ""
+"The low-level routine operates without the GIL and uses parallel "
+"execution."
+msgstr ""
+
+#: ../PygameTools.rst:624
+msgid ""
+"Transposes a BGRA image stored in a one-dimensional contiguous byte "
+"buffer."
+msgstr ""
+
+#: ../PygameTools.rst:626
+msgid ""
+"The function interprets ``src_buffer`` as an image with dimensions "
+"``(height, width)`` and four interleaved components per pixel. It "
+"exchanges the spatial dimensions while keeping the four BGRA components "
+"together."
+msgstr ""
+
+#: ../PygameTools.rst:628
+msgid "The operation is equivalent to:"
+msgstr ""
+
+#: ../PygameTools.rst:634
+msgid ""
+"The BGRA channel order is preserved. Only the pixel row and column "
+"coordinates are exchanged. The transpose is performed directly between "
+"the input and output buffers without allocating an intermediate three-"
+"dimensional NumPy array."
+msgstr ""
+
+#: ../PygameTools.rst:669
+msgid "Width of the input image in pixels. Must be greater than ``0``."
+msgstr ""
+
+#: ../PygameTools.rst:670
+msgid "Height of the input image in pixels. Must be greater than ``0``."
+msgstr ""
+
+#: ../PygameTools.rst:671
+msgid ""
+"One-dimensional contiguous input buffer containing BGRA pixel data in "
+"row-major order. Its size must be exactly ``width * height * 4`` bytes."
+msgstr ""
+
+#: ../PygameTools.rst:672
+msgid ""
+"One-dimensional contiguous writable destination buffer for the transposed"
+" BGRA data. Its size must be exactly ``width * height * 4`` bytes."
+msgstr ""
+
+#: ../PygameTools.rst:678
+msgid ""
+"A one-dimensional NumPy ``uint8`` array containing the transposed BGRA "
+"pixel data. The returned array has ``width * height * 4`` elements."
+msgstr ""
+
+#: ../PygameTools.rst:682
+msgid "If ``width`` or ``height`` is less than or equal to ``0``."
+msgstr ""
+
+#: ../PygameTools.rst:683
+msgid ""
+"If ``src_buffer`` does not contain exactly ``width * height * 4`` "
+"elements."
+msgstr ""
+
+#: ../PygameTools.rst:684
+msgid ""
+"If ``dst_buffer`` does not contain exactly ``width * height * 4`` "
+"elements."
+msgstr ""
+
+#: ../PygameTools.rst:688
+msgid "The input and output buffers must be one-dimensional and contiguous."
+msgstr ""
+
+#: ../PygameTools.rst:689
+msgid "Each pixel consists of four consecutive bytes in ``[B, G, R, A]`` order."
+msgstr ""
+
+#: ../PygameTools.rst:690
+msgid ""
+"The four BGRA components are copied together, preserving their original "
+"channel order."
+msgstr ""
+
+#: ../PygameTools.rst:691
+msgid ""
+"The transpose operates directly on the flat buffers without creating an "
+"intermediate three-dimensional array."
+msgstr ""
+
+#: ../PygameTools.rst:692
+msgid "OpenMP ``prange`` parallelizes processing across image rows."
+msgstr ""
+
+#: ../PygameTools.rst:693
+msgid ""
+"Each parallel iteration writes to a distinct destination region, avoiding"
+" write conflicts."
+msgstr ""
+
+#: ../PygameTools.rst:694
+msgid "The implementation uses ``memcpy`` to copy each complete BGRA pixel."
+msgstr ""
+
+#: ../PygameTools.rst:701
+msgid "Converts a two-dimensional alpha mask into a binary mask in-place."
+msgstr ""
+
+#: ../PygameTools.rst:703
+msgid ""
+"Each element is thresholded according to whether its value is zero or "
+"non-zero. Zero values remain unchanged, while every non-zero value is "
+"converted to ``255``. The resulting mask therefore contains only two "
+"possible values: ``0`` and ``255``."
+msgstr ""
+
+#: ../PygameTools.rst:705
+msgid ""
+"The input memoryview is modified directly. No additional buffer is "
+"allocated, and the function does not return the modified array."
+msgstr ""
+
+#: ../PygameTools.rst:736
+msgid ""
+"Two-dimensional unsigned 8-bit alpha mask to convert in-place. Every zero"
+" value remains ``0``, while every non-zero value becomes ``255``."
+msgstr ""
+
+#: ../PygameTools.rst:742
+msgid ""
+"The function returns ``None``. The supplied ``mask_alpha`` memoryview is "
+"modified directly."
+msgstr ""
+
+#: ../PygameTools.rst:746
+msgid "Performs binary thresholding using a zero/non-zero test."
+msgstr ""
+
+#: ../PygameTools.rst:747
+msgid "The resulting mask contains only ``0`` and ``255`` values."
+msgstr ""
+
+#: ../PygameTools.rst:748
+msgid ""
+"Modifies the original buffer in-place without allocating an additional "
+"array."
+msgstr ""
+
+#: ../PygameTools.rst:749
+msgid ""
+"Uses OpenMP ``prange`` to parallelize processing over the second "
+"dimension."
+msgstr ""
+
+#: ../PygameTools.rst:750
+msgid ""
+"Declared with ``nogil``, allowing execution without holding the Python "
+"Global Interpreter Lock."
+msgstr ""
+
+#: ../PygameTools.rst:757
+msgid ""
+"Creates a 32-bit RGBA Pygame surface by combining four separate two-"
+"dimensional image channel arrays."
+msgstr ""
+
+#: ../PygameTools.rst:759
+msgid ""
+"The function combines the red, green, blue, and alpha components into a "
+"single RGBA buffer. The resulting buffer is then wrapped directly in a "
+"Pygame surface using ``pygame.frombuffer()``."
+msgstr ""
+
+#: ../PygameTools.rst:761
+msgid ""
+"The input channels use the ``(width, height)`` indexing convention, while"
+" the destination RGBA buffer uses the ``(height, width, 4)`` layout. Each"
+" output pixel is assembled as follows:"
+msgstr ""
+
+#: ../PygameTools.rst:767
+msgid ""
+"Channel values are copied without modification and retain their original "
+"RGBA ordering."
+msgstr ""
+
+#: ../PygameTools.rst:769
+msgid ""
+"The function can allocate a new destination buffer or reuse a "
+"preallocated buffer supplied through ``output_rgba_buffer``. Reusing an "
+"existing buffer can reduce memory allocation overhead when processing "
+"multiple images."
+msgstr ""
+
+#: ../PygameTools.rst:818 ../PygameTools.rst:910
+msgid "Two-dimensional ``uint8`` red channel with shape ``(width, height)``."
+msgstr ""
+
+#: ../PygameTools.rst:819 ../PygameTools.rst:911
+msgid "Two-dimensional ``uint8`` green channel with shape ``(width, height)``."
+msgstr ""
+
+#: ../PygameTools.rst:820 ../PygameTools.rst:912
+msgid "Two-dimensional ``uint8`` blue channel with shape ``(width, height)``."
+msgstr ""
+
+#: ../PygameTools.rst:821
+msgid ""
+"Two-dimensional ``uint8`` alpha channel with shape ``(width, height)``. A"
+" value of ``0`` represents full transparency, while ``255`` represents "
+"full opacity."
+msgstr ""
+
+#: ../PygameTools.rst:822
+msgid ""
+"Optional preallocated writable ``uint8`` RGBA buffer with shape "
+"``(height, width, 4)``. If ``None``, a new output buffer is allocated. "
+"Reusing a buffer can reduce repeated memory allocations."
+msgstr ""
+
+#: ../PygameTools.rst:828
+msgid ""
+"A Pygame surface containing the combined image in RGBA format. The "
+"surface is created directly from the destination RGBA buffer using "
+"``pygame.frombuffer()``."
+msgstr ""
+
+#: ../PygameTools.rst:832 ../PygameTools.rst:923
+msgid ""
+"If an input channel is incompatible with a two-dimensional unsigned 8-bit"
+" memoryview."
+msgstr ""
+
+#: ../PygameTools.rst:833
+msgid "If ``output_rgba_buffer`` is not contiguous."
+msgstr ""
+
+#: ../PygameTools.rst:834 ../PygameTools.rst:925
+msgid "If the input channels do not have identical dimensions."
+msgstr ""
+
+#: ../PygameTools.rst:835
+msgid ""
+"If ``output_rgba_buffer`` does not have the required shape ``(height, "
+"width, 4)``."
+msgstr ""
+
+#: ../PygameTools.rst:836
+msgid "If the RGBA buffer cannot be initialized."
+msgstr ""
+
+#: ../PygameTools.rst:840
+msgid ""
+"All four input channels must describe the same image and have identical "
+"``(width, height)`` dimensions."
+msgstr ""
+
+#: ../PygameTools.rst:841 ../PygameTools.rst:932
+msgid "Input channels use ``(width, height)`` indexing."
+msgstr ""
+
+#: ../PygameTools.rst:842
+msgid "The destination buffer uses ``(height, width, 4)`` ordering."
+msgstr ""
+
+#: ../PygameTools.rst:843 ../PygameTools.rst:934
+msgid "Channel values are copied without modification."
+msgstr ""
+
+#: ../PygameTools.rst:844
+msgid ""
+"The low-level ``channels_to_surface32_c()`` routine performs the channel "
+"composition directly in the destination RGBA buffer."
+msgstr ""
+
+#: ../PygameTools.rst:845 ../PygameTools.rst:936
+msgid ""
+"The low-level operation is parallelized over the image height using "
+"OpenMP."
+msgstr ""
+
+#: ../PygameTools.rst:846 ../PygameTools.rst:937
+msgid ""
+"A preallocated destination buffer can be reused across calls to reduce "
+"allocation overhead."
+msgstr ""
+
+#: ../PygameTools.rst:847
+msgid ""
+"``pygame.frombuffer()`` wraps the existing RGBA buffer directly, avoiding"
+" an additional pixel-data copy where supported."
+msgstr ""
+
+#: ../PygameTools.rst:848
+msgid ""
+"The returned surface may share its pixel storage with the supplied or "
+"internally allocated RGBA buffer."
+msgstr ""
+
+#: ../PygameTools.rst:855
+msgid ""
+"Creates a 24-bit RGB Pygame surface by combining three separate two-"
+"dimensional color channel arrays."
+msgstr ""
+
+#: ../PygameTools.rst:857
+msgid ""
+"The function combines the red, green, and blue components into a single "
+"RGB buffer. The resulting buffer is then wrapped directly in a Pygame "
+"surface using ``pygame.frombuffer()``."
+msgstr ""
+
+#: ../PygameTools.rst:859
+msgid ""
+"The input channels use the ``(width, height)`` indexing convention, while"
+" the destination RGB buffer uses the ``(height, width, 3)`` layout. Each "
+"output pixel is assembled as follows:"
+msgstr ""
+
+#: ../PygameTools.rst:865
+msgid ""
+"Channel values are copied without modification and retain their original "
+"RGB ordering."
+msgstr ""
+
+#: ../PygameTools.rst:867
+msgid ""
+"The function can allocate a new destination buffer or reuse a "
+"preallocated buffer supplied through ``output_rgb_buffer``. Reusing an "
+"existing buffer can reduce memory allocation overhead when processing "
+"multiple images."
+msgstr ""
+
+#: ../PygameTools.rst:913
+msgid ""
+"Optional preallocated writable ``uint8`` RGB buffer with shape ``(height,"
+" width, 3)``. If ``None``, a new output buffer is allocated. Reusing a "
+"buffer can reduce repeated memory allocations."
+msgstr ""
+
+#: ../PygameTools.rst:919
+msgid ""
+"A Pygame surface containing the combined image in RGB format. The surface"
+" is created directly from the destination RGB buffer using "
+"``pygame.frombuffer()``."
+msgstr ""
+
+#: ../PygameTools.rst:924
+msgid "If ``output_rgb_buffer`` is not contiguous."
+msgstr ""
+
+#: ../PygameTools.rst:926
+msgid ""
+"If ``output_rgb_buffer`` does not have the required shape ``(height, "
+"width, 3)``."
+msgstr ""
+
+#: ../PygameTools.rst:927
+msgid "If the RGB buffer cannot be initialized."
+msgstr ""
+
+#: ../PygameTools.rst:931
+msgid ""
+"All three input channels must describe the same image and have identical "
+"``(width, height)`` dimensions."
+msgstr ""
+
+#: ../PygameTools.rst:933
+msgid "The destination buffer uses ``(height, width, 3)`` ordering."
+msgstr ""
+
+#: ../PygameTools.rst:935
+msgid ""
+"The low-level ``channels_to_surface24_c()`` routine performs channel "
+"composition directly in the destination RGB buffer."
+msgstr ""
+
+#: ../PygameTools.rst:938
+msgid ""
+"``pygame.frombuffer()`` wraps the existing RGB buffer directly, avoiding "
+"an additional pixel-data copy where supported."
+msgstr ""
+
+#: ../PygameTools.rst:939
+msgid ""
+"The returned surface may share its pixel storage with the supplied or "
+"internally allocated RGB buffer."
+msgstr ""
+
+#: ../PygameTools.rst:945
+msgid ""
+"Compares two 24-bit or 32-bit Pygame surfaces and returns a new surface "
+"containing only the pixels whose channel differences exceed the specified"
+" threshold."
+msgstr ""
+
+#: ../PygameTools.rst:947
+msgid ""
+"The comparison is performed directly on the raw pixel buffers of both "
+"surfaces. For each pixel, the function calculates the maximum absolute "
+"difference between corresponding channels:"
+msgstr ""
+
+#: ../PygameTools.rst:958
+msgid ""
+"A pixel is considered different when ``delta > threshold``. If the "
+"maximum difference is less than or equal to the threshold, all channels "
+"of the corresponding output pixel are set to zero."
+msgstr ""
+
+#: ../PygameTools.rst:960
+msgid ""
+"When ``threshold=0``, the function performs an exact byte-for-byte "
+"comparison using ``memcmp()`` for maximum efficiency. For non-zero "
+"thresholds, channel differences are evaluated against the specified "
+"tolerance."
+msgstr ""
+
+#: ../PygameTools.rst:962
+msgid ""
+"The function supports 24-bit BGR and 32-bit BGRA surfaces. For 32-bit "
+"surfaces, the alpha channel is also included in the comparison. When a "
+"pixel exceeds the threshold, its complete pixel data is copied from "
+"``surface2`` into the output."
+msgstr ""
+
+#: ../PygameTools.rst:964
+msgid ""
+"The comparison runs without the Python GIL and uses OpenMP parallelism to"
+" process pixels concurrently."
+msgstr ""
+
+#: ../PygameTools.rst:996
+msgid "Reference Pygame surface used for comparison."
+msgstr ""
+
+#: ../PygameTools.rst:997
+msgid ""
+"Pygame surface whose pixel data is compared against ``surface1``. Pixels "
+"exceeding the threshold are copied from this surface into the output."
+msgstr ""
+
+#: ../PygameTools.rst:998
+msgid ""
+"Maximum allowed per-channel difference before a pixel is considered "
+"different. Must be between ``0`` and ``255``. Defaults to ``0`` for exact"
+" comparison."
+msgstr ""
+
+#: ../PygameTools.rst:1004
+msgid ""
+"A newly created Pygame surface with the same dimensions and pixel format "
+"as the input surfaces. It contains the complete pixels from ``surface2`` "
+"wherever the maximum channel difference exceeds ``threshold``. All "
+"channels are set to zero for pixels within the threshold."
+msgstr ""
+
+#: ../PygameTools.rst:1008
+msgid "If either argument is not a ``pygame.Surface``."
+msgstr ""
+
+#: ../PygameTools.rst:1009
+msgid "If the threshold is invalid."
+msgstr ""
+
+#: ../PygameTools.rst:1010
+msgid "If either surface has an unsupported pixel format or bytesize."
+msgstr ""
+
+#: ../PygameTools.rst:1011
+msgid "If the surfaces have different dimensions."
+msgstr ""
+
+#: ../PygameTools.rst:1012
+msgid "If the surfaces have different bytesizes."
+msgstr ""
+
+#: ../PygameTools.rst:1013
+msgid "If the surfaces have different pitches."
+msgstr ""
+
+#: ../PygameTools.rst:1014
+msgid "If the raw pixel buffers are incompatible."
+msgstr ""
+
+#: ../PygameTools.rst:1018
+msgid "Supports 24-bit BGR and 32-bit BGRA surfaces."
+msgstr ""
+
+#: ../PygameTools.rst:1019
+msgid ""
+"The comparison uses the decoded pixel data stored in the Pygame surfaces;"
+" PNG or JPEG compression does not affect the comparison after loading."
+msgstr ""
+
+#: ../PygameTools.rst:1020
+msgid "For 24-bit surfaces, the three BGR bytes are compared."
+msgstr ""
+
+#: ../PygameTools.rst:1021
+msgid "For 32-bit surfaces, all four BGRA bytes, including alpha, are compared."
+msgstr ""
+
+#: ../PygameTools.rst:1022
+msgid ""
+"A pixel is retained only when its maximum channel difference is strictly "
+"greater than ``threshold``."
+msgstr ""
+
+#: ../PygameTools.rst:1023
+msgid "A threshold of ``0`` uses ``memcmp()`` for exact byte-level comparison."
+msgstr ""
+
+#: ../PygameTools.rst:1024
+msgid "Both surfaces must have identical dimensions, bytesizes, and pitches."
+msgstr ""
+
+#: ../PygameTools.rst:1025
+msgid "The raw buffers are accessed through ``get_buffer()``."
+msgstr ""
+
+#: ../PygameTools.rst:1026
+msgid "Processing is performed without the GIL and parallelized using OpenMP."
+msgstr ""
+
+#: ../PygameTools.rst:1033
+msgid ""
+"Converts a two-dimensional array of packed pixel values, typically "
+"obtained from Pygame's ``pixels2d()``, into a 32-bit RGBA NumPy image."
+msgstr ""
+
+#: ../PygameTools.rst:1035
+msgid ""
+"The input array uses the ``(width, height)`` layout, where each element "
+"contains a packed pixel value. The function extracts the red, green, and "
+"blue components and constructs an output image with shape ``(height, "
+"width, 4)`` and channel order ``[R, G, B, A]``."
+msgstr ""
+
+#: ../PygameTools.rst:1037
+msgid ""
+"The ``has_alpha`` parameter controls how the alpha component is handled. "
+"When enabled, the alpha value is extracted from each packed pixel and "
+"preserved. Otherwise, the output alpha channel is set to ``255`` (fully "
+"opaque)."
+msgstr ""
+
+#: ../PygameTools.rst:1039
+msgid ""
+"An optional preallocated destination array can be supplied to avoid "
+"allocating a new output buffer. The destination must be a C-contiguous "
+"``uint8`` NumPy array with the required dimensions and four channels."
+msgstr ""
+
+#: ../PygameTools.rst:1070
+msgid ""
+"Two-dimensional array containing packed pixel values, indexed as "
+"``(width, height)``. Typically obtained from "
+"``pygame.surfarray.pixels2d()``."
+msgstr ""
+
+#: ../PygameTools.rst:1071
+msgid ""
+"Optional preallocated destination array. Must have shape ``(height, "
+"width, 4)``, dtype ``uint8``, and C-contiguous memory. If ``None``, a new"
+" output array is allocated."
+msgstr ""
+
+#: ../PygameTools.rst:1072
+msgid ""
+"Specifies whether the alpha component stored in each mapped pixel should "
+"be preserved. If ``True``, the alpha component is extracted and copied "
+"into the output. If ``False``, the output alpha channel is set to "
+"``255``. Defaults to ``False``."
+msgstr ""
+
+#: ../PygameTools.rst:1078
+msgid ""
+"A 32-bit RGBA NumPy array with dtype ``uint8`` and shape ``(height, "
+"width, 4)``. The output channel order is ``[R, G, B, A]``."
+msgstr ""
+
+#: ../PygameTools.rst:1082
+msgid "If the temporary destination array cannot be created or initialized."
+msgstr ""
+
+#: ../PygameTools.rst:1083
+msgid "If the destination array does not contain exactly four channels."
+msgstr ""
+
+#: ../PygameTools.rst:1084
+msgid ""
+"If the destination dimensions do not match the dimensions of "
+"``mapped_array``."
+msgstr ""
+
+#: ../PygameTools.rst:1088
+msgid "Designed for packed pixel arrays representing 32-bit images."
+msgstr ""
+
+#: ../PygameTools.rst:1089
+msgid ""
+"Pygame's ``pixels2d()`` cannot reference 24-bit surfaces because their "
+"pixels do not have a directly accessible packed representation through "
+"this interface."
+msgstr ""
+
+#: ../PygameTools.rst:1090
+msgid ""
+"Other surface bit depths, including 8-bit, 16-bit, and 32-bit formats, "
+"can be referenced using ``pixels2d()``, but this function is intended for"
+" mapped values representing 32-bit RGBA pixels."
+msgstr ""
+
+#: ../PygameTools.rst:1091
+msgid "The input dimensions are interpreted as ``(width, height)``."
+msgstr ""
+
+#: ../PygameTools.rst:1092
+msgid ""
+"The output dimensions are ``(height, width, 4)`` to provide the memory "
+"layout required by the Pygame ``frombuffer()`` conversion path."
+msgstr ""
+
+#: ../PygameTools.rst:1093
+msgid ""
+"The output always uses four bytes per pixel, with channels ordered as "
+"RGBA."
+msgstr ""
+
+#: ../PygameTools.rst:1094
+msgid "When ``has_alpha=False``, every output alpha value is set to ``255``."
+msgstr ""
+
+#: ../PygameTools.rst:1095
+msgid ""
+"Using ``frombuffer()`` allows the resulting image buffer to be converted "
+"directly into a Pygame Surface, avoiding the slower ``make_surface()`` "
+"conversion."
+msgstr ""
+
+#: ../PygameTools.rst:1102
+msgid ""
+"Converts a 24-bit RGB or 32-bit RGBA NumPy image into a two-dimensional "
+"array of 32-bit mapped pixel values."
+msgstr ""
+
+#: ../PygameTools.rst:1104
+msgid ""
+"The input image must use the NumPy layout ``(height, width, channels)``, "
+"with either three channels (RGB) or four channels (RGBA). Each pixel is "
+"packed into a single ``uint32`` value, producing an output array with "
+"shape ``(width, height)``."
+msgstr ""
+
+#: ../PygameTools.rst:1106
+msgid ""
+"The ``has_alpha`` parameter determines whether the input alpha component "
+"is included in the mapped pixel value. When ``True``, alpha information "
+"is included. When ``False``, the mapped pixel is treated as fully opaque."
+msgstr ""
+
+#: ../PygameTools.rst:1108
+msgid ""
+"An optional preallocated destination array can be provided to avoid "
+"allocating a new output buffer. It must be a C-contiguous ``uint32`` "
+"NumPy array with the required ``(width, height)`` shape."
+msgstr ""
+
+#: ../PygameTools.rst:1133
+msgid ""
+"Input image represented as a three-dimensional unsigned 8-bit array with "
+"shape ``(height, width, channels)``. The channel count must be either "
+"``3`` (RGB) or ``4`` (RGBA)."
+msgstr ""
+
+#: ../PygameTools.rst:1134
+msgid ""
+"Optional preallocated destination array used to store the mapped pixel "
+"values. Must have shape ``(width, height)``, dtype ``uint32``, and "
+"C-contiguous memory. If ``None``, a new destination array is allocated."
+msgstr ""
+
+#: ../PygameTools.rst:1135
+msgid ""
+"Specifies whether the input alpha component is included in the mapped "
+"pixel value. If ``True``, alpha information is included. If ``False``, "
+"the mapped pixel is considered fully opaque. Defaults to ``False``."
+msgstr ""
+
+#: ../PygameTools.rst:1141
+msgid ""
+"A two-dimensional ``uint32`` NumPy array containing the mapped 32-bit "
+"pixel values, with shape ``(width, height)``."
+msgstr ""
+
+#: ../PygameTools.rst:1145
+msgid "If the input image does not contain exactly three or four channels."
+msgstr ""
+
+#: ../PygameTools.rst:1146
+msgid "If either input image dimension is less than ``1``."
+msgstr ""
+
+#: ../PygameTools.rst:1147
+msgid ""
+"If the destination array dimensions do not match the input image "
+"dimensions."
+msgstr ""
+
+#: ../PygameTools.rst:1148
+msgid "If the mapped destination array cannot be created or initialized."
+msgstr ""
+
+#: ../PygameTools.rst:1152
+msgid "The input image uses the NumPy layout ``(height, width, channels)``."
+msgstr ""
+
+#: ../PygameTools.rst:1153
+msgid "The mapped output uses the layout ``(width, height)``."
+msgstr ""
+
+#: ../PygameTools.rst:1154
+msgid "Each output element is a packed 32-bit pixel value stored as ``uint32``."
+msgstr ""
+
+#: ../PygameTools.rst:1155
+msgid ""
+"When ``has_alpha=True``, the input alpha component is included in the "
+"mapped value."
+msgstr ""
+
+#: ../PygameTools.rst:1156
+msgid "When ``has_alpha=False``, the mapped pixel is considered fully opaque."
+msgstr ""
+
+#: ../PygameTools.rst:1157
+msgid ""
+"The actual channel layout of each mapped value depends on the pixel "
+"format used by the mapping operation."
+msgstr ""
+
+#: ../PygameTools.rst:1158
+msgid ""
+"A preallocated destination array can be reused to reduce memory "
+"allocations."
+msgstr ""
+
+#: ../PygameTools.rst:1164
+msgid ""
+"Blends two two-dimensional arrays of mapped pixel values using a Pygame-"
+"compatible special blending mode."
+msgstr ""
+
+#: ../PygameTools.rst:1166
+msgid ""
+"The blending operation is performed directly on the ``target_pixels`` "
+"array, modifying its contents in-place. The ``blend_pixels`` array "
+"provides the pixel values used in the blending operation and remains "
+"unchanged."
+msgstr ""
+
+#: ../PygameTools.rst:1168
+msgid "The ``special_flags`` parameter selects the blending operation:"
+msgstr ""
+
+#: ../PygameTools.rst:1170
+msgid "``0``: No blending is applied."
+msgstr ""
+
+#: ../PygameTools.rst:1171
+msgid "``1``: ``BLEND_RGB_ADD`` — additive blending."
+msgstr ""
+
+#: ../PygameTools.rst:1172
+msgid "``2``: ``BLEND_RGB_SUB`` — subtractive blending."
+msgstr ""
+
+#: ../PygameTools.rst:1173
+msgid "``3``: ``BLEND_RGB_MULT`` — multiplicative blending."
+msgstr ""
+
+#: ../PygameTools.rst:1174
+msgid "``4``: ``BLEND_RGB_MIN`` — minimum-value blending."
+msgstr ""
+
+#: ../PygameTools.rst:1175
+msgid "``5``: ``BLEND_RGB_MAX`` — maximum-value blending."
+msgstr ""
+
+#: ../PygameTools.rst:1206
+msgid ""
+"Writable two-dimensional Cython memoryview or compatible NumPy array "
+"containing the target mapped pixel values. The blending operation "
+"modifies this array directly."
+msgstr ""
+
+#: ../PygameTools.rst:1207
+msgid ""
+"Read-only two-dimensional Cython memoryview or compatible NumPy array "
+"containing the pixel values to blend into ``target_pixels``."
+msgstr ""
+
+#: ../PygameTools.rst:1208
+msgid ""
+"Blending mode selector compatible with Pygame's RGB blending flags. "
+"Supported values are ``0`` through ``5``. Defaults to ``0``, which "
+"performs no blending."
+msgstr ""
+
+#: ../PygameTools.rst:1214
+msgid "No value is returned. The function modifies ``target_pixels`` in-place."
+msgstr ""
+
+#: ../PygameTools.rst:1218
+msgid ""
+"If either input cannot be used as a compatible Cython memoryview or NumPy"
+" array."
+msgstr ""
+
+#: ../PygameTools.rst:1219
+msgid "If ``target_pixels`` and ``blend_pixels`` have different dimensions."
+msgstr ""
+
+#: ../PygameTools.rst:1220
+msgid "If ``special_flags`` is outside the supported range ``[0, 5]``."
+msgstr ""
+
+#: ../PygameTools.rst:1224
+msgid "Implemented as a ``cpdef inline`` Cython function for performance."
+msgstr ""
+
+#: ../PygameTools.rst:1225
+msgid ""
+"The operation modifies ``target_pixels`` directly; create a copy "
+"beforehand if the original pixel data must be preserved."
+msgstr ""
+
+#: ../PygameTools.rst:1226
+msgid ""
+"``blend_pixels`` is declared as a ``const`` memoryview and is used as the"
+" source of blending data."
+msgstr ""
+
+#: ../PygameTools.rst:1227
+msgid "Both arrays must have identical two-dimensional shapes."
+msgstr ""
+
+#: ../PygameTools.rst:1228
+msgid ""
+"The supported blending modes correspond to Pygame's RGB special blending "
+"flags."
+msgstr ""
+
+#: ../PygameTools.rst:1229
+msgid "A ``special_flags`` value of ``0`` leaves the target array unchanged."
+msgstr ""
+
+#: ../PygameTools.rst:1236
+msgid ""
+"Computes the mean pixel value independently for each RGB channel of a "
+"three-dimensional NumPy image array."
+msgstr ""
+
+#: ../PygameTools.rst:1238
+msgid ""
+"The input image must have the shape ``(height, width, 3)`` and use the "
+"RGB channel order ``[R, G, B]``. The function supports ``numpy.uint8`` "
+"and ``numpy.float32`` arrays."
+msgstr ""
+
+#: ../PygameTools.rst:1240
+msgid ""
+"The calculation produces the average red, green, and blue channel values "
+"across all pixels. It also returns the total number of pixels in the "
+"image."
+msgstr ""
+
+#: ../PygameTools.rst:1264
+msgid ""
+"Three-dimensional NumPy array representing an RGB image with shape "
+"``(height, width, 3)``. The supported data types are ``numpy.uint8`` and "
+"``numpy.float32``. The channel order must be ``[R, G, B]``."
+msgstr ""
+
+#: ../PygameTools.rst:1270
+msgid "A tuple containing four values:"
+msgstr ""
+
+#: ../PygameTools.rst:1272
+msgid "``mean_red``: Mean value of the red channel."
+msgstr ""
+
+#: ../PygameTools.rst:1273
+msgid "``mean_green``: Mean value of the green channel."
+msgstr ""
+
+#: ../PygameTools.rst:1274
+msgid "``mean_blue``: Mean value of the blue channel."
+msgstr ""
+
+#: ../PygameTools.rst:1275
+msgid "``pixel_count``: Total number of pixels, calculated as ``height * width``."
+msgstr ""
+
+#: ../PygameTools.rst:1279
+msgid "If ``array3d`` is not a NumPy array."
+msgstr ""
+
+#: ../PygameTools.rst:1280
+msgid ""
+"If the input array does not have exactly three dimensions or does not "
+"contain exactly three channels."
+msgstr ""
+
+#: ../PygameTools.rst:1281
+msgid "If the array data type is neither ``numpy.uint8`` nor ``numpy.float32``."
+msgstr ""
+
+#: ../PygameTools.rst:1285
+msgid "The expected input layout is ``(height, width, 3)``."
+msgstr ""
+
+#: ../PygameTools.rst:1286
+msgid "The RGB channel order must be ``[R, G, B]``."
+msgstr ""
+
+#: ../PygameTools.rst:1287
+msgid "Only ``numpy.uint8`` and ``numpy.float32`` data types are supported."
+msgstr ""
+
+#: ../PygameTools.rst:1288
+msgid ""
+"The returned pixel count corresponds to the total number of image pixels,"
+" not the total number of individual channel values."
+msgstr ""
+
+#: ../PygameTools.rst:1295
+msgid ""
+"Computes the normalized mean and population standard deviation "
+"independently for each channel of an RGB or RGBA image."
+msgstr ""
+
+#: ../PygameTools.rst:1297
+msgid ""
+"The function supports three-dimensional NumPy arrays with either three "
+"channels (RGB) or four channels (RGBA). The input image must use the "
+"layout ``(width, height, channels)`` and have a data type of either "
+"``numpy.uint8`` or ``numpy.float32``."
+msgstr ""
+
+#: ../PygameTools.rst:1299
+msgid ""
+"For ``uint8`` images, channel values are normalized from the range ``[0, "
+"255]`` to ``[0.0, 1.0]``. Float32 images are assumed to contain values "
+"that are already normalized to ``[0.0, 1.0]``."
+msgstr ""
+
+#: ../PygameTools.rst:1301
+msgid ""
+"The mean and population standard deviation are calculated independently "
+"for each channel. For RGB images, both alpha statistics are set to "
+"``0.0``."
+msgstr ""
+
+#: ../PygameTools.rst:1303
+msgid "The pixel-processing loops execute without the Python GIL."
+msgstr ""
+
+#: ../PygameTools.rst:1343
+msgid ""
+"Three-dimensional NumPy array representing an RGB or RGBA image. The "
+"expected shape is ``(width, height, 3)`` for RGB or ``(width, height, "
+"4)`` for RGBA. The supported data types are ``numpy.uint8`` and "
+"``numpy.float32``. The channel order must be ``[R, G, B]`` or ``[R, G, B,"
+" A]``."
+msgstr ""
+
+#: ../PygameTools.rst:1349
+msgid ""
+"A structure containing the normalized mean and population standard "
+"deviation for each image channel:"
+msgstr ""
+
+#: ../PygameTools.rst:1351
+msgid "``red_mean``: Mean value of the red channel."
+msgstr ""
+
+#: ../PygameTools.rst:1352
+msgid "``red_std_dev``: Population standard deviation of the red channel."
+msgstr ""
+
+#: ../PygameTools.rst:1353
+msgid "``green_mean``: Mean value of the green channel."
+msgstr ""
+
+#: ../PygameTools.rst:1354
+msgid "``green_std_dev``: Population standard deviation of the green channel."
+msgstr ""
+
+#: ../PygameTools.rst:1355
+msgid "``blue_mean``: Mean value of the blue channel."
+msgstr ""
+
+#: ../PygameTools.rst:1356
+msgid "``blue_std_dev``: Population standard deviation of the blue channel."
+msgstr ""
+
+#: ../PygameTools.rst:1357
+msgid ""
+"``alpha_mean``: Mean value of the alpha channel. Set to ``0.0`` for RGB "
+"images."
+msgstr ""
+
+#: ../PygameTools.rst:1358
+msgid ""
+"``alpha_std_dev``: Population standard deviation of the alpha channel. "
+"Set to ``0.0`` for RGB images."
+msgstr ""
+
+#: ../PygameTools.rst:1360
+msgid "All returned statistics are normalized to ``[0.0, 1.0]``."
+msgstr ""
+
+#: ../PygameTools.rst:1364
+msgid "If the input data type is neither ``numpy.uint8`` nor ``numpy.float32``."
+msgstr ""
+
+#: ../PygameTools.rst:1365
+msgid "If ``source_array`` does not have a valid three-dimensional image shape."
+msgstr ""
+
+#: ../PygameTools.rst:1366
+msgid "If the input contains a channel count other than three or four."
+msgstr ""
+
+#: ../PygameTools.rst:1367
+msgid "If any input dimension has a size of zero."
+msgstr ""
+
+#: ../PygameTools.rst:1368
+msgid "If the internal pixel-count calculation returns zero."
+msgstr ""
+
+#: ../PygameTools.rst:1372
+msgid "RGB images contain three channels; RGBA images contain four channels."
+msgstr ""
+
+#: ../PygameTools.rst:1373
+msgid ""
+"For ``uint8`` input, channel values are normalized from ``[0, 255]`` to "
+"``[0.0, 1.0]``."
+msgstr ""
+
+#: ../PygameTools.rst:1374
+msgid ""
+"Float32 input is assumed to already contain normalized values in ``[0.0, "
+"1.0]``."
+msgstr ""
+
+#: ../PygameTools.rst:1375
+msgid "The population standard deviation is calculated using:"
+msgstr ""
+
+#: ../PygameTools.rst:1377
+msgid "\\\\sigma = \\\\sqrt{\\\\frac{\\\\sum_{i=1}^{N}(x_i-\\\\mu)^2}{N}}"
+msgstr ""
+
+#: ../PygameTools.rst:1381
+msgid "where ``N`` is the number of pixels and ``mu`` is the channel mean."
+msgstr ""
+
+#: ../PygameTools.rst:1382
+msgid "The alpha channel is processed only for RGBA images."
+msgstr ""
+
+#: ../PygameTools.rst:1383
+msgid ""
+"For RGB images, ``alpha_mean`` and ``alpha_std_dev`` are both set to "
+"``0.0``."
+msgstr ""
+
+#: ../PygameTools.rst:1384
+msgid "Pixel-processing loops execute without holding the Python GIL."
+msgstr ""
+

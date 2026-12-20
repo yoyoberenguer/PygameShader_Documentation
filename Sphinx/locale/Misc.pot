@@ -1,0 +1,1775 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2024, Yoann Berenguer
+# This file is distributed under the same license as the PygameShader package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PygameShader \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 14:42+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../Misc.rst:2
+msgid "Misc"
+msgstr ""
+
+#: ../Misc.rst:4
+msgid ":mod:`Misc.pyx`"
+msgstr ""
+
+#: ../Misc.rst:12
+msgid "Reorders the RGB channels of a 32-bit Pygame surface and returns the resulting pixel data as a NumPy array in RGBA format."
+msgstr ""
+
+#: ../Misc.rst:14
+msgid "The function performs per-pixel channel remapping using Cython memory views and parallel processing loops. For performance, pixel data is processed through a flat one-dimensional buffer rather than iterating over individual pixels using Python-level operations."
+msgstr ""
+
+#: ../Misc.rst:16
+msgid "The ``channel_order`` argument specifies how the three RGB output channels are constructed. Each output channel can copy one of the original RGB channels or be set to zero. The alpha channel is retained unchanged."
+msgstr ""
+
+#: ../Misc.rst:18
+#: ../Misc.rst:85
+#: ../Misc.rst:142
+#: ../Misc.rst:203
+#: ../Misc.rst:279
+#: ../Misc.rst:358
+#: ../Misc.rst:446
+#: ../Misc.rst:534
+#: ../Misc.rst:617
+#: ../Misc.rst:679
+#: ../Misc.rst:742
+#: ../Misc.rst:795
+#: ../Misc.rst:857
+#: ../Misc.rst:915
+#: ../Misc.rst:978
+#: ../Misc.rst:1025
+#: ../Misc.rst:1068
+#: ../Misc.rst:1107
+#: ../Misc.rst:1153
+#: ../Misc.rst:1201
+#: ../Misc.rst:1246
+#: ../Misc.rst:1284
+#: ../Misc.rst:1325
+#: ../Misc.rst:1408
+#: ../Misc.rst:1470
+#: ../Misc.rst:1522
+msgid "**Example Usage:**"
+msgstr ""
+
+#: ../Misc.rst:39
+#: ../Misc.rst:106
+#: ../Misc.rst:165
+#: ../Misc.rst:230
+#: ../Misc.rst:314
+#: ../Misc.rst:397
+#: ../Misc.rst:481
+#: ../Misc.rst:571
+#: ../Misc.rst:641
+#: ../Misc.rst:703
+#: ../Misc.rst:760
+#: ../Misc.rst:822
+#: ../Misc.rst:875
+#: ../Misc.rst:936
+#: ../Misc.rst:991
+#: ../Misc.rst:1036
+#: ../Misc.rst:1080
+#: ../Misc.rst:1123
+#: ../Misc.rst:1167
+#: ../Misc.rst:1215
+#: ../Misc.rst:1256
+#: ../Misc.rst:1294
+#: ../Misc.rst:1364
+#: ../Misc.rst:1429
+#: ../Misc.rst:1493
+#: ../Misc.rst:1534
+msgid "**Parameters:**"
+msgstr ""
+
+#: ../Misc.rst:0
+msgid "Parameters"
+msgstr ""
+
+#: ../Misc.rst:41
+msgid "Input Pygame surface. Must be a contiguous 32-bit surface with the ``SRCALPHA`` flag and support ``get_size()``, ``get_bitsize()``, and ``get_buffer()``."
+msgstr ""
+
+#: ../Misc.rst:42
+msgid "Three-character string defining the output RGB channel mapping. Each character must be ``'R'``, ``'G'``, ``'B'``, or ``'0'``:  - ``'R'``: Copy the original red channel. - ``'G'``: Copy the original green channel. - ``'B'``: Copy the original blue channel. - ``'0'``: Set the corresponding output channel to zero.  Examples:  - ``'RGB'``: Preserve the original RGB channel order. - ``'BGR'``: Swap the red and blue channels. - ``'RG0'``: Set the output blue channel to zero."
+msgstr ""
+
+#: ../Misc.rst:42
+msgid "Three-character string defining the output RGB channel mapping. Each character must be ``'R'``, ``'G'``, ``'B'``, or ``'0'``:"
+msgstr ""
+
+#: ../Misc.rst:44
+msgid "``'R'``: Copy the original red channel."
+msgstr ""
+
+#: ../Misc.rst:45
+msgid "``'G'``: Copy the original green channel."
+msgstr ""
+
+#: ../Misc.rst:46
+msgid "``'B'``: Copy the original blue channel."
+msgstr ""
+
+#: ../Misc.rst:47
+#: ../Misc.rst:114
+msgid "``'0'``: Set the corresponding output channel to zero."
+msgstr ""
+
+#: ../Misc.rst:49
+#: ../Misc.rst:116
+msgid "Examples:"
+msgstr ""
+
+#: ../Misc.rst:51
+msgid "``'RGB'``: Preserve the original RGB channel order."
+msgstr ""
+
+#: ../Misc.rst:52
+msgid "``'BGR'``: Swap the red and blue channels."
+msgstr ""
+
+#: ../Misc.rst:53
+msgid "``'RG0'``: Set the output blue channel to zero."
+msgstr ""
+
+#: ../Misc.rst:55
+#: ../Misc.rst:122
+#: ../Misc.rst:171
+#: ../Misc.rst:236
+#: ../Misc.rst:323
+#: ../Misc.rst:406
+#: ../Misc.rst:493
+#: ../Misc.rst:583
+#: ../Misc.rst:651
+#: ../Misc.rst:713
+#: ../Misc.rst:766
+#: ../Misc.rst:831
+#: ../Misc.rst:881
+#: ../Misc.rst:943
+#: ../Misc.rst:997
+#: ../Misc.rst:1042
+#: ../Misc.rst:1084
+#: ../Misc.rst:1128
+#: ../Misc.rst:1171
+#: ../Misc.rst:1220
+#: ../Misc.rst:1261
+#: ../Misc.rst:1299
+#: ../Misc.rst:1373
+#: ../Misc.rst:1433
+#: ../Misc.rst:1499
+#: ../Misc.rst:1539
+msgid "**Returns:**"
+msgstr ""
+
+#: ../Misc.rst:0
+msgid "Return type"
+msgstr ""
+
+#: ../Misc.rst:59
+msgid "A NumPy array with shape ``(height, width, 4)`` and dtype ``uint8``, containing the remapped RGB channels and the original alpha channel in RGBA order."
+msgstr ""
+
+#: ../Misc.rst:61
+#: ../Misc.rst:128
+#: ../Misc.rst:181
+#: ../Misc.rst:248
+#: ../Misc.rst:329
+#: ../Misc.rst:412
+#: ../Misc.rst:499
+#: ../Misc.rst:589
+#: ../Misc.rst:772
+#: ../Misc.rst:887
+#: ../Misc.rst:949
+#: ../Misc.rst:1382
+#: ../Misc.rst:1439
+msgid "**Raises:**"
+msgstr ""
+
+#: ../Misc.rst:0
+msgid "Raises"
+msgstr ""
+
+#: ../Misc.rst:63
+msgid "If the input surface is not 32-bit, is not contiguous, or does not have the ``SRCALPHA`` flag."
+msgstr ""
+
+#: ../Misc.rst:64
+msgid "If ``channel_order`` is invalid."
+msgstr ""
+
+#: ../Misc.rst:66
+#: ../Misc.rst:185
+#: ../Misc.rst:252
+#: ../Misc.rst:334
+#: ../Misc.rst:417
+#: ../Misc.rst:504
+#: ../Misc.rst:594
+#: ../Misc.rst:657
+#: ../Misc.rst:719
+#: ../Misc.rst:776
+#: ../Misc.rst:837
+#: ../Misc.rst:892
+#: ../Misc.rst:954
+#: ../Misc.rst:1003
+#: ../Misc.rst:1048
+#: ../Misc.rst:1090
+#: ../Misc.rst:1134
+#: ../Misc.rst:1177
+#: ../Misc.rst:1226
+#: ../Misc.rst:1267
+#: ../Misc.rst:1305
+#: ../Misc.rst:1386
+#: ../Misc.rst:1443
+#: ../Misc.rst:1505
+#: ../Misc.rst:1545
+msgid "**Notes:**"
+msgstr ""
+
+#: ../Misc.rst:68
+msgid "Only 32-bit Pygame surfaces with per-pixel alpha (``SRCALPHA``) are supported."
+msgstr ""
+
+#: ../Misc.rst:69
+msgid "Assumes a little-endian pixel format of ``0xAABBGGRR``."
+msgstr ""
+
+#: ../Misc.rst:70
+msgid "The output always contains four channels in RGBA order."
+msgstr ""
+
+#: ../Misc.rst:71
+msgid "Only the RGB channels are remapped; the alpha channel is preserved."
+msgstr ""
+
+#: ../Misc.rst:72
+msgid "Pixel processing uses Cython memory views and parallel loops without holding the Python GIL (``nogil``)."
+msgstr ""
+
+#: ../Misc.rst:73
+msgid "Non-contiguous surfaces and 24-bit surfaces are not supported."
+msgstr ""
+
+#: ../Misc.rst:79
+msgid "Reorders or nullifies the RGB color channels of a Pygame surface according to a specified channel mapping."
+msgstr ""
+
+#: ../Misc.rst:81
+msgid "The ``channel_order`` argument determines how the three output RGB channels are constructed. Each character selects one of the original RGB channels or sets the corresponding output channel to zero."
+msgstr ""
+
+#: ../Misc.rst:83
+msgid "The function creates and returns a new 24-bit Pygame surface containing the remapped pixel colors. The input surface is not described as being modified."
+msgstr ""
+
+#: ../Misc.rst:108
+msgid "Input Pygame surface whose RGB channels will be remapped."
+msgstr ""
+
+#: ../Misc.rst:109
+msgid "Exactly three characters defining the output RGB channel mapping. Each character must be ``'R'``, ``'G'``, ``'B'``, or ``'0'``:  - ``'R'``: Copy the source red channel. - ``'G'``: Copy the source green channel. - ``'B'``: Copy the source blue channel. - ``'0'``: Set the corresponding output channel to zero.  Examples:  - ``'RGB'``: Keep the original channel order. - ``'R0B'``: Preserve red and blue while setting green to zero. - ``'BGR'``: Swap red and blue."
+msgstr ""
+
+#: ../Misc.rst:109
+msgid "Exactly three characters defining the output RGB channel mapping. Each character must be ``'R'``, ``'G'``, ``'B'``, or ``'0'``:"
+msgstr ""
+
+#: ../Misc.rst:111
+msgid "``'R'``: Copy the source red channel."
+msgstr ""
+
+#: ../Misc.rst:112
+msgid "``'G'``: Copy the source green channel."
+msgstr ""
+
+#: ../Misc.rst:113
+msgid "``'B'``: Copy the source blue channel."
+msgstr ""
+
+#: ../Misc.rst:118
+msgid "``'RGB'``: Keep the original channel order."
+msgstr ""
+
+#: ../Misc.rst:119
+msgid "``'R0B'``: Preserve red and blue while setting green to zero."
+msgstr ""
+
+#: ../Misc.rst:120
+msgid "``'BGR'``: Swap red and blue."
+msgstr ""
+
+#: ../Misc.rst:126
+msgid "A new 24-bit Pygame surface containing the RGB channels in the requested order."
+msgstr ""
+
+#: ../Misc.rst:130
+msgid "If ``channel_order`` is invalid or the surface pixel data cannot be accessed."
+msgstr ""
+
+#: ../Misc.rst:136
+msgid "Generates a one-dimensional RGB linear gradient by interpolating between two specified colors."
+msgstr ""
+
+#: ../Misc.rst:138
+msgid "The function creates a horizontally interpolated gradient containing ``length`` pixels, transitioning smoothly from ``color_start`` to ``color_end``. Each pixel is stored as three consecutive unsigned 8-bit values in RGB order."
+msgstr ""
+
+#: ../Misc.rst:140
+msgid "The generated data is returned as a one-dimensional, C-contiguous NumPy array with ``length * 3`` elements. The implementation delegates the interpolation to a low-level Cython kernel and uses fixed-point arithmetic to reduce floating-point overhead."
+msgstr ""
+
+#: ../Misc.rst:167
+#: ../Misc.rst:232
+msgid "Number of pixels in the gradient. Must be greater than 1."
+msgstr ""
+
+#: ../Misc.rst:168
+#: ../Misc.rst:318
+msgid "Starting RGB color as a tuple of three integers in the range ``[0, 255]``. Defaults to ``(255, 0, 0)`` (red)."
+msgstr ""
+
+#: ../Misc.rst:169
+#: ../Misc.rst:319
+msgid "Ending RGB color as a tuple of three integers in the range ``[0, 255]``. Defaults to ``(0, 255, 0)`` (green)."
+msgstr ""
+
+#: ../Misc.rst:175
+msgid "A one-dimensional, C-contiguous NumPy array of dtype ``uint8`` and shape ``(length * 3,)``. The array owns its data and stores pixels as consecutive RGB byte triplets:"
+msgstr ""
+
+#: ../Misc.rst:183
+msgid "If ``length`` is less than or equal to 1, or if either color tuple is invalid or contains channel values outside the range ``[0, 255]``."
+msgstr ""
+
+#: ../Misc.rst:187
+msgid "Gradient computation is delegated to a low-level Cython kernel."
+msgstr ""
+
+#: ../Misc.rst:188
+msgid "The Python color tuples are unpacked internally before being passed to the kernel."
+msgstr ""
+
+#: ../Misc.rst:189
+msgid "Fixed-point arithmetic is used to reduce floating-point computation overhead."
+msgstr ""
+
+#: ../Misc.rst:190
+msgid "The returned array is suitable for direct use with low-level image and pixel-processing APIs."
+msgstr ""
+
+#: ../Misc.rst:191
+#: ../Misc.rst:265
+#: ../Misc.rst:432
+msgid "The function is declared ``inline`` for efficient execution."
+msgstr ""
+
+#: ../Misc.rst:197
+msgid "Generates a one-dimensional linear RGBA gradient by interpolating between two specified colors over the requested number of pixels."
+msgstr ""
+
+#: ../Misc.rst:199
+msgid "The function computes the gradient using the Cython-optimized ``create_line_gradient_rgba_c`` routine. Each pixel is represented by four consecutive unsigned 8-bit values in RGBA order: red, green, blue, and alpha."
+msgstr ""
+
+#: ../Misc.rst:201
+msgid "Each channel is interpolated independently from its starting value to its ending value across the horizontal gradient. The result is returned as a new, contiguous, one-dimensional NumPy array."
+msgstr ""
+
+#: ../Misc.rst:233
+msgid "Starting RGBA color as a tuple of four integers in the range ``[0, 255]``. Defaults to ``(255, 0, 0, 255)`` (opaque red)."
+msgstr ""
+
+#: ../Misc.rst:234
+msgid "Ending RGBA color as a tuple of four integers in the range ``[0, 255]``. Defaults to ``(0, 255, 0, 0)`` (transparent green)."
+msgstr ""
+
+#: ../Misc.rst:240
+msgid "A new, one-dimensional, C-contiguous NumPy array of dtype ``uint8`` and shape ``(length * 4,)``. Each consecutive group of four elements represents one pixel in RGBA order:"
+msgstr ""
+
+#: ../Misc.rst:246
+msgid "The returned array owns its data and can be modified independently of the internal C buffer."
+msgstr ""
+
+#: ../Misc.rst:250
+msgid "If ``length`` is less than or equal to 1, if either color argument is not a tuple of four integers, or if any RGBA component is outside the range ``[0, 255]``."
+msgstr ""
+
+#: ../Misc.rst:254
+msgid "Gradient computation is delegated to the low-level ``create_line_gradient_rgba_c`` routine."
+msgstr ""
+
+#: ../Misc.rst:255
+#: ../Misc.rst:422
+msgid "Each RGBA channel is interpolated independently using linear interpolation:"
+msgstr ""
+
+#: ../Misc.rst:257
+#: ../Misc.rst:424
+msgid "value = start + t \\times (end - start)"
+msgstr ""
+
+#: ../Misc.rst:261
+msgid "where ``t`` varies from ``0`` to ``1`` across the gradient."
+msgstr ""
+
+#: ../Misc.rst:262
+msgid "The implementation operates without holding the Python GIL and may use ``prange`` for parallel processing."
+msgstr ""
+
+#: ../Misc.rst:263
+msgid "The returned NumPy array is contiguous and owns its data."
+msgstr ""
+
+#: ../Misc.rst:264
+msgid "The output can be passed directly to ``pygame.image.frombuffer()`` to create an RGBA surface."
+msgstr ""
+
+#: ../Misc.rst:271
+msgid "Generates a Pygame surface containing a smooth horizontal RGB gradient between two specified colors."
+msgstr ""
+
+#: ../Misc.rst:273
+msgid "The function computes the gradient for a single horizontal row using the Cython-optimized ``horizontal_rgb_gradient_c`` routine. The generated row is then duplicated vertically using fast memory copying (``memcpy``) to produce the requested surface dimensions."
+msgstr ""
+
+#: ../Misc.rst:275
+msgid "The underlying implementation uses fixed-point arithmetic with 16-bit fractional precision to reduce per-pixel floating-point operations. The computation runs without holding the Python GIL and may use parallel execution through ``prange``, depending on the build configuration."
+msgstr ""
+
+#: ../Misc.rst:277
+msgid "An optional preallocated buffer can be supplied to avoid repeated memory allocations. When ``convert=False``, the returned surface directly references the RGB buffer without copying its pixel data."
+msgstr ""
+
+#: ../Misc.rst:316
+#: ../Misc.rst:399
+msgid "Width of the gradient surface in pixels. Must be greater than 1."
+msgstr ""
+
+#: ../Misc.rst:317
+#: ../Misc.rst:400
+msgid "Height of the gradient surface in pixels. Must be greater than 0."
+msgstr ""
+
+#: ../Misc.rst:320
+msgid "If ``True``, converts the resulting surface using ``Surface.convert()``, producing a copy optimized for blitting to the current display without an alpha channel. If ``False``, uses the surface returned by ``pygame.image.frombuffer()`` directly, without an additional pixel-data copy."
+msgstr ""
+
+#: ../Misc.rst:321
+msgid "Optional preallocated writable buffer used to store the gradient. The buffer must support the Python buffer protocol, be contiguous, contain one-dimensional ``uint8`` data, and have exactly ``w * h * 3`` elements. If omitted, a new buffer is allocated internally."
+msgstr ""
+
+#: ../Misc.rst:327
+msgid "A 24-bit RGB Pygame surface of dimensions ``(w, h)`` containing the horizontal gradient."
+msgstr ""
+
+#: ../Misc.rst:331
+msgid "If ``w`` is less than or equal to 1, ``h`` is less than or equal to 0, either RGB color tuple is invalid, a color component is outside ``[0, 255]``, or ``rgb_buffer`` is incompatible or non-contiguous."
+msgstr ""
+
+#: ../Misc.rst:332
+msgid "If ``rgb_buffer`` does not support the Python buffer protocol."
+msgstr ""
+
+#: ../Misc.rst:336
+msgid "Only RGB components are generated; the output has no alpha channel."
+msgstr ""
+
+#: ../Misc.rst:337
+msgid "The gradient is calculated once for a single row and duplicated vertically using ``memcpy``."
+msgstr ""
+
+#: ../Misc.rst:338
+msgid "Fixed-point arithmetic with 16-bit fractional precision is used to reduce floating-point overhead."
+msgstr ""
+
+#: ../Misc.rst:339
+msgid "The core implementation runs without holding the Python GIL and may use ``prange`` for parallel execution, depending on the build configuration."
+msgstr ""
+
+#: ../Misc.rst:340
+msgid "With ``convert=False``, the returned surface shares memory with the underlying buffer. Modifying the buffer directly modifies the surface."
+msgstr ""
+
+#: ../Misc.rst:341
+msgid "The buffer must remain alive for as long as the surface references it."
+msgstr ""
+
+#: ../Misc.rst:342
+msgid "With ``convert=True``, ``Surface.convert()`` creates a converted copy of the surface."
+msgstr ""
+
+#: ../Misc.rst:343
+msgid "Reusing ``rgb_buffer`` across calls can reduce memory allocations in performance-critical applications."
+msgstr ""
+
+#: ../Misc.rst:350
+msgid "Generates a Pygame surface containing a smooth horizontal RGBA gradient between two specified colors."
+msgstr ""
+
+#: ../Misc.rst:352
+msgid "The function performs linear interpolation independently across the red, green, blue, and alpha channels, transitioning from ``color_start`` on the left to ``color_end`` on the right."
+msgstr ""
+
+#: ../Misc.rst:354
+msgid "The gradient is computed for a single horizontal scanline using the Cython-optimized ``horizontal_rgba_gradient_c`` routine. The resulting scanline is then duplicated vertically using fast memory copying to produce the requested surface dimensions."
+msgstr ""
+
+#: ../Misc.rst:356
+msgid "An optional existing Pygame surface can be supplied through ``surf`` to reuse its pixel buffer and reduce memory allocations. When ``convert=False``, the surface returned by ``pygame.image.frombuffer()`` directly references the underlying buffer without copying the pixel data."
+msgstr ""
+
+#: ../Misc.rst:401
+msgid "Starting RGBA color as a tuple of four integers in the range ``[0, 255]``. Defaults to ``(255, 0, 0, 255)`` (fully opaque red)."
+msgstr ""
+
+#: ../Misc.rst:402
+msgid "Ending RGBA color as a tuple of four integers in the range ``[0, 255]``. Defaults to ``(0, 255, 0, 0)`` (fully transparent green)."
+msgstr ""
+
+#: ../Misc.rst:403
+msgid "If ``True``, converts the resulting surface using ``Surface.convert_alpha()``, producing a new surface optimized for blitting with per-pixel alpha. If ``False``, uses the surface returned by ``pygame.image.frombuffer()`` directly without copying the pixel data."
+msgstr ""
+
+#: ../Misc.rst:404
+msgid "Optional existing writable 32-bit surface whose pixel buffer is reused for the gradient. It must provide four bytes per pixel and sufficient buffer capacity for ``w * h * 4`` bytes."
+msgstr ""
+
+#: ../Misc.rst:410
+msgid "A 32-bit RGBA Pygame surface of dimensions ``(w, h)`` containing the generated horizontal gradient."
+msgstr ""
+
+#: ../Misc.rst:414
+msgid "If ``w`` is less than or equal to 1, ``h`` is less than or equal to 0, either color argument is not a tuple of four integers, or any RGBA component is outside the range ``[0, 255]``."
+msgstr ""
+
+#: ../Misc.rst:415
+msgid "If ``surf`` does not provide a compatible writable buffer."
+msgstr ""
+
+#: ../Misc.rst:419
+msgid "The gradient is computed once for a single scanline and duplicated vertically using fast memory copying (such as ``memcpy``)."
+msgstr ""
+
+#: ../Misc.rst:420
+msgid "The core implementation runs without holding the Python Global Interpreter Lock (GIL)."
+msgstr ""
+
+#: ../Misc.rst:421
+msgid "Fixed-point arithmetic, typically with 16-bit fractional precision, is used to reduce floating-point overhead and provide deterministic results across platforms."
+msgstr ""
+
+#: ../Misc.rst:428
+msgid "where ``t`` varies from ``0.0`` to ``1.0`` across the horizontal axis."
+msgstr ""
+
+#: ../Misc.rst:429
+msgid "Alpha is interpolated in the same way as the RGB channels, allowing smooth transparency transitions such as fade-in and fade-out effects."
+msgstr ""
+
+#: ../Misc.rst:430
+msgid "When ``convert=False``, the returned surface directly references the underlying buffer. The buffer must remain alive for the lifetime of the surface."
+msgstr ""
+
+#: ../Misc.rst:431
+msgid "Supplying ``surf`` allows an existing surface buffer to be reused, reducing memory allocations in performance-critical applications."
+msgstr ""
+
+#: ../Misc.rst:438
+msgid "Generates a radial RGB gradient and returns it as a 24-bit Pygame surface."
+msgstr ""
+
+#: ../Misc.rst:440
+msgid "The function creates a radial gradient centered at the normalized coordinates ``(offset_x, offset_y)``. For each pixel, its distance from the specified center is calculated and mapped to an index in a one-dimensional RGB gradient array. The corresponding RGB color is then used to generate the output pixel."
+msgstr ""
+
+#: ../Misc.rst:442
+msgid "The one-dimensional gradient can be supplied through ``precomputed_gradient`` to avoid generating it repeatedly. If no precomputed gradient is provided, the function generates one internally using ``color_start`` and ``color_end``."
+msgstr ""
+
+#: ../Misc.rst:444
+msgid "The ``scale_factor`` parameter controls how radial distances are mapped across the gradient, while ``threads`` specifies the number of threads used for parallel pixel processing."
+msgstr ""
+
+#: ../Misc.rst:483
+#: ../Misc.rst:573
+msgid "Width of the output surface in pixels. Must be greater than 1."
+msgstr ""
+
+#: ../Misc.rst:484
+#: ../Misc.rst:574
+msgid "Height of the output surface in pixels. Must be greater than 1."
+msgstr ""
+
+#: ../Misc.rst:485
+#: ../Misc.rst:575
+msgid "Horizontal position of the radial gradient center, expressed in normalized coordinates ``[0.0, 1.0]``. Defaults to ``0.5``."
+msgstr ""
+
+#: ../Misc.rst:486
+#: ../Misc.rst:576
+msgid "Vertical position of the radial gradient center, expressed in normalized coordinates ``[0.0, 1.0]``. Defaults to ``0.5``."
+msgstr ""
+
+#: ../Misc.rst:487
+msgid "Starting RGB color of the gradient, represented by three integer components. Defaults to ``(255, 0, 0)``."
+msgstr ""
+
+#: ../Misc.rst:488
+msgid "Ending RGB color of the gradient, represented by three integer components. Defaults to ``(0, 0, 0)``."
+msgstr ""
+
+#: ../Misc.rst:489
+msgid "Optional one-dimensional RGB gradient array of shape ``(N * 3,)`` and dtype ``uint8``. If omitted, the gradient is generated internally."
+msgstr ""
+
+#: ../Misc.rst:490
+msgid "Scaling factor applied to the radial distance when mapping pixels to gradient indices. Defaults to ``r_max``."
+msgstr ""
+
+#: ../Misc.rst:491
+#: ../Misc.rst:581
+#: ../Misc.rst:649
+msgid "Number of threads used for parallel computation. Defaults to ``8``."
+msgstr ""
+
+#: ../Misc.rst:497
+msgid "A 24-bit RGB Pygame surface containing the generated radial gradient, with dimensions ``(w, h)``."
+msgstr ""
+
+#: ../Misc.rst:501
+#: ../Misc.rst:591
+msgid "If the dimensions, colors, or gradient format are invalid."
+msgstr ""
+
+#: ../Misc.rst:502
+#: ../Misc.rst:592
+msgid "If ``precomputed_gradient`` is not contiguous or has an unsupported data type."
+msgstr ""
+
+#: ../Misc.rst:506
+msgid "The radial center is specified using normalized coordinates rather than pixel coordinates."
+msgstr ""
+
+#: ../Misc.rst:507
+msgid "Each pixel's distance from the radial center determines its corresponding position in the one-dimensional gradient."
+msgstr ""
+
+#: ../Misc.rst:508
+msgid "Supplying ``precomputed_gradient`` allows an existing RGB gradient to be reused."
+msgstr ""
+
+#: ../Misc.rst:509
+msgid "The gradient is generated internally when ``precomputed_gradient`` is ``None``."
+msgstr ""
+
+#: ../Misc.rst:510
+msgid "The ``scale_factor`` controls the radial distance mapping."
+msgstr ""
+
+#: ../Misc.rst:511
+msgid "The ``threads`` parameter controls the number of threads used for parallel processing."
+msgstr ""
+
+#: ../Misc.rst:512
+msgid "The output is a 24-bit RGB surface without an alpha channel."
+msgstr ""
+
+#: ../Misc.rst:518
+msgid "Generates a radial RGBA gradient and returns it as a 32-bit Pygame surface."
+msgstr ""
+
+#: ../Misc.rst:520
+msgid "The function creates a radial gradient centered at the normalized coordinates ``(offset_x, offset_y)``. Each pixel is assigned a color according to its radial distance from the specified center, using a one-dimensional precomputed RGBA gradient as the color lookup source."
+msgstr ""
+
+#: ../Misc.rst:522
+msgid "Pixel positions are evaluated in normalized coordinate space:"
+msgstr ""
+
+#: ../Misc.rst:524
+msgid "n_x = \\frac{i}{w} - offset_x\n"
+"\n"
+"n_y = \\frac{j}{h} - offset_y"
+msgstr ""
+
+#: ../Misc.rst:530
+msgid "The distance from the center determines the corresponding index in the one-dimensional gradient array. The gradient can be supplied through ``precomputed_gradient`` or generated internally using ``color_start`` and ``color_end``."
+msgstr ""
+
+#: ../Misc.rst:532
+msgid "Each pixel is computed independently, making the function suitable for parallel processing using Cython's ``prange``."
+msgstr ""
+
+#: ../Misc.rst:577
+msgid "Starting RGBA color, represented by four integer components. Defaults to ``(255, 0, 0, 255)``."
+msgstr ""
+
+#: ../Misc.rst:578
+msgid "Ending RGBA color, represented by four integer components. Defaults to ``(0, 0, 0, 0)``."
+msgstr ""
+
+#: ../Misc.rst:579
+msgid "Optional one-dimensional RGBA gradient array of dtype ``uint8`` and shape ``(N * 4,)``. The array must use RGBA channel ordering. If omitted, the gradient is generated internally."
+msgstr ""
+
+#: ../Misc.rst:580
+msgid "Scaling factor controlling the spread of the radial gradient. Defaults to ``r_max``."
+msgstr ""
+
+#: ../Misc.rst:587
+msgid "A 32-bit RGBA Pygame surface containing the generated radial gradient, with dimensions ``(w, h)``."
+msgstr ""
+
+#: ../Misc.rst:596
+msgid "The radial center is specified using normalized coordinates."
+msgstr ""
+
+#: ../Misc.rst:597
+msgid "Each pixel's radial distance determines its corresponding position in the one-dimensional RGBA gradient."
+msgstr ""
+
+#: ../Misc.rst:598
+msgid "The gradient array must be flat, contiguous, and use RGBA channel ordering."
+msgstr ""
+
+#: ../Misc.rst:599
+msgid "An existing gradient can be supplied through ``precomputed_gradient`` to avoid generating it internally."
+msgstr ""
+
+#: ../Misc.rst:600
+msgid "If ``precomputed_gradient`` is ``None``, the gradient is generated from ``color_start`` and ``color_end``."
+msgstr ""
+
+#: ../Misc.rst:601
+msgid "The ``scale_factor`` parameter controls the spread of the radial gradient."
+msgstr ""
+
+#: ../Misc.rst:602
+msgid "Each pixel is computed independently, allowing parallel execution using ``prange``."
+msgstr ""
+
+#: ../Misc.rst:603
+msgid "The output is a 32-bit RGBA surface with an alpha channel."
+msgstr ""
+
+#: ../Misc.rst:609
+msgid "Generates a radial RGB gradient using quadrant symmetry to reduce pixel computation."
+msgstr ""
+
+#: ../Misc.rst:611
+msgid "Instead of calculating the entire image, the function computes only the top-left quarter of the gradient and mirrors the resulting pixel data into the other three quadrants (north-east, south-east, and south-west). This approach reduces the amount of gradient computation by approximately four times compared with processing every pixel independently."
+msgstr ""
+
+#: ../Misc.rst:613
+msgid "Colors are sampled from a one-dimensional RGB lookup table (``gradient_lut``). The lookup table can be supplied as a precomputed buffer or generated internally from ``color_start`` and ``color_end``."
+msgstr ""
+
+#: ../Misc.rst:615
+msgid "The implementation uses Cython's ``prange`` for parallel processing and ``memcpy`` for efficient copying of RGB pixel data between quadrants."
+msgstr ""
+
+#: ../Misc.rst:643
+#: ../Misc.rst:705
+msgid "Width of the output image in pixels."
+msgstr ""
+
+#: ../Misc.rst:644
+#: ../Misc.rst:706
+msgid "Height of the output image in pixels."
+msgstr ""
+
+#: ../Misc.rst:645
+msgid "Starting RGB color of the gradient, represented as ``(R, G, B)``. Defaults to ``(255, 0, 0)``."
+msgstr ""
+
+#: ../Misc.rst:646
+msgid "Ending RGB color of the gradient, represented as ``(R, G, B)``. Defaults to ``(0, 0, 0)``."
+msgstr ""
+
+#: ../Misc.rst:647
+msgid "Optional one-dimensional ``uint8`` RGB lookup table containing interleaved RGB values (``R, G, B, R, G, B, ...``). If omitted, the lookup table is generated internally."
+msgstr ""
+
+#: ../Misc.rst:648
+msgid "Scaling factor controlling the effective radius and spread of the gradient. Larger values stretch the gradient outward. Defaults to ``1.4``."
+msgstr ""
+
+#: ../Misc.rst:655
+msgid "An image-like RGB buffer with C-contiguous memory layout and dimensions ``(h, w, 3)``."
+msgstr ""
+
+#: ../Misc.rst:659
+msgid "Only the top-left quarter of the image is computed directly."
+msgstr ""
+
+#: ../Misc.rst:660
+#: ../Misc.rst:722
+msgid "The computed quadrant is mirrored into the other three quadrants to produce the complete radial gradient."
+msgstr ""
+
+#: ../Misc.rst:661
+msgid "Quadrant symmetry reduces the amount of pixel computation by approximately four times."
+msgstr ""
+
+#: ../Misc.rst:662
+msgid "The implementation uses ``prange`` for parallel processing, with quadrant partitioning to avoid conflicting writes."
+msgstr ""
+
+#: ../Misc.rst:663
+msgid "``memcpy`` is used to copy RGB pixel data efficiently, with three bytes per pixel."
+msgstr ""
+
+#: ../Misc.rst:664
+msgid "The RGB lookup table uses interleaved channel ordering."
+msgstr ""
+
+#: ../Misc.rst:665
+msgid "The ``scale_factor`` parameter controls the effective radial spread."
+msgstr ""
+
+#: ../Misc.rst:671
+msgid "Generates a radial RGBA gradient using quadrant symmetry and a one-dimensional lookup table."
+msgstr ""
+
+#: ../Misc.rst:673
+msgid "The function computes the gradient for the top-left quadrant only, then mirrors the result into the other three quadrants (north-east, south-east, and south-west). This approach reduces the amount of gradient computation by approximately four times compared with processing the entire image."
+msgstr ""
+
+#: ../Misc.rst:675
+msgid "Colors are sampled from a one-dimensional RGBA lookup table (``gradient_lut``). Each lookup-table entry consists of four consecutive bytes in RGBA order (red, green, blue, alpha). The lookup table can be supplied as a precomputed buffer or generated internally from ``color_start`` and ``color_end``."
+msgstr ""
+
+#: ../Misc.rst:677
+msgid "The implementation uses Cython's ``prange`` for parallel processing and ``memcpy`` for efficient pixel writes."
+msgstr ""
+
+#: ../Misc.rst:707
+msgid "Starting RGBA color, represented as ``(R, G, B, A)``. Defaults to ``(255, 0, 0, 255)``."
+msgstr ""
+
+#: ../Misc.rst:708
+msgid "Ending RGBA color, represented as ``(R, G, B, A)``. Defaults to ``(0, 0, 0, 0)``."
+msgstr ""
+
+#: ../Misc.rst:709
+msgid "Optional one-dimensional ``uint8`` RGBA lookup table containing interleaved channel values (``R, G, B, A, R, G, B, A, ...``). If omitted, the lookup table is generated internally."
+msgstr ""
+
+#: ../Misc.rst:710
+msgid "Controls the radial spread of the gradient. Larger values stretch the gradient outward. Defaults to ``1.4``."
+msgstr ""
+
+#: ../Misc.rst:711
+msgid "Number of threads used for parallel computation with ``prange``. Defaults to ``8``."
+msgstr ""
+
+#: ../Misc.rst:717
+msgid "An image-like RGBA buffer with C-contiguous memory layout and dimensions ``(h, w, 4)``."
+msgstr ""
+
+#: ../Misc.rst:721
+msgid "Only the top-left quadrant is computed directly."
+msgstr ""
+
+#: ../Misc.rst:723
+msgid "Quadrant symmetry reduces the amount of gradient computation by approximately four times."
+msgstr ""
+
+#: ../Misc.rst:724
+msgid "The lookup table uses interleaved RGBA channel ordering."
+msgstr ""
+
+#: ../Misc.rst:725
+msgid "Each pixel occupies four bytes: red, green, blue, and alpha."
+msgstr ""
+
+#: ../Misc.rst:726
+msgid "``memcpy`` is used for efficient pixel writes."
+msgstr ""
+
+#: ../Misc.rst:727
+msgid "The implementation uses ``prange`` for parallel processing."
+msgstr ""
+
+#: ../Misc.rst:728
+msgid "Quadrant partitioning prevents overlapping writes during parallel execution."
+msgstr ""
+
+#: ../Misc.rst:734
+msgid "Returns a new Pygame surface with its pixel data cyclically shifted horizontally, vertically, or in both directions."
+msgstr ""
+
+#: ../Misc.rst:736
+msgid "The function shifts the input surface by the specified offsets. Pixels that move beyond an image boundary wrap around and reappear on the opposite side, producing a toroidal scrolling effect."
+msgstr ""
+
+#: ../Misc.rst:738
+msgid "The function supports 24-bit RGB surfaces and 32-bit surfaces with per-pixel alpha. It automatically adapts to the input format and preserves the pixel data, including the alpha channel when present."
+msgstr ""
+
+#: ../Misc.rst:740
+msgid "The operation uses low-level memory operations such as ``memcpy`` to copy pixel data, avoiding slower pixel-by-pixel Python processing."
+msgstr ""
+
+#: ../Misc.rst:762
+msgid "Input Pygame surface. Supported formats are 24-bit RGB and 32-bit surfaces with per-pixel alpha."
+msgstr ""
+
+#: ../Misc.rst:763
+#: ../Misc.rst:825
+msgid "Horizontal shift in pixels. Positive values shift right; negative values shift left."
+msgstr ""
+
+#: ../Misc.rst:764
+#: ../Misc.rst:826
+msgid "Vertical shift in pixels. Positive values shift down; negative values shift up."
+msgstr ""
+
+#: ../Misc.rst:770
+msgid "A new Pygame surface containing the cyclically shifted image. The output retains the input format: 24-bit RGB or 32-bit with per-pixel alpha."
+msgstr ""
+
+#: ../Misc.rst:774
+#: ../Misc.rst:889
+msgid "If ``surface`` is not an instance of ``pygame.Surface``."
+msgstr ""
+
+#: ../Misc.rst:778
+msgid "The input surface is not modified; the function returns a new surface."
+msgstr ""
+
+#: ../Misc.rst:779
+msgid "Pixels shifted beyond the image boundaries wrap around to the opposite edges."
+msgstr ""
+
+#: ../Misc.rst:780
+msgid "The operation supports horizontal and vertical shifts simultaneously."
+msgstr ""
+
+#: ../Misc.rst:781
+msgid "The alpha channel is preserved for supported 32-bit surfaces."
+msgstr ""
+
+#: ../Misc.rst:782
+msgid "The implementation uses low-level memory operations such as ``memcpy`` for efficient buffer copying."
+msgstr ""
+
+#: ../Misc.rst:783
+msgid "The function is designed to be faster than pixel-by-pixel Python implementations."
+msgstr ""
+
+#: ../Misc.rst:789
+msgid "Performs a cyclic (wrap-around) shift of a contiguous raw pixel buffer."
+msgstr ""
+
+#: ../Misc.rst:791
+msgid "This Python-accessible wrapper delegates the scrolling operation to the optimized low-level implementation ``scroll_buffer_c``. The buffer is shifted horizontally and vertically using toroidal wrapping: pixels that move beyond an image boundary reappear on the opposite side."
+msgstr ""
+
+#: ../Misc.rst:793
+msgid "The input buffer must be tightly packed, with no padding between rows. Its expected size is ``h * w * byte_size`` bytes."
+msgstr ""
+
+#: ../Misc.rst:824
+msgid "Input contiguous, one-dimensional pixel buffer. Its size must be ``h * w * byte_size`` bytes."
+msgstr ""
+
+#: ../Misc.rst:827
+msgid "Image height in pixels (number of rows)."
+msgstr ""
+
+#: ../Misc.rst:828
+msgid "Image width in pixels (number of columns)."
+msgstr ""
+
+#: ../Misc.rst:829
+msgid "Number of bytes per pixel. Use ``3`` for RGB or ``4`` for RGBA with per-pixel alpha."
+msgstr ""
+
+#: ../Misc.rst:835
+msgid "A newly allocated, contiguous one-dimensional buffer containing the cyclically shifted pixel data."
+msgstr ""
+
+#: ../Misc.rst:839
+msgid "This function is a public wrapper around the optimized low-level implementation ``scroll_buffer_c``."
+msgstr ""
+
+#: ../Misc.rst:840
+msgid "The input buffer must be tightly packed, without row padding."
+msgstr ""
+
+#: ../Misc.rst:841
+msgid "The expected buffer size is ``h * w * byte_size`` bytes."
+msgstr ""
+
+#: ../Misc.rst:842
+msgid "The function performs no input validation for performance reasons."
+msgstr ""
+
+#: ../Misc.rst:843
+msgid "The returned buffer is newly allocated; the source buffer is used as input."
+msgstr ""
+
+#: ../Misc.rst:849
+msgid "Performs an in-place cyclic (wrap-around) scroll of a Pygame surface."
+msgstr ""
+
+#: ../Misc.rst:851
+msgid "The function shifts the surface pixel data horizontally and/or vertically using toroidal wrapping. Pixels that move beyond one edge reappear on the opposite edge. The operation directly modifies the original surface without creating a separate output surface."
+msgstr ""
+
+#: ../Misc.rst:853
+msgid "Both 24-bit RGB surfaces (3 bytes per pixel) and 32-bit surfaces with per-pixel alpha (4 bytes per pixel) are supported. The function determines the pixel size dynamically using ``surface.get_bytesize()`` to perform the appropriate memory operations."
+msgstr ""
+
+#: ../Misc.rst:855
+msgid "Pixel data is accessed directly through ``surface.get_view('3')``, avoiding Python-level pixel copying."
+msgstr ""
+
+#: ../Misc.rst:877
+msgid "Pygame surface to scroll. Supported formats are 24-bit RGB and 32-bit surfaces with per-pixel alpha."
+msgstr ""
+
+#: ../Misc.rst:878
+#: ../Misc.rst:939
+#: ../Misc.rst:994
+msgid "Horizontal displacement in pixels. Positive values shift left; negative values shift right."
+msgstr ""
+
+#: ../Misc.rst:879
+#: ../Misc.rst:940
+#: ../Misc.rst:995
+msgid "Vertical displacement in pixels. Positive values shift up; negative values shift down."
+msgstr ""
+
+#: ../Misc.rst:885
+msgid "The original surface is modified directly. No new surface is returned."
+msgstr ""
+
+#: ../Misc.rst:890
+msgid "If the surface does not provide a compatible pixel view."
+msgstr ""
+
+#: ../Misc.rst:894
+msgid "The operation modifies the original surface in place."
+msgstr ""
+
+#: ../Misc.rst:895
+msgid "Pixels shifted beyond the surface boundaries wrap around to the opposite edges."
+msgstr ""
+
+#: ../Misc.rst:896
+msgid "The function supports 24-bit RGB and 32-bit surfaces with per-pixel alpha."
+msgstr ""
+
+#: ../Misc.rst:897
+msgid "The pixel size is determined dynamically using ``surface.get_bytesize()``."
+msgstr ""
+
+#: ../Misc.rst:898
+msgid "Pixel data is accessed through ``surface.get_view('3')``."
+msgstr ""
+
+#: ../Misc.rst:899
+msgid "Direct memory access avoids Python-level pixel copying."
+msgstr ""
+
+#: ../Misc.rst:900
+msgid "The alpha channel is preserved when scrolling supported 32-bit surfaces."
+msgstr ""
+
+#: ../Misc.rst:901
+msgid "The implementation is designed to be faster than high-level pixel manipulation methods."
+msgstr ""
+
+#: ../Misc.rst:907
+msgid "Performs an in-place cyclic shift (roll) of a three-dimensional image array."
+msgstr ""
+
+#: ../Misc.rst:909
+msgid "The function shifts the image horizontally by ``dx`` and vertically by ``dy``, using toroidal wrapping. Pixels that move beyond an array boundary reappear on the opposite side. The input array is modified directly."
+msgstr ""
+
+#: ../Misc.rst:911
+msgid "The function supports 24-bit RGB images and 32-bit RGBA images with per-pixel alpha. By default, it processes three bytes per pixel. Set ``format_32=True`` to use four bytes per pixel."
+msgstr ""
+
+#: ../Misc.rst:913
+msgid "The expected array layout is ``(w, h, 3)``, as typically returned by ``pygame.surfarray.pixels3d``. For 32-bit images, the underlying surface must be converted using ``Surface.convert_alpha()`` and contain a valid per-pixel alpha channel."
+msgstr ""
+
+#: ../Misc.rst:938
+msgid "Three-dimensional unsigned 8-bit image array or memory view, typically with shape ``(w, h, 3)``. For RGBA processing, the array must provide access to four bytes per pixel."
+msgstr ""
+
+#: ../Misc.rst:941
+msgid "If ``True``, processes four bytes per pixel (RGBA with per-pixel alpha). If ``False``, processes three bytes per pixel (RGB). Defaults to ``False``."
+msgstr ""
+
+#: ../Misc.rst:947
+msgid "The input array is modified directly. No new array is returned."
+msgstr ""
+
+#: ../Misc.rst:951
+msgid "If the input is not a NumPy array or memory view."
+msgstr ""
+
+#: ../Misc.rst:952
+msgid "If the array shape or data type is invalid."
+msgstr ""
+
+#: ../Misc.rst:956
+msgid "The operation is performed in place."
+msgstr ""
+
+#: ../Misc.rst:957
+msgid "Pixels shifted beyond the array boundaries wrap around to the opposite side."
+msgstr ""
+
+#: ../Misc.rst:958
+msgid "The expected array layout is ``(w, h, 3)``, matching the typical output of ``pygame.surfarray.pixels3d``."
+msgstr ""
+
+#: ../Misc.rst:959
+msgid "Set ``format_32=True`` when processing a 32-bit RGBA surface with a valid per-pixel alpha channel."
+msgstr ""
+
+#: ../Misc.rst:960
+msgid "The underlying surface should be converted using ``Surface.convert_alpha()`` for 32-bit processing."
+msgstr ""
+
+#: ../Misc.rst:961
+msgid "The function uses three bytes per pixel in RGB mode and four bytes per pixel in RGBA mode."
+msgstr ""
+
+#: ../Misc.rst:967
+msgid "Performs an in-place toroidal (wrap-around) shift of a two-dimensional alpha channel array."
+msgstr ""
+
+#: ../Misc.rst:969
+msgid "This function provides a Python-accessible wrapper for the optimized low-level C kernel. It shifts the alpha values horizontally by ``dx`` and vertically by ``dy``. Values that move beyond an array boundary wrap around to the opposite side."
+msgstr ""
+
+#: ../Misc.rst:971
+msgid "The input array is modified directly, without allocating a new array. It is intended for per-pixel transparency buffers obtained from ``pixel_alpha`` or ``array_alpha``."
+msgstr ""
+
+#: ../Misc.rst:973
+msgid "Alpha values represent pixel transparency:"
+msgstr ""
+
+#: ../Misc.rst:975
+msgid "``0``: Fully transparent."
+msgstr ""
+
+#: ../Misc.rst:976
+msgid "``255``: Fully opaque."
+msgstr ""
+
+#: ../Misc.rst:993
+msgid "Two-dimensional unsigned 8-bit array containing per-pixel alpha values."
+msgstr ""
+
+#: ../Misc.rst:1001
+msgid "The input alpha array is modified directly. No new array is returned."
+msgstr ""
+
+#: ../Misc.rst:1005
+msgid "The operation uses toroidal wrapping at the array boundaries."
+msgstr ""
+
+#: ../Misc.rst:1006
+msgid "The input array is modified in place."
+msgstr ""
+
+#: ../Misc.rst:1007
+msgid "No additional array allocation is performed."
+msgstr ""
+
+#: ../Misc.rst:1008
+msgid "The function acts as a Python-accessible wrapper for the optimized C kernel."
+msgstr ""
+
+#: ../Misc.rst:1009
+msgid "Intended for alpha buffers produced by ``pixel_alpha`` and ``array_alpha``."
+msgstr ""
+
+#: ../Misc.rst:1015
+msgid "Converts three 8-bit RGB color components into a packed 32-bit unsigned integer."
+msgstr ""
+
+#: ../Misc.rst:1017
+msgid "Each color component is stored in one byte of the resulting integer using bit shifting. The packed value follows the ``0xRRGGBB`` representation:"
+msgstr ""
+
+#: ../Misc.rst:1019
+msgid "Red occupies bits ``[23:16]``."
+msgstr ""
+
+#: ../Misc.rst:1020
+msgid "Green occupies bits ``[15:8]``."
+msgstr ""
+
+#: ../Misc.rst:1021
+msgid "Blue occupies bits ``[7:0]``."
+msgstr ""
+
+#: ../Misc.rst:1023
+msgid "The function is declared ``inline`` to minimize call overhead and ``nogil`` so it can be called from Cython code running without the Global Interpreter Lock."
+msgstr ""
+
+#: ../Misc.rst:1038
+msgid "Red channel value in the range ``[0, 255]``."
+msgstr ""
+
+#: ../Misc.rst:1039
+msgid "Green channel value in the range ``[0, 255]``."
+msgstr ""
+
+#: ../Misc.rst:1040
+msgid "Blue channel value in the range ``[0, 255]``."
+msgstr ""
+
+#: ../Misc.rst:1046
+msgid "Packed RGB color represented as a 32-bit unsigned integer in ``0xRRGGBB`` format."
+msgstr ""
+
+#: ../Misc.rst:1050
+msgid "Each RGB component occupies exactly eight bits."
+msgstr ""
+
+#: ../Misc.rst:1051
+msgid "The function uses bit shifting and bitwise OR operations to pack the components."
+msgstr ""
+
+#: ../Misc.rst:1052
+msgid "The ``inline`` declaration minimizes function call overhead."
+msgstr ""
+
+#: ../Misc.rst:1053
+msgid "The ``nogil`` declaration allows the function to be called from Cython code executing without the GIL."
+msgstr ""
+
+#: ../Misc.rst:1054
+msgid "Explicit integer casting can be used internally to ensure the intended bit-shifting behavior."
+msgstr ""
+
+#: ../Misc.rst:1060
+msgid "Converts a packed 32-bit unsigned integer into its three RGB color components."
+msgstr ""
+
+#: ../Misc.rst:1062
+msgid "The function extracts the red, green, and blue values from the packed integer and returns them as a tuple of unsigned 8-bit integers. Each component is in the range ``[0, 255]``."
+msgstr ""
+
+#: ../Misc.rst:1064
+msgid "The packed integer uses the ``0xRRGGBB`` representation, where red occupies bits ``[23:16]``, green occupies bits ``[15:8]``, and blue occupies bits ``[7:0]``."
+msgstr ""
+
+#: ../Misc.rst:1066
+msgid "The function is declared ``inline`` to minimize call overhead and ``nogil`` so it can be called from Cython code executing without the Global Interpreter Lock."
+msgstr ""
+
+#: ../Misc.rst:1082
+msgid "Packed 32-bit unsigned integer representing an RGB color."
+msgstr ""
+
+#: ../Misc.rst:1088
+msgid "A tuple containing three unsigned 8-bit integers in the order ``(red, green, blue)``, each in the range ``[0, 255]``."
+msgstr ""
+
+#: ../Misc.rst:1092
+msgid "The function extracts each RGB component using bit shifting and bit masking."
+msgstr ""
+
+#: ../Misc.rst:1093
+msgid "The returned components are ordered as red, green, and blue."
+msgstr ""
+
+#: ../Misc.rst:1094
+#: ../Misc.rst:1228
+#: ../Misc.rst:1307
+msgid "The function is declared ``inline`` to reduce function call overhead."
+msgstr ""
+
+#: ../Misc.rst:1095
+msgid "The ``nogil`` declaration allows it to be called from Cython code running without the GIL."
+msgstr ""
+
+#: ../Misc.rst:1101
+msgid "Generates a random integer within the inclusive range ``[lower, upper]`` using a thread-local random number generator."
+msgstr ""
+
+#: ../Misc.rst:1103
+msgid "This function is a fast, thread-safe, GIL-free wrapper around the low-level C function ``randRangeTLS()``. The underlying implementation uses a thread-local xorshift32 pseudo-random number generator and rejection sampling to avoid modulo bias."
+msgstr ""
+
+#: ../Misc.rst:1105
+msgid "It is designed for multithreaded Cython code and can be used inside parallel loops such as ``cython.parallel.prange``."
+msgstr ""
+
+#: ../Misc.rst:1125
+#: ../Misc.rst:1296
+msgid "Inclusive lower bound of the random integer range."
+msgstr ""
+
+#: ../Misc.rst:1126
+#: ../Misc.rst:1297
+msgid "Inclusive upper bound of the random integer range."
+msgstr ""
+
+#: ../Misc.rst:1132
+msgid "A pseudo-random integer between ``lower`` and ``upper``, inclusive."
+msgstr ""
+
+#: ../Misc.rst:1136
+#: ../Misc.rst:1269
+msgid "The function is declared ``inline`` to minimize function call overhead."
+msgstr ""
+
+#: ../Misc.rst:1137
+#: ../Misc.rst:1229
+#: ../Misc.rst:1270
+#: ../Misc.rst:1308
+#: ../Misc.rst:1553
+msgid "The ``nogil`` declaration allows execution without holding the Python Global Interpreter Lock."
+msgstr ""
+
+#: ../Misc.rst:1138
+msgid "The underlying generator uses a thread-local xorshift32 RNG."
+msgstr ""
+
+#: ../Misc.rst:1139
+msgid "Rejection sampling is used to avoid modulo bias."
+msgstr ""
+
+#: ../Misc.rst:1140
+msgid "Each thread should initialize its own RNG state using ``seed_rng_tls()`` before calling this function."
+msgstr ""
+
+#: ../Misc.rst:1141
+msgid "Suitable for use in multithreaded code and Cython ``prange`` loops."
+msgstr ""
+
+#: ../Misc.rst:1147
+msgid "Initializes the thread-local random number generator (RNG) for the current thread."
+msgstr ""
+
+#: ../Misc.rst:1149
+msgid "Each thread maintains its own independent RNG state and random number sequence. This allows random number generation to be used safely in multithreaded Cython code and ``nogil`` contexts, including parallel loops implemented with ``cython.parallel.prange``."
+msgstr ""
+
+#: ../Misc.rst:1151
+msgid "A seed value of zero is accepted but is internally replaced with a safe, non-zero default value."
+msgstr ""
+
+#: ../Misc.rst:1169
+msgid "Initial seed value used to initialize the current thread's RNG state. Zero is allowed and is internally replaced with a safe, non-zero default."
+msgstr ""
+
+#: ../Misc.rst:1175
+msgid "Initializes the RNG state for the current thread. No value is returned."
+msgstr ""
+
+#: ../Misc.rst:1179
+msgid "The function is declared ``nogil`` and can execute without holding the Python Global Interpreter Lock."
+msgstr ""
+
+#: ../Misc.rst:1180
+msgid "Each thread maintains an independent random number generator state."
+msgstr ""
+
+#: ../Misc.rst:1181
+msgid "Call this function once per thread before generating random numbers."
+msgstr ""
+
+#: ../Misc.rst:1182
+msgid "Different seeds produce independent random streams."
+msgstr ""
+
+#: ../Misc.rst:1183
+msgid "No locking or synchronization is required between threads."
+msgstr ""
+
+#: ../Misc.rst:1184
+msgid "A zero seed is internally replaced with a safe, non-zero default."
+msgstr ""
+
+#: ../Misc.rst:1186
+msgid "**See Also:**"
+msgstr ""
+
+#: ../Misc.rst:1188
+msgid "``randRangeTLSFast``: Generates fast thread-safe random integers within an inclusive range."
+msgstr ""
+
+#: ../Misc.rst:1189
+msgid "``randRangeFFast``: Generates fast random floating-point values."
+msgstr ""
+
+#: ../Misc.rst:1195
+#: ../Misc.rst:1240
+msgid "Generates a random floating-point number within the half-open interval ``[lower, upper)``."
+msgstr ""
+
+#: ../Misc.rst:1197
+msgid "This function provides a high-performance alternative to Python's ``random.uniform(lower, upper)``. It delegates random number generation to the low-level C implementation ``randRangeFloatFast``, avoiding Python-level overhead and making it suitable for performance-critical numerical computations."
+msgstr ""
+
+#: ../Misc.rst:1199
+msgid "The function is declared ``inline`` and ``nogil`` to minimize call overhead and allow execution without holding the Python Global Interpreter Lock."
+msgstr ""
+
+#: ../Misc.rst:1217
+#: ../Misc.rst:1258
+msgid "Inclusive lower bound of the random range."
+msgstr ""
+
+#: ../Misc.rst:1218
+#: ../Misc.rst:1259
+msgid "Exclusive upper bound of the random range."
+msgstr ""
+
+#: ../Misc.rst:1224
+msgid "A pseudo-random floating-point value in the interval ``[lower, upper)``."
+msgstr ""
+
+#: ../Misc.rst:1230
+msgid "Random number generation is delegated to the low-level C function ``randRangeFloatFast``."
+msgstr ""
+
+#: ../Misc.rst:1231
+msgid "Assumes ``lower < upper``; no runtime validation is performed."
+msgstr ""
+
+#: ../Misc.rst:1232
+msgid "The function is not cryptographically secure."
+msgstr ""
+
+#: ../Misc.rst:1233
+msgid "Thread safety depends on the underlying RNG state implementation. If the RNG uses shared state, concurrent calls are not thread-safe."
+msgstr ""
+
+#: ../Misc.rst:1234
+msgid "For thread-local random number generation, initialize each thread's RNG state using ``seed_rng()`` before generating values."
+msgstr ""
+
+#: ../Misc.rst:1242
+msgid "This function is an optimized alternative to Python's ``random.uniform(lower, upper)``. It delegates random number generation to the external low-level C function ``randRangeFloat`` to reduce Python-level overhead and improve performance."
+msgstr ""
+
+#: ../Misc.rst:1244
+msgid "The function is declared ``inline`` and ``nogil``, allowing it to execute without holding the Python Global Interpreter Lock and making it suitable for parallel Cython computations."
+msgstr ""
+
+#: ../Misc.rst:1265
+msgid "A random floating-point value in the interval ``[lower, upper)``."
+msgstr ""
+
+#: ../Misc.rst:1271
+msgid "Random number generation is delegated to the external C function ``randRangeFloat``."
+msgstr ""
+
+#: ../Misc.rst:1272
+msgid "Designed for performance-critical numerical computations and parallel Cython code."
+msgstr ""
+
+#: ../Misc.rst:1278
+msgid "Generates a random integer within the inclusive range ``[lower, upper]``."
+msgstr ""
+
+#: ../Misc.rst:1280
+msgid "This function is an optimized alternative to Python's ``random.randint(lower, upper)``. It delegates random number generation to the external low-level C function ``randRange`` to reduce Python-level overhead and improve performance."
+msgstr ""
+
+#: ../Misc.rst:1282
+msgid "The function is declared ``inline`` to minimize function call overhead and ``nogil`` to allow execution without holding the Python Global Interpreter Lock. It is suitable for performance-critical and parallelized Cython code."
+msgstr ""
+
+#: ../Misc.rst:1303
+msgid "A random integer in the inclusive interval ``[lower, upper]``."
+msgstr ""
+
+#: ../Misc.rst:1309
+msgid "Random number generation is delegated to the external C function ``randRange``."
+msgstr ""
+
+#: ../Misc.rst:1310
+msgid "No validation is performed to check whether ``lower <= upper``."
+msgstr ""
+
+#: ../Misc.rst:1311
+msgid "Passing an invalid range may result in undefined behavior, depending on the implementation of ``randRange``."
+msgstr ""
+
+#: ../Misc.rst:1317
+msgid "Combines a flat RGB pixel buffer and a separate alpha channel buffer into a flat RGBA buffer."
+msgstr ""
+
+#: ../Misc.rst:1319
+msgid "The function merges three RGB components from ``rgb_buffer`` with one alpha component from ``alpha_channel`` for each pixel. The resulting output contains four consecutive bytes per pixel in RGBA order."
+msgstr ""
+
+#: ../Misc.rst:1321
+msgid "An optional transposition can be applied to the resulting RGBA buffer. When ``transpose_output=True``, the function allocates and returns a separate transposed buffer. Otherwise, it writes directly into the preallocated ``output_rgba_buffer``."
+msgstr ""
+
+#: ../Misc.rst:1323
+msgid "Most of the processing is performed without the Python Global Interpreter Lock. The implementation uses Cython's ``prange`` for parallel pixel processing and ``memcpy`` for efficient byte-level copying."
+msgstr ""
+
+#: ../Misc.rst:1366
+msgid "Image width in pixels (number of columns). Must be positive."
+msgstr ""
+
+#: ../Misc.rst:1367
+msgid "Image height in pixels (number of rows). Must be positive."
+msgstr ""
+
+#: ../Misc.rst:1368
+msgid "Contiguous one-dimensional RGB input buffer containing ``w * h * 3`` bytes. Each pixel is stored in RGB order."
+msgstr ""
+
+#: ../Misc.rst:1369
+msgid "Contiguous one-dimensional alpha buffer containing ``w * h`` bytes, with one alpha value per pixel."
+msgstr ""
+
+#: ../Misc.rst:1370
+msgid "Preallocated contiguous destination buffer containing at least ``w * h * 4`` bytes for the resulting RGBA data."
+msgstr ""
+
+#: ../Misc.rst:1371
+msgid "If ``True``, returns a newly allocated transposed RGBA buffer. If ``False``, returns the supplied output buffer. Defaults to ``False``."
+msgstr ""
+
+#: ../Misc.rst:1377
+msgid "A flat contiguous RGBA buffer containing four bytes per pixel in ``R, G, B, A`` order."
+msgstr ""
+
+#: ../Misc.rst:1379
+msgid "If ``transpose_output=False``, returns ``output_rgba_buffer``."
+msgstr ""
+
+#: ../Misc.rst:1380
+msgid "If ``transpose_output=True``, returns a newly allocated transposed RGBA buffer."
+msgstr ""
+
+#: ../Misc.rst:1384
+msgid "If the dimensions are invalid or the input and output buffer sizes do not match the expected sizes."
+msgstr ""
+
+#: ../Misc.rst:1388
+msgid "The input RGB buffer must contain exactly ``w * h * 3`` bytes."
+msgstr ""
+
+#: ../Misc.rst:1389
+msgid "The alpha buffer must contain exactly ``w * h`` bytes."
+msgstr ""
+
+#: ../Misc.rst:1390
+msgid "The output buffer must provide space for ``w * h * 4`` bytes."
+msgstr ""
+
+#: ../Misc.rst:1391
+msgid "All buffers must use contiguous one-dimensional memory layouts (``::1``)."
+msgstr ""
+
+#: ../Misc.rst:1392
+msgid "Most of the processing is performed without holding the Python Global Interpreter Lock."
+msgstr ""
+
+#: ../Misc.rst:1393
+msgid "Cython's ``prange`` is used for parallel pixel-wise processing."
+msgstr ""
+
+#: ../Misc.rst:1394
+msgid "``memcpy`` is used for efficient byte-level copying."
+msgstr ""
+
+#: ../Misc.rst:1395
+msgid "Transposition is performed in a separate processing pass."
+msgstr ""
+
+#: ../Misc.rst:1396
+msgid "When transposition is requested, the function returns a newly allocated buffer rather than the supplied output buffer."
+msgstr ""
+
+#: ../Misc.rst:1402
+msgid "Normalizes a two-dimensional unsigned 8-bit integer array into floating-point values in the range ``[0.0, 1.0]``."
+msgstr ""
+
+#: ../Misc.rst:1404
+msgid "Each input element, originally in the range ``[0, 255]``, is converted to a ``float32`` value by multiplying it by ``1.0 / 255.0``."
+msgstr ""
+
+#: ../Misc.rst:1406
+msgid "The function allocates a new output array and delegates the normalization computation to the low-level Cython function ``norm_2darray_c`` for improved performance."
+msgstr ""
+
+#: ../Misc.rst:1431
+msgid "Input two-dimensional unsigned 8-bit integer array or memory view, typically containing grayscale or image data with values in the range ``[0, 255]``."
+msgstr ""
+
+#: ../Misc.rst:1437
+msgid "A newly allocated two-dimensional ``float32`` memory view containing normalized values in the range ``[0.0, 1.0]``."
+msgstr ""
+
+#: ../Misc.rst:1441
+msgid "If the input array is not two-dimensional."
+msgstr ""
+
+#: ../Misc.rst:1445
+msgid "The input array is not modified."
+msgstr ""
+
+#: ../Misc.rst:1446
+msgid "A new output array is allocated for the normalized values."
+msgstr ""
+
+#: ../Misc.rst:1447
+msgid "Each element is multiplied by ``1.0 / 255.0``."
+msgstr ""
+
+#: ../Misc.rst:1448
+msgid "The computation is delegated to the low-level Cython function ``norm_2darray_c``."
+msgstr ""
+
+#: ../Misc.rst:1449
+msgid "Bounds checking and safety checks are disabled to improve execution speed."
+msgstr ""
+
+#: ../Misc.rst:1455
+msgid "Creates a Pygame surface displaying the visible light spectrum, covering wavelengths from approximately 380 nm to 750 nm."
+msgstr ""
+
+#: ../Misc.rst:1457
+msgid "The function maps visible wavelengths to their corresponding RGB color values and generates a horizontal color gradient across the output surface. It acts as a Python-exposed wrapper around the low-level Cython implementation ``generate_spectrum_surface_c``, which performs the spectrum generation."
+msgstr ""
+
+#: ../Misc.rst:1459
+msgid "The ``gamma`` parameter controls the brightness correction applied to the generated spectrum."
+msgstr ""
+
+#: ../Misc.rst:1461
+msgid "**Visible Spectrum Reference:**"
+msgstr ""
+
+#: ../Misc.rst:1463
+msgid "**Violet:** 380–450 nm"
+msgstr ""
+
+#: ../Misc.rst:1464
+msgid "**Blue:** 450–495 nm"
+msgstr ""
+
+#: ../Misc.rst:1465
+msgid "**Green:** 495–570 nm"
+msgstr ""
+
+#: ../Misc.rst:1466
+msgid "**Yellow:** 570–590 nm"
+msgstr ""
+
+#: ../Misc.rst:1467
+msgid "**Orange:** 590–620 nm"
+msgstr ""
+
+#: ../Misc.rst:1468
+msgid "**Red:** 620–750 nm"
+msgstr ""
+
+#: ../Misc.rst:1495
+msgid "Width of the output surface in pixels."
+msgstr ""
+
+#: ../Misc.rst:1496
+msgid "Height of the output surface in pixels."
+msgstr ""
+
+#: ../Misc.rst:1497
+msgid "Gamma correction factor controlling the brightness of the generated spectrum. Defaults to ``1.0``."
+msgstr ""
+
+#: ../Misc.rst:1503
+msgid "A 24-bit RGB Pygame surface with dimensions ``(width, height)``, displaying the visible light spectrum as a horizontal gradient."
+msgstr ""
+
+#: ../Misc.rst:1507
+msgid "The visible wavelength range is approximately 380–750 nm."
+msgstr ""
+
+#: ../Misc.rst:1508
+msgid "Wavelengths are mapped to RGB color values to generate the spectrum."
+msgstr ""
+
+#: ../Misc.rst:1509
+msgid "The actual computation is performed by the low-level Cython function ``generate_spectrum_surface_c``."
+msgstr ""
+
+#: ../Misc.rst:1510
+msgid "The returned surface is suitable for display and further image processing."
+msgstr ""
+
+#: ../Misc.rst:1516
+msgid "Sorts a one-dimensional array of unsigned 8-bit integer values in ascending order using the bubble sort algorithm."
+msgstr ""
+
+#: ../Misc.rst:1518
+msgid "The algorithm repeatedly compares adjacent elements and swaps them whenever they are in the wrong order. It continues performing passes through the array until a complete pass finishes without any swaps, indicating that the elements are sorted."
+msgstr ""
+
+#: ../Misc.rst:1520
+msgid "The function operates directly on the supplied memory buffer and sorts it in place without allocating another array. It is declared ``inline`` and ``nogil`` for efficient execution within Cython code without holding the Python Global Interpreter Lock."
+msgstr ""
+
+#: ../Misc.rst:1536
+msgid "One-dimensional contiguous memory view containing the unsigned 8-bit integer values to sort. Typically used for byte data or pixel values."
+msgstr ""
+
+#: ../Misc.rst:1537
+msgid "Number of elements to sort in ``nums``."
+msgstr ""
+
+#: ../Misc.rst:1543
+msgid "The function returns no value. It modifies the supplied ``nums`` buffer directly."
+msgstr ""
+
+#: ../Misc.rst:1547
+msgid "Sorting is performed in place; the original input buffer is modified."
+msgstr ""
+
+#: ../Misc.rst:1548
+msgid "The algorithm compares and swaps adjacent elements until no swaps are required."
+msgstr ""
+
+#: ../Misc.rst:1549
+msgid "The best-case time complexity is ``O(n)`` when the input is already sorted."
+msgstr ""
+
+#: ../Misc.rst:1550
+msgid "Average-case and worst-case time complexity are ``O(n²)``."
+msgstr ""
+
+#: ../Misc.rst:1551
+msgid "Bubble sort is simple but generally unsuitable for large datasets."
+msgstr ""
+
+#: ../Misc.rst:1552
+msgid "The ``inline`` declaration reduces function call overhead."
+msgstr ""
+
+#: ../Misc.rst:1554
+msgid "The ``size`` argument should not exceed the number of elements available in ``nums``."
+msgstr ""

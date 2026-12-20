@@ -1,0 +1,334 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2024, Yoann Berenguer
+# This file is distributed under the same license as the PygameShader
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PygameShader \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 14:42+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: es\n"
+"Language-Team: es <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../Sprites.rst:2
+msgid "Sprites"
+msgstr ""
+
+#: ../Sprites.rst:4
+msgid ":mod:`Sprites.pyx`"
+msgstr ""
+
+#: ../Sprites.rst:11
+msgid "1. Sprite and Group Management"
+msgstr ""
+
+#: ../Sprites.rst:13
+msgid ""
+"This library provides an efficient Cython implementation of **sprite "
+"management, collision detection, and rendering** similar to "
+"`pygame.sprite`, but optimized for performance. This functionality "
+"already exists in the **Pygame project**, but has been **Cythonized** to "
+"significantly improve performance by using C-level optimizations for "
+"common operations. It includes:"
+msgstr ""
+
+#: ../Sprites.rst:18
+msgid "**Sprite Objects** (`Sprite` class)"
+msgstr ""
+
+#: ../Sprites.rst:19
+msgid "**Group Handling** (`AbstractGroup`, `GroupSingle`, `LayeredUpdates`)"
+msgstr ""
+
+#: ../Sprites.rst:20
+msgid "**Collision Detection** (`collide_rect`, `collide_circle`, `collide_mask`)"
+msgstr ""
+
+#: ../Sprites.rst:21
+msgid "**Layered Sprite Management** (`LayeredUpdates`, `LayeredUpdatesModified`)"
+msgstr ""
+
+#: ../Sprites.rst:24
+msgid "2. Purpose"
+msgstr ""
+
+#: ../Sprites.rst:26
+msgid ""
+"This module enhances **Pygame's sprite system** by providing: - Faster "
+"**group operations** with optimized internal structures. - Efficient "
+"**collision detection** using various methods (rectangles, circles, "
+"masks). - Advanced **layer-based rendering** for handling depth ordering."
+" - Support for **single-object sprite groups** (e.g., `GroupSingle`). - "
+"**In-place updates** to minimize memory allocations."
+msgstr ""
+
+#: ../Sprites.rst:33
+msgid ""
+"The core functionality is inspired by the **Pygame sprite module** but is"
+" **Cythonized** for better performance. It takes advantage of Cython's "
+"ability to compile code into C to achieve faster execution and reduced "
+"memory usage, making it suitable for performance-critical games."
+msgstr ""
+
+#: ../Sprites.rst:38
+msgid "3. Sprite Class"
+msgstr ""
+
+#: ../Sprites.rst:40
+msgid ""
+"**`Sprite`** represents an individual game object that can belong to "
+"multiple groups."
+msgstr ""
+
+#: ../Sprites.rst:48
+msgid ""
+"**Methods** - `add_internal(group)`: Adds the sprite to a group. - "
+"`remove_internal(group)`: Removes the sprite from a group. - "
+"`update(args=*)`: Updates the sprite state. - `kill()`: Removes the "
+"sprite from all groups. - `groups() -> list`: Returns all groups "
+"containing this sprite. - `alive() -> bool`: Checks if the sprite is "
+"still in any group."
+msgstr ""
+
+#: ../Sprites.rst:57
+msgid "**AbstractGroup**"
+msgstr ""
+
+#: ../Sprites.rst:59
+msgid "**`AbstractGroup`** is the base class for managing sprite groups."
+msgstr ""
+
+#: ../Sprites.rst:61
+msgid ""
+"**Attributes** - `_spritegroup (bool)`: Indicates whether this is a "
+"sprite group. - `spritedict (dict)`: Stores sprites and their data. - "
+"`lostsprites (list)`: Tracks removed sprites."
+msgstr ""
+
+#: ../Sprites.rst:66
+msgid ""
+"**Methods** - `sprites() -> list`: Returns a list of all sprites in the "
+"group. - `add_internal(sprite)`: Adds a sprite to the group. - "
+"`remove_internal(sprite)`: Removes a sprite from the group. - "
+"`has_internal(sprite) -> bool`: Checks if a sprite is in the group. - "
+"`copy()`: Creates a copy of the group. - `update(args=*)`: Calls the "
+"`update()` method on all sprites. - `draw(surface)`: Draws all sprites "
+"onto the given surface. - `clear(surface, bgd)`: Clears the group from "
+"the screen. - `empty()`: Removes all sprites from the group."
+msgstr ""
+
+#: ../Sprites.rst:78
+msgid "**GroupSingle**"
+msgstr ""
+
+#: ../Sprites.rst:80
+msgid ""
+"**`GroupSingle`** is a specialized group that holds only a **single "
+"sprite**."
+msgstr ""
+
+#: ../Sprites.rst:82
+msgid ""
+"**Methods** - `sprites() -> list`: Returns a list containing the single "
+"sprite. - `add_internal(sprite)`: Sets the sprite for this group. - "
+"`remove_internal(sprite)`: Removes the sprite. - `has_internal(sprite) ->"
+" bool`: Checks if a sprite exists in the group."
+msgstr ""
+
+#: ../Sprites.rst:90
+msgid "**Collision Detection**"
+msgstr ""
+
+#: ../Sprites.rst:92
+msgid ""
+"**Collision functions** allow efficient detection between sprites and "
+"groups."
+msgstr ""
+
+#: ../Sprites.rst:94
+msgid "`collide_rect(left, right)`: Rectangular collision detection."
+msgstr ""
+
+#: ../Sprites.rst:95
+msgid "`collide_circle(left, right)`: Circular collision detection."
+msgstr ""
+
+#: ../Sprites.rst:96
+msgid "`collide_mask(left, right)`: Pixel-perfect collision detection."
+msgstr ""
+
+#: ../Sprites.rst:97
+msgid ""
+"`groupcollide(groupa, groupb, dokilla, dokillb, collided=*) -> dict`: - "
+"Checks collisions between two groups, optionally removing colliding "
+"sprites."
+msgstr ""
+
+#: ../Sprites.rst:99
+msgid ""
+"`spritecollideany(sprite, group, collided=*)`: - Checks if a sprite "
+"collides with any sprite in a group."
+msgstr ""
+
+#: ../Sprites.rst:101
+msgid ""
+"`spritecollide(sprite, group, dokill, collided=*) -> list`: - Returns a "
+"list of sprites that collide with `sprite`."
+msgstr ""
+
+#: ../Sprites.rst:106
+msgid "**Layered Sprite Management**"
+msgstr ""
+
+#: ../Sprites.rst:108
+msgid ""
+"**`LayeredUpdates`** extends `AbstractGroup` to support **layer-based "
+"rendering**."
+msgstr ""
+
+#: ../Sprites.rst:110
+msgid "**Attributes**"
+msgstr ""
+
+#: ../Sprites.rst:112
+msgid "`_spritelayers (dict)`: Stores sprite-layer mappings."
+msgstr ""
+
+#: ../Sprites.rst:113
+msgid "`_spritelist (list)`: Ordered list of sprites."
+msgstr ""
+
+#: ../Sprites.rst:114
+msgid "`_default_layer (int)`: Default layer for new sprites."
+msgstr ""
+
+#: ../Sprites.rst:116
+msgid "**Methods**"
+msgstr ""
+
+#: ../Sprites.rst:118
+msgid "`add_internal(sprite, layer=*)`: Adds a sprite to a specified layer."
+msgstr ""
+
+#: ../Sprites.rst:119
+msgid "`remove_internal(sprite)`: Removes a sprite."
+msgstr ""
+
+#: ../Sprites.rst:120
+msgid "`sprites() -> list`: Returns all sprites."
+msgstr ""
+
+#: ../Sprites.rst:121
+msgid "`get_sprites_at(pos)`: Retrieves sprites at a given position."
+msgstr ""
+
+#: ../Sprites.rst:122
+msgid "`get_sprite(idx)`: Returns a sprite by index."
+msgstr ""
+
+#: ../Sprites.rst:123
+msgid ""
+"`remove_sprites_of_layer(layer)`: Removes all sprites from a specific "
+"layer."
+msgstr ""
+
+#: ../Sprites.rst:124
+msgid "`layers()`: Returns a list of all layers."
+msgstr ""
+
+#: ../Sprites.rst:125
+msgid "`change_layer(sprite, new_layer)`: Moves a sprite to a new layer."
+msgstr ""
+
+#: ../Sprites.rst:126
+msgid "`get_layer_of_sprite(sprite)`: Returns the layer of a given sprite."
+msgstr ""
+
+#: ../Sprites.rst:127
+msgid ""
+"`get_top_layer() / get_bottom_layer()`: Returns the highest or lowest "
+"layer."
+msgstr ""
+
+#: ../Sprites.rst:128
+msgid ""
+"`move_to_front(sprite) / move_to_back(sprite)`: Changes sprite depth "
+"ordering."
+msgstr ""
+
+#: ../Sprites.rst:129
+msgid "`get_top_sprite()`: Retrieves the topmost sprite."
+msgstr ""
+
+#: ../Sprites.rst:130
+msgid "`get_sprites_from_layer(layer)`: Returns all sprites in a given layer."
+msgstr ""
+
+#: ../Sprites.rst:131
+msgid "`switch_layer(layer1, layer2)`: Swaps two layers."
+msgstr ""
+
+#: ../Sprites.rst:133
+msgid "**LayeredUpdatesModified**"
+msgstr ""
+
+#: ../Sprites.rst:135
+msgid "Extends `LayeredUpdates` with additional drawing and update functionality."
+msgstr ""
+
+#: ../Sprites.rst:137
+msgid "`update(args=*)`: Updates all sprites."
+msgstr ""
+
+#: ../Sprites.rst:138
+msgid "`draw(surface)`: Draws sprites onto a surface."
+msgstr ""
+
+#: ../Sprites.rst:141
+msgid "**Helper Functions**"
+msgstr ""
+
+#: ../Sprites.rst:143
+msgid "`int_min(a, b) -> int`: Returns the smaller of two integers."
+msgstr ""
+
+#: ../Sprites.rst:144
+msgid "`truth(a) -> bool`: Converts a value to boolean."
+msgstr ""
+
+#: ../Sprites.rst:149
+msgid "4. Summary"
+msgstr ""
+
+#: ../Sprites.rst:151
+msgid ""
+"This library optimizes **sprite handling** in Pygame by: - **Enhancing "
+"performance** with Cython memoryviews. - **Supporting efficient collision"
+" detection** (rect, circle, mask). - **Managing layered rendering** with "
+"advanced depth ordering. - **Providing various group structures** "
+"(standard, single, layered)."
+msgstr ""
+
+#: ../Sprites.rst:157
+msgid ""
+"Although this functionality is available in the **Pygame project**, this "
+"library has been **Cythonized** to provide **significant performance "
+"improvements**, making it ideal for **performance-critical games**."
+msgstr ""
+
+#: ../Sprites.rst:159
+msgid ""
+"**Ideal for Pygame developers needing fast and efficient sprite "
+"management.** 🚀"
+msgstr ""
+

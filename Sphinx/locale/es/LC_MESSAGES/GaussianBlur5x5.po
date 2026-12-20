@@ -1,0 +1,898 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2024, Yoann Berenguer
+# This file is distributed under the same license as the PygameShader
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PygameShader \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 14:42+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: es\n"
+"Language-Team: es <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../GaussianBlur5x5.rst:2
+msgid "GaussianBlur5x5"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:4
+msgid ":mod:`GaussianBlur5x5.pyx`"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:12
+msgid ""
+"Applies an in-place separable Gaussian blur to a Pygame surface using a "
+"fixed 5x5 Gaussian kernel."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:14 ../GaussianBlur5x5.rst:84
+msgid "Each blur iteration consists of two one-dimensional convolution passes:"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:16
+msgid ""
+"**Horizontal pass:** Applies the Gaussian kernel horizontally across the "
+"image."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:17
+msgid ""
+"**Vertical pass:** Applies the same kernel vertically to the intermediate"
+" result."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:19
+msgid ""
+"The actual image processing is performed by the optimized Cython backend "
+"``blur3d_c``. The function accesses the surface pixel data directly "
+"through Pygame's ``'3'`` memory view."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:21
+msgid ""
+"Only the RGB channels are processed. If the surface contains an alpha "
+"channel, its values remain unchanged."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:23 ../GaussianBlur5x5.rst:93
+#: ../GaussianBlur5x5.rst:159 ../GaussianBlur5x5.rst:242
+#: ../GaussianBlur5x5.rst:328 ../GaussianBlur5x5.rst:400
+#: ../GaussianBlur5x5.rst:471 ../GaussianBlur5x5.rst:538
+#: ../GaussianBlur5x5.rst:602
+msgid "**Example Usage:**"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:46 ../GaussianBlur5x5.rst:117
+#: ../GaussianBlur5x5.rst:196 ../GaussianBlur5x5.rst:284
+#: ../GaussianBlur5x5.rst:351 ../GaussianBlur5x5.rst:423
+#: ../GaussianBlur5x5.rst:501 ../GaussianBlur5x5.rst:572
+#: ../GaussianBlur5x5.rst:622
+msgid "**Parameters:**"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst
+msgid "Parameters"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:48
+msgid ""
+"Input and output Pygame surface to blur. The surface must provide a "
+"compatible three-dimensional RGB pixel view through ``get_view('3')``. "
+"Supported formats include 24-bit RGB and 32-bit RGBA surfaces."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:49
+msgid ""
+"Number of Gaussian blur iterations to perform. Each iteration applies one"
+" horizontal and one vertical convolution. Must be greater than zero. "
+"Defaults to ``1``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:51 ../GaussianBlur5x5.rst:122
+#: ../GaussianBlur5x5.rst:204 ../GaussianBlur5x5.rst:292
+#: ../GaussianBlur5x5.rst:356 ../GaussianBlur5x5.rst:428
+#: ../GaussianBlur5x5.rst:508 ../GaussianBlur5x5.rst:580
+#: ../GaussianBlur5x5.rst:626
+msgid "**Returns:**"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst
+msgid "Return type"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:55
+msgid ""
+"No value is returned. The supplied Pygame surface is modified directly in"
+" place."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:57 ../GaussianBlur5x5.rst:128
+#: ../GaussianBlur5x5.rst:210 ../GaussianBlur5x5.rst:298
+#: ../GaussianBlur5x5.rst:514
+msgid "**Raises:**"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst
+msgid "Raises"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:59
+msgid "If ``surface_`` is not a ``pygame.Surface``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:60
+msgid ""
+"If the surface does not provide a compatible three-dimensional RGB pixel "
+"view."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:62 ../GaussianBlur5x5.rst:133
+#: ../GaussianBlur5x5.rst:214 ../GaussianBlur5x5.rst:303
+#: ../GaussianBlur5x5.rst:362 ../GaussianBlur5x5.rst:434
+#: ../GaussianBlur5x5.rst:518 ../GaussianBlur5x5.rst:586
+#: ../GaussianBlur5x5.rst:632
+msgid "**Notes:**"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:64 ../GaussianBlur5x5.rst:135
+msgid "The Gaussian kernel used by ``blur3d_c`` is:"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:66 ../GaussianBlur5x5.rst:137
+#, python-brace-format
+msgid "G = \\frac{1}{16}[1, 4, 6, 4, 1]"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:70
+msgid ""
+"The kernel is separable, allowing the 5x5 convolution to be performed as "
+"two one-dimensional convolution passes."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:71 ../GaussianBlur5x5.rst:146
+msgid "Increasing ``npass`` produces a progressively wider and smoother blur."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:72
+msgid ""
+"Only the red, green, and blue channels are processed. The alpha channel, "
+"when present, is left unchanged."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:73
+msgid ""
+"Pixel data is accessed directly through Pygame's ``'3'`` memory view, "
+"avoiding an explicit NumPy pixel-data copy."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:74
+msgid ""
+"The surface is modified in place; create a separate surface beforehand if"
+" the original image must be preserved."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:80
+msgid ""
+"Applies an in-place separable 5x5 Gaussian blur to a three-dimensional "
+"RGB or RGBA image array."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:82
+msgid ""
+"The function acts as a Python-exposed wrapper around the optimized Cython"
+" backend ``blur3d_c``, which performs the actual image processing."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:86
+msgid ""
+"**Horizontal convolution:** Applies the Gaussian kernel horizontally "
+"across the image."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:87
+msgid ""
+"**Vertical convolution:** Applies the Gaussian kernel vertically to the "
+"intermediate result."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:89
+msgid ""
+"The separable kernel reduces computational cost compared with applying "
+"the complete 5x5 convolution directly."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:91
+msgid ""
+"Only the first three channels (red, green and blue) are processed. If the"
+" input contains a fourth alpha channel, its values remain unchanged."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:119
+msgid ""
+"Three-dimensional ``uint8`` image buffer with shape ``(height, width, "
+"channels)``. Supports RGB arrays with shape ``(height, width, 3)`` and "
+"RGBA arrays with shape ``(height, width, 4)``. Only the first three "
+"channels are processed; the alpha channel, if present, is preserved. The "
+"memory view does not require the input array to be C-contiguous."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:120
+msgid ""
+"Number of Gaussian blur iterations to perform. Each iteration applies one"
+" horizontal and one vertical convolution. Must be greater than zero. The "
+"default value is ``1``. As an unsigned byte, the parameter can represent "
+"values from ``0`` to ``255``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:126
+msgid ""
+"No value is returned. The supplied image array is modified directly in "
+"place."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:130
+msgid "If ``npass`` is zero."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:131
+msgid "If the input array does not contain exactly three or four channels."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:141
+msgid ""
+"The kernel is separable, so each iteration performs two one-dimensional "
+"convolution passes."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:142
+msgid ""
+"Only the RGB channels are modified. The alpha channel is preserved for "
+"RGBA arrays."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:143
+msgid ""
+"The input array is modified in place; no separate output array is "
+"returned."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:144
+msgid "The memory view supports non-C-contiguous input arrays."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:145
+msgid ""
+"The wrapper performs lightweight validation and delegates the image-"
+"processing operations to the optimized Cython function ``blur3d_c``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:153
+msgid ""
+"Applies an in-place Gaussian blur to a one-dimensional contiguous image "
+"buffer containing BGR or BGRA pixel data."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:155
+msgid ""
+"This function acts as a Python-level wrapper around the optimized Cython "
+"backend ``blur1d_c``. It validates the input parameters and buffer size, "
+"allocates a temporary working buffer for intermediate processing, and "
+"delegates the actual blur computation to the low-level implementation."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:157
+msgid ""
+"The image is represented as a flat one-dimensional array, with three "
+"bytes per pixel for BGR data or four bytes per pixel for BGRA data when "
+"``format_32`` is enabled."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:198
+msgid ""
+"One-dimensional contiguous ``uint8`` memory view containing the image "
+"pixel data. The buffer must contain BGR data (three bytes per pixel) or "
+"BGRA data (four bytes per pixel when ``format_32=True``)."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:199 ../GaussianBlur5x5.rst:287
+msgid "Width of the image in pixels."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:200 ../GaussianBlur5x5.rst:288
+msgid "Height of the image in pixels."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:201
+msgid ""
+"Number of Gaussian blur iterations to perform. Values less than or equal "
+"to zero are replaced with ``1``. Defaults to ``1``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:202
+msgid ""
+"If ``True``, interprets the input buffer as BGRA with four bytes per "
+"pixel. Otherwise, the buffer is interpreted as BGR with three bytes per "
+"pixel. Defaults to ``False``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:208
+msgid ""
+"No value is returned. The operation is performed in place on the supplied"
+" image buffer."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:212
+msgid ""
+"If the input buffer size does not match the expected size calculated from"
+" the image dimensions and pixel format."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:216
+msgid "The input buffer must be one-dimensional and contiguous."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:217
+msgid "BGR images use three bytes per pixel."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:218
+msgid "BGRA images use four bytes per pixel when ``format_32=True``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:219
+msgid "A temporary working buffer is allocated for intermediate blur results."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:220
+msgid ""
+"The wrapper performs buffer-size validation to help prevent memory "
+"corruption."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:221
+msgid ""
+"The actual Gaussian blur computation is delegated to the optimized Cython"
+" function ``blur1d_c``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:222
+msgid ""
+"The blur is performed using a separable Gaussian kernel over multiple "
+"passes."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:229
+msgid ""
+"Applies a multi-pass separable Gaussian blur to a flat, one-dimensional "
+"BGR or BGRA image buffer and returns a newly allocated blurred buffer."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:231
+msgid ""
+"This function wraps a low-level C implementation and validates the input "
+"parameters and buffer size before performing the blur operation."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:233
+msgid ""
+"The input buffer represents a two-dimensional image stored as interleaved"
+" unsigned 8-bit pixel data:"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:235
+msgid "**BGR:** Three bytes per pixel when ``format_32=False``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:236
+msgid "**BGRA:** Four bytes per pixel when ``format_32=True``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:238
+msgid ""
+"Each blur iteration consists of a horizontal convolution followed by a "
+"vertical convolution. Increasing ``npass`` progressively increases the "
+"blur strength."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:240
+msgid ""
+"Unlike the in-place ``blur1d`` function, ``blur1d_cp`` preserves the "
+"original input buffer and returns a separate buffer containing the "
+"blurred image."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:286
+msgid ""
+"One-dimensional contiguous ``uint8`` memory view containing interleaved "
+"BGR or BGRA pixel data. The input buffer is not modified."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:289
+msgid ""
+"Number of Gaussian blur iterations. Must be greater than zero. Defaults "
+"to ``1``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:290
+msgid ""
+"If ``True``, interprets the input buffer as BGRA with four bytes per "
+"pixel. Otherwise, interprets it as BGR with three bytes per pixel. "
+"Defaults to ``False``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:296
+msgid ""
+"A newly allocated, one-dimensional contiguous memory view containing the "
+"blurred image data. The returned buffer retains the input pixel format "
+"and image dimensions."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:300
+msgid "If ``npass`` is less than or equal to zero."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:301
+msgid ""
+"If the input buffer length is invalid or inconsistent with the specified "
+"image dimensions and pixel format."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:305
+msgid ""
+"The input buffer is preserved; all processing is performed without "
+"modifying the original data."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:306
+msgid "The returned buffer contains the blurred image."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:307
+msgid "BGR data uses three bytes per pixel."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:308
+msgid "BGRA data uses four bytes per pixel when ``format_32=True``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:309
+msgid "The blur uses separable horizontal and vertical convolution passes."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:310
+msgid "Increasing ``npass`` produces a progressively stronger blur."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:311
+msgid ""
+"The function validates the buffer length before delegating the "
+"computation to the low-level implementation."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:317
+msgid ""
+"Applies a fast separable Gaussian blur to a 24-bit RGB Pygame surface and"
+" returns a new blurred surface."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:319 ../GaussianBlur5x5.rst:384
+msgid ""
+"The filter uses a five-tap Gaussian kernel applied in two convolution "
+"passes:"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:321 ../GaussianBlur5x5.rst:386
+msgid ""
+"**Horizontal convolution:** Applies the Gaussian kernel across each image"
+" row."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:322 ../GaussianBlur5x5.rst:387
+msgid ""
+"**Vertical convolution:** Applies the same kernel across each image "
+"column."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:324 ../GaussianBlur5x5.rst:389
+msgid ""
+"Repeating the operation increases the blur radius and produces a "
+"progressively smoother result."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:326 ../GaussianBlur5x5.rst:391
+msgid ""
+"The implementation is optimized for high-performance image processing "
+"using integer arithmetic, separable convolution, OpenMP parallelism "
+"through ``prange``, and contiguous memory access."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:353
+msgid ""
+"Input 24-bit RGB Pygame surface. The surface must contain three RGB "
+"channels, must not use ``pygame.SRCALPHA``, and must have positive "
+"dimensions."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:354 ../GaussianBlur5x5.rst:426
+msgid ""
+"Number of Gaussian blur iterations to apply. Increasing this value "
+"produces a stronger blur effect. Defaults to ``1``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:360
+msgid ""
+"A newly allocated, blurred 24-bit RGB Pygame surface with the same "
+"dimensions as the input surface."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:364 ../GaussianBlur5x5.rst:436
+msgid "The Gaussian kernel is:"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:366 ../GaussianBlur5x5.rst:438
+msgid "G = [1, 4, 6, 4, 1]"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:370 ../GaussianBlur5x5.rst:442
+msgid "The sum of the kernel coefficients is ``16``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:371 ../GaussianBlur5x5.rst:443
+msgid ""
+"Because the kernel is separable, the two convolution passes have a "
+"combined normalization factor of ``256``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:372 ../GaussianBlur5x5.rst:444
+msgid ""
+"Normalization is performed efficiently using a right bit shift (``value "
+">> 8``), avoiding floating-point division."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:373 ../GaussianBlur5x5.rst:445
+msgid ""
+"Intermediate calculations use ``uint16`` storage. The maximum "
+"intermediate value is ``65280``, which fits within the unsigned 16-bit "
+"integer range."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:374
+msgid ""
+"The implementation uses integer arithmetic, OpenMP parallelism through "
+"``prange``, contiguous memory access, and branch-minimized inner loops."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:375 ../GaussianBlur5x5.rst:447
+msgid "Edge clamping is used when processing border pixels."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:376 ../GaussianBlur5x5.rst:450
+msgid ""
+"The input surface is preserved; the function returns a new blurred "
+"surface."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:382
+msgid ""
+"Applies a fast separable Gaussian blur to a 32-bit RGBA Pygame surface "
+"and returns a new blurred surface."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:393
+msgid ""
+"Unlike the 24-bit RGB version, this function processes all four channels "
+"independently:"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:395
+msgid "Red"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:396
+msgid "Green"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:397
+msgid "Blue"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:398
+msgid "Alpha"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:425
+msgid ""
+"Input 32-bit RGBA Pygame surface. The surface must use "
+"``pygame.SRCALPHA``, contain four channels (RGBA), and have positive "
+"dimensions."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:432
+msgid ""
+"A newly allocated, blurred 32-bit RGBA Pygame surface with the same "
+"dimensions as the input surface."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:446
+msgid ""
+"The implementation uses integer arithmetic, OpenMP parallelism through "
+"``prange``, contiguous memory access, RGBA-aligned pixel storage, and "
+"branch-minimized inner loops."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:448
+msgid "All four channels, including alpha, are blurred independently."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:449
+msgid "Blurring the alpha channel can soften semi-transparent edges."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:456
+msgid ""
+"Applies Canny edge detection to a three-dimensional RGB or RGBA image "
+"array and returns a Pygame surface containing the detected edges."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:458
+msgid ""
+"The function implements the classical Canny edge detection pipeline, "
+"introduced by John F. Canny in 1986. It identifies image boundaries by "
+"detecting intensity gradients, suppressing unwanted responses, and "
+"refining the resulting edges through hysteresis."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:460
+msgid "The processing pipeline consists of the following stages:"
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:462
+msgid ""
+"**Gradient computation:** Calculates image intensity gradients using "
+"Sobel-like operators."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:463
+msgid ""
+"**Gradient magnitude estimation:** Estimates the strength of each "
+"detected gradient."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:464
+msgid ""
+"**Gradient direction quantization:** Classifies gradient orientations "
+"into discrete directions."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:465
+msgid ""
+"**Non-maximum suppression:** Thins detected edges by retaining local "
+"gradient maxima."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:466
+msgid ""
+"**Double threshold classification:** Separates strong and weak edge "
+"responses using threshold values."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:467
+msgid ""
+"**Edge tracking by hysteresis:** Preserves weak edges connected to strong"
+" edges and discards isolated responses."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:469
+msgid ""
+"The algorithm primarily uses the first image channel as the intensity "
+"component, assuming a grayscale representation."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:503
+msgid ""
+"Input three-dimensional unsigned 8-bit image array or memory view. "
+"Supports RGB arrays with shape ``(w, h, 3)`` and RGBA arrays with shape "
+"``(w, h, 4)``. The algorithm primarily uses the first channel as the "
+"intensity component."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:504
+msgid ""
+"Pre-threshold applied to the gradient magnitude to suppress very weak "
+"responses before non-maximum suppression and hysteresis. Defaults to "
+"``50``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:505
+msgid ""
+"Lower hysteresis threshold. Responses below this threshold are discarded "
+"unless connected to strong edges. Defaults to ``0``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:506
+msgid ""
+"Upper hysteresis threshold. Responses above this threshold are classified"
+" as strong edges and preserved. Defaults to ``20``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:512
+msgid ""
+"A Pygame surface containing the detected edges as an 8-bit image in RGB "
+"or RGBA format."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:516
+msgid ""
+"If the input array does not have the required shape ``(w, h, 3)`` or "
+"``(w, h, 4)``, or if an unsupported channel format is provided."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:520
+msgid "Only RGB and RGBA input arrays are supported."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:521
+msgid ""
+"The first image channel is used as the intensity component, providing a "
+"grayscale approximation."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:522
+msgid ""
+"The implementation delegates the computational work to an optimized low-"
+"level Cython kernel."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:523
+msgid ""
+"The ``threshold``, ``low``, and ``high`` parameters influence edge "
+"detection and hysteresis classification."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:524
+msgid "Edge quality depends heavily on the selected threshold values."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:525
+msgid ""
+"The parameters are unsigned 8-bit integers and therefore accept values "
+"from ``0`` to ``255``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:532
+msgid ""
+"Applies the Canny edge detection algorithm to a flat one-dimensional "
+"image buffer and returns a new Pygame surface containing the detected "
+"edges."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:534
+msgid ""
+"The function processes image pixel data stored in a contiguous 1D buffer,"
+" such as a NumPy array or Cython memoryview. The original image "
+"dimensions are provided through ``width`` and ``height``, allowing the "
+"flat buffer to be interpreted as a two-dimensional image."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:536
+msgid ""
+"The ``format_32`` parameter determines whether the input buffer uses a "
+"24-bit three-channel layout or a 32-bit four-channel layout. The "
+"``threshold`` parameter controls gradient magnitude sensitivity: higher "
+"values suppress weaker edge responses and can reduce noise."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:574
+msgid ""
+"Contiguous one-dimensional unsigned 8-bit image buffer containing pixel "
+"data."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:575
+msgid "Width of the original image in pixels."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:576
+msgid "Height of the original image in pixels."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:577
+msgid ""
+"Selects the input pixel format. Set to ``False`` for 24-bit three-channel"
+" data (BGR) or ``True`` for 32-bit four-channel data (BGRA). Defaults to "
+"``False``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:578
+msgid ""
+"Gradient magnitude threshold used during edge detection. Higher values "
+"suppress weaker edge responses and reduce noise. Defaults to ``70``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:584
+msgid ""
+"A newly created Pygame surface containing the result of Canny edge "
+"detection."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:588
+msgid ""
+"The function operates directly on a flat one-dimensional buffer rather "
+"than requiring a three-dimensional image array."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:589
+msgid "The input buffer must be contiguous and use an unsigned 8-bit data type."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:590
+msgid ""
+"The image dimensions are specified separately through ``width`` and "
+"``height``."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:591
+msgid ""
+"Set ``format_32=True`` for four-channel BGRA data or leave it as "
+"``False`` for three-channel BGR data."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:592
+msgid ""
+"The threshold controls edge sensitivity. Increasing it generally "
+"suppresses weaker edges."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:598
+msgid ""
+"Applies a blur effect to a three-dimensional image array and returns a "
+"newly allocated blurred copy."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:600
+msgid ""
+"The function accepts a NumPy array or Cython memoryview containing "
+"unsigned 8-bit pixel data. It processes the image while preserving its "
+"original dimensions and channel layout. The input array remains "
+"unchanged."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:624
+msgid ""
+"Three-dimensional unsigned 8-bit image array or memoryview containing "
+"pixel data. The expected layout is ``(width, height, channels)``, with "
+"channels representing the image components, such as RGB, RGBA, BGR, or "
+"BGRA."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:630
+msgid ""
+"A newly allocated NumPy array containing the blurred image. The returned "
+"array preserves the input dimensions and channel layout."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:634
+msgid "The input array is not modified in-place."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:635
+msgid "The function returns a separate blurred copy of the input image."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:636
+msgid "The original width, height, and number of channels are preserved."
+msgstr ""
+
+#: ../GaussianBlur5x5.rst:637
+msgid "Supports three-dimensional image data with unsigned 8-bit components."
+msgstr ""
+

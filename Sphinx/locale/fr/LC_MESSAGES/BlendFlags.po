@@ -1,0 +1,1354 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2024, Yoann Berenguer
+# This file is distributed under the same license as the PygameShader
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PygameShader \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 14:42+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: fr\n"
+"Language-Team: fr <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../BlendFlags.rst:2
+msgid "BlendFlags"
+msgstr "Indicateurs de fusion"
+
+#: ../BlendFlags.rst:4
+msgid ":mod:`BlendFlags.pyx`"
+msgstr ":mod:`BlendFlags.pyx`"
+
+#: ../BlendFlags.rst:12
+msgid ""
+"Blends an image onto a destination Pygame surface at the specified "
+"position using manual pixel-level operations."
+msgstr ""
+"Fusionne une image sur une surface Pygame de destination à la position "
+"spécifiée, en utilisant des opérations manuelles au niveau des pixels."
+
+#: ../BlendFlags.rst:14
+msgid ""
+"This function provides an alternative to ``pygame.Surface.blit()`` by "
+"directly accessing and processing the pixel data of both surfaces. The "
+"source image is overlaid onto the destination surface at the coordinates "
+"specified by ``position``."
+msgstr ""
+"Cette fonction constitue une alternative à ``pygame.Surface.blit()`` en "
+"accédant directement aux données des pixels des deux surfaces et en les "
+"traitant. L'image source est superposée à la surface de destination aux "
+"coordonnées spécifiées par ``position``."
+
+#: ../BlendFlags.rst:16
+msgid ""
+"The operation modifies the destination surface in place. The pixel "
+"formats of the source and destination surfaces must match, and their "
+"pixel data must be accessible as three-dimensional arrays."
+msgstr ""
+"L'opération modifie directement la surface de destination. Les formats "
+"de pixels des surfaces source et destination doivent être identiques, et "
+"leurs données de pixels doivent être accessibles sous forme de tableaux "
+"à trois dimensions."
+
+#: ../BlendFlags.rst:18 ../BlendFlags.rst:81 ../BlendFlags.rst:148
+#: ../BlendFlags.rst:208 ../BlendFlags.rst:265 ../BlendFlags.rst:325
+#: ../BlendFlags.rst:383 ../BlendFlags.rst:443 ../BlendFlags.rst:499
+#: ../BlendFlags.rst:556 ../BlendFlags.rst:617 ../BlendFlags.rst:671
+#: ../BlendFlags.rst:727 ../BlendFlags.rst:791 ../BlendFlags.rst:848
+msgid "**Example Usage:**"
+msgstr "**Exemple d'utilisation :**"
+
+#: ../BlendFlags.rst:41 ../BlendFlags.rst:112 ../BlendFlags.rst:171
+#: ../BlendFlags.rst:232 ../BlendFlags.rst:285 ../BlendFlags.rst:346
+#: ../BlendFlags.rst:410 ../BlendFlags.rst:463 ../BlendFlags.rst:520
+#: ../BlendFlags.rst:583 ../BlendFlags.rst:637 ../BlendFlags.rst:689
+#: ../BlendFlags.rst:754 ../BlendFlags.rst:814 ../BlendFlags.rst:871
+msgid "**Parameters:**"
+msgstr "**Paramètres :**"
+
+#: ../BlendFlags.rst
+msgid "Parameters"
+msgstr "Paramètres"
+
+#: ../BlendFlags.rst:43
+msgid ""
+"Target ``pygame.Surface`` onto which the source image is blended. This "
+"surface is modified in place."
+msgstr ""
+"Surface ``pygame.Surface`` cible sur laquelle l'image source est fusionnée. "
+"Cette surface est modifiée directement."
+
+#: ../BlendFlags.rst:44
+msgid ""
+"Source ``pygame.Surface`` containing the image to overlay onto the "
+"destination."
+msgstr ""
+"Surface ``pygame.Surface`` source contenant l'image à superposer sur la "
+"surface de destination."
+
+#: ../BlendFlags.rst:45
+msgid ""
+"Two-element tuple ``(x, y)`` specifying the top-left position where the "
+"source image is placed on the destination surface. Defaults to ``(0, "
+"0)``."
+msgstr ""
+"Tuple à deux éléments ``(x, y)`` spécifiant la position du coin supérieur "
+"gauche où l'image source est placée sur la surface de destination. La "
+"valeur par défaut est ``(0, 0)``."
+
+#: ../BlendFlags.rst:47 ../BlendFlags.rst:117 ../BlendFlags.rst:177
+#: ../BlendFlags.rst:237 ../BlendFlags.rst:290 ../BlendFlags.rst:353
+#: ../BlendFlags.rst:416 ../BlendFlags.rst:468 ../BlendFlags.rst:527
+#: ../BlendFlags.rst:589 ../BlendFlags.rst:642 ../BlendFlags.rst:696
+#: ../BlendFlags.rst:760 ../BlendFlags.rst:819 ../BlendFlags.rst:876
+msgid "**Returns:**"
+msgstr "**Valeur de retour :**"
+
+#: ../BlendFlags.rst
+msgid "Return type"
+msgstr "Type de retour"
+
+#: ../BlendFlags.rst:51
+msgid ""
+"The function does not return a value. The destination surface is modified"
+" directly."
+msgstr ""
+"La fonction ne renvoie aucune valeur. La surface de destination est "
+"modifiée directement."
+
+#: ../BlendFlags.rst:53 ../BlendFlags.rst:123 ../BlendFlags.rst:183
+#: ../BlendFlags.rst:296 ../BlendFlags.rst:474 ../BlendFlags.rst:648
+#: ../BlendFlags.rst:766 ../BlendFlags.rst:825 ../BlendFlags.rst:882
+msgid "**Raises:**"
+msgstr "**Exceptions levées :**"
+
+#: ../BlendFlags.rst
+msgid "Raises"
+msgstr "Exceptions"
+
+#: ../BlendFlags.rst:55
+msgid "If ``destination`` or ``image`` is not a ``pygame.Surface``."
+msgstr ""
+"Si ``destination`` ou ``image`` n'est pas une instance de "
+"``pygame.Surface``."
+
+#: ../BlendFlags.rst:56
+msgid "If the pixel formats of ``destination`` and ``image`` do not match."
+msgstr ""
+"Si les formats de pixels de ``destination`` et ``image`` ne correspondent "
+"pas."
+
+#: ../BlendFlags.rst:57
+msgid "If ``position`` contains negative coordinates."
+msgstr "Si ``position`` contient des coordonnées négatives."
+
+#: ../BlendFlags.rst:58
+msgid "If the pixel data cannot be accessed as a three-dimensional array."
+msgstr ""
+"Si les données des pixels ne peuvent pas être accessibles sous forme de "
+"tableau à trois dimensions."
+
+#: ../BlendFlags.rst:60 ../BlendFlags.rst:127 ../BlendFlags.rst:187
+#: ../BlendFlags.rst:243 ../BlendFlags.rst:302 ../BlendFlags.rst:359
+#: ../BlendFlags.rst:422 ../BlendFlags.rst:480 ../BlendFlags.rst:533
+#: ../BlendFlags.rst:595 ../BlendFlags.rst:653 ../BlendFlags.rst:702
+#: ../BlendFlags.rst:770 ../BlendFlags.rst:829 ../BlendFlags.rst:886
+msgid "**Notes:**"
+msgstr "**Remarques :**"
+
+#: ../BlendFlags.rst:62
+msgid ""
+"The function performs manual pixel-level blending rather than using the "
+"standard Pygame blitting operation."
+msgstr ""
+"La fonction effectue une fusion manuelle au niveau des pixels plutôt que "
+"d'utiliser l'opération standard de transfert d'image de Pygame."
+
+#: ../BlendFlags.rst:63
+msgid ""
+"The source image is positioned using its top-left coordinates relative to"
+" the destination surface."
+msgstr ""
+"L'image source est positionnée à l'aide des coordonnées de son coin "
+"supérieur gauche, par rapport à la surface de destination."
+
+#: ../BlendFlags.rst:64
+msgid "The destination surface is modified in place; no new surface is created."
+msgstr ""
+"La surface de destination est modifiée directement ; aucune nouvelle "
+"surface n'est créée."
+
+#: ../BlendFlags.rst:65
+msgid "Both surfaces must have compatible pixel formats."
+msgstr ""
+"Les deux surfaces doivent posséder des formats de pixels compatibles."
+
+#: ../BlendFlags.rst:66
+msgid ""
+"The function requires pixel data that can be accessed as three-"
+"dimensional arrays."
+msgstr ""
+"La fonction nécessite des données de pixels accessibles sous forme de "
+"tableaux à trois dimensions."
+
+#: ../BlendFlags.rst:67
+msgid "This function is declared ``inline`` in Cython."
+msgstr "Cette fonction est déclarée ``inline`` dans Cython."
+
+#: ../BlendFlags.rst:73
+msgid ""
+"Performs additive blending between two Pygame surfaces, equivalent to the"
+" ``pygame.BLEND_RGB_ADD`` operation."
+msgstr ""
+"Effectue une fusion additive entre deux surfaces Pygame, équivalente à "
+"l'opération ``pygame.BLEND_RGB_ADD``."
+
+#: ../BlendFlags.rst:75
+msgid ""
+"The function adds the RGB pixel values of ``image2`` to the corresponding"
+" pixel values of ``image1``. The destination surface, ``image1``, is "
+"modified directly in place, without creating a new surface."
+msgstr ""
+"La fonction additionne les valeurs des pixels RGB de ``image2`` aux "
+"valeurs correspondantes de ``image1``. La surface de destination "
+"``image1`` est modifiée directement, sans créer de nouvelle surface."
+
+#: ../BlendFlags.rst:77
+msgid ""
+"Both surfaces must have identical dimensions and compatible 24-bit or "
+"32-bit pixel formats."
+msgstr ""
+"Les deux surfaces doivent avoir des dimensions identiques et utiliser "
+"des formats de pixels compatibles de 24 ou 32 bits."
+
+#: ../BlendFlags.rst:79
+msgid ""
+"This function is implemented as a Python-accessible Cython hook and is "
+"declared ``inline`` for efficient execution."
+msgstr ""
+"Cette fonction est implémentée sous forme de fonction Cython accessible "
+"depuis Python et déclarée ``inline`` afin d'optimiser son exécution."
+
+#: ../BlendFlags.rst:102
+msgid "**Equivalent Pygame Operation:**"
+msgstr "**Opération Pygame équivalente :**"
+
+#: ../BlendFlags.rst:114
+msgid ""
+"Destination ``pygame.Surface`` whose RGB pixel values are modified by the"
+" additive blending operation."
+msgstr ""
+"Surface ``pygame.Surface`` de destination dont les valeurs des pixels RGB "
+"sont modifiées par l'opération de fusion additive."
+
+#: ../BlendFlags.rst:115
+msgid ""
+"Source ``pygame.Surface`` whose RGB pixel values are added to the "
+"corresponding pixels of ``image1``."
+msgstr ""
+"Surface ``pygame.Surface`` source dont les valeurs des pixels RGB sont "
+"ajoutées aux pixels correspondants de ``image1``."
+
+#: ../BlendFlags.rst:121 ../BlendFlags.rst:294
+msgid ""
+"The function does not return a value. The destination surface ``image1`` "
+"is modified in place."
+msgstr ""
+"La fonction ne renvoie aucune valeur. La surface de destination ``image1`` "
+"est modifiée directement."
+
+#: ../BlendFlags.rst:125 ../BlendFlags.rst:185
+msgid "No exceptions are specified in the supplied function documentation."
+msgstr ""
+"Aucune exception n'est spécifiée dans la documentation fournie pour cette "
+"fonction."
+
+#: ../BlendFlags.rst:129
+msgid "Both surfaces must have the same dimensions."
+msgstr "Les deux surfaces doivent avoir les mêmes dimensions."
+
+#: ../BlendFlags.rst:130
+msgid "Both surfaces must use compatible 24-bit or 32-bit pixel formats."
+msgstr ""
+"Les deux surfaces doivent utiliser des formats de pixels compatibles de "
+"24 ou 32 bits."
+
+#: ../BlendFlags.rst:131
+msgid "The operation is equivalent to ``pygame.BLEND_RGB_ADD``."
+msgstr "L'opération est équivalente à ``pygame.BLEND_RGB_ADD``."
+
+#: ../BlendFlags.rst:132
+msgid ""
+"The source surface ``image2`` is used for the additive operation; the "
+"destination surface ``image1`` is modified."
+msgstr ""
+"La surface source ``image2`` est utilisée pour l'opération additive ; la "
+"surface de destination ``image1`` est modifiée."
+
+#: ../BlendFlags.rst:133
+msgid "No new surface is created."
+msgstr "Aucune nouvelle surface n'est créée."
+
+#: ../BlendFlags.rst:134 ../BlendFlags.rst:196 ../BlendFlags.rst:251
+#: ../BlendFlags.rst:311 ../BlendFlags.rst:369 ../BlendFlags.rst:431
+#: ../BlendFlags.rst:487 ../BlendFlags.rst:542 ../BlendFlags.rst:605
+#: ../BlendFlags.rst:659 ../BlendFlags.rst:709 ../BlendFlags.rst:779
+#: ../BlendFlags.rst:836 ../BlendFlags.rst:893
+msgid "The function is declared ``inline`` in Cython."
+msgstr "La fonction est déclarée ``inline`` dans Cython."
+
+#: ../BlendFlags.rst:140
+msgid ""
+"Performs in-place additive blending between two flat, contiguous image "
+"buffers, equivalent to the ``pygame.BLEND_RGB_ADD`` operation."
+msgstr ""
+"Effectue une fusion additive directe entre deux tampons d'image plats et "
+"contigus, équivalente à l'opération ``pygame.BLEND_RGB_ADD``."
+
+#: ../BlendFlags.rst:142
+msgid ""
+"The function adds the pixel-channel values of ``bgra_array2`` to the "
+"corresponding values in ``bgra_array1``. Each resulting channel value is "
+"clamped to the maximum unsigned 8-bit value of ``255`` to prevent "
+"overflow."
+msgstr ""
+"La fonction additionne les valeurs des canaux de pixels de ``bgra_array2`` "
+"aux valeurs correspondantes de ``bgra_array1``. Chaque valeur de canal "
+"résultante est limitée à la valeur maximale de 255 sur 8 bits non signés "
+"afin d'éviter tout dépassement."
+
+#: ../BlendFlags.rst:144
+msgid ""
+"The operation is performed directly on ``bgra_array1``, which serves as "
+"the destination buffer. The source buffer, ``bgra_array2``, remains "
+"unchanged."
+msgstr ""
+"L'opération est effectuée directement sur ``bgra_array1``, qui sert de "
+"tampon de destination. Le tampon source ``bgra_array2`` reste inchangé."
+
+#: ../BlendFlags.rst:146
+msgid ""
+"The ``format_32`` parameter determines the pixel format used during "
+"processing. When set to ``True``, the buffers are treated as 32-bit BGRA "
+"data. When set to ``False``, they are treated as 24-bit BGR data."
+msgstr ""
+"Le paramètre ``format_32`` détermine le format de pixels utilisé pendant "
+"le traitement. Lorsqu'il est défini sur ``True``, les tampons sont "
+"interprétés comme des données BGRA de 32 bits. Lorsqu'il est défini sur "
+"``False``, ils sont interprétés comme des données BGR de 24 bits."
+
+#: ../BlendFlags.rst:173
+msgid ""
+"Destination buffer containing flat, contiguous BGRA or BGR pixel data. "
+"Modified in place by the additive blending operation."
+msgstr ""
+"Tampon de destination contenant des données de pixels BGRA ou BGR plates "
+"et contiguës. Il est modifié directement par l'opération de fusion additive."
+
+#: ../BlendFlags.rst:174
+msgid ""
+"Source buffer containing flat, contiguous BGRA or BGR pixel data. Its "
+"channel values are added to the corresponding values in ``bgra_array1``."
+msgstr ""
+"Tampon source contenant des données de pixels BGRA ou BGR plates et "
+"contiguës. Ses valeurs de canaux sont ajoutées aux valeurs correspondantes "
+"de ``bgra_array1``."
+
+#: ../BlendFlags.rst:175
+msgid ""
+"Determines the pixel format. If ``True``, buffers are interpreted as "
+"32-bit BGRA data. If ``False``, they are interpreted as 24-bit BGR data. "
+"Defaults to ``True``."
+msgstr ""
+"Détermine le format de pixels. Si la valeur est ``True``, les tampons sont "
+"interprétés comme des données BGRA de 32 bits. Si elle est ``False``, ils "
+"sont interprétés comme des données BGR de 24 bits. La valeur par défaut "
+"est ``True``."
+
+#: ../BlendFlags.rst:181 ../BlendFlags.rst:420 ../BlendFlags.rst:593
+#: ../BlendFlags.rst:764
+msgid ""
+"The function does not return a value. The destination buffer "
+"``bgra_array1`` is modified directly."
+msgstr ""
+"La fonction ne renvoie aucune valeur. Le tampon de destination "
+"``bgra_array1`` est modifié directement."
+
+#: ../BlendFlags.rst:189
+msgid "Both buffers must have the same length and pixel format."
+msgstr ""
+"Les deux tampons doivent avoir la même longueur et le même format de pixels."
+
+#: ../BlendFlags.rst:190
+msgid "The buffers must contain contiguous unsigned 8-bit pixel data."
+msgstr ""
+"Les tampons doivent contenir des données de pixels contiguës sur 8 bits "
+"non signés."
+
+#: ../BlendFlags.rst:191 ../BlendFlags.rst:426 ../BlendFlags.rst:599
+#: ../BlendFlags.rst:773
+msgid "``format_32=True`` selects four-channel BGRA processing."
+msgstr "``format_32=True`` sélectionne le traitement BGRA à quatre canaux."
+
+#: ../BlendFlags.rst:192 ../BlendFlags.rst:427 ../BlendFlags.rst:600
+#: ../BlendFlags.rst:774
+msgid "``format_32=False`` selects three-channel BGR processing."
+msgstr "``format_32=False`` sélectionne le traitement BGR à trois canaux."
+
+#: ../BlendFlags.rst:193
+msgid ""
+"Channel addition is performed independently, with each result clamped to "
+"``255``."
+msgstr ""
+"L'addition est effectuée indépendamment pour chaque canal, chaque résultat "
+"étant limité à ``255``."
+
+#: ../BlendFlags.rst:194
+msgid "The source buffer ``bgra_array2`` is not modified."
+msgstr "Le tampon source ``bgra_array2`` n'est pas modifié."
+
+#: ../BlendFlags.rst:195
+msgid "The implementation uses Cython memoryviews for efficient buffer access."
+msgstr ""
+"L'implémentation utilise les vues mémoire de Cython pour accéder "
+"efficacement aux tampons."
+
+#: ../BlendFlags.rst:202
+msgid ""
+"Performs in-place additive blending between two two-dimensional unsigned "
+"8-bit arrays, typically representing image alpha channels."
+msgstr ""
+"Effectue une fusion additive directe entre deux tableaux bidimensionnels "
+"de valeurs non signées sur 8 bits, représentant généralement les canaux "
+"alpha d'une image."
+
+#: ../BlendFlags.rst:204
+msgid ""
+"The function adds the corresponding pixel values of ``alpha_array2`` to "
+"``alpha_array1`` element by element. The resulting values are stored "
+"directly in ``alpha_array1``. Each addition is clamped to the range ``[0,"
+" 255]`` to prevent unsigned 8-bit overflow."
+msgstr ""
+"La fonction additionne élément par élément les valeurs de pixels "
+"correspondantes de ``alpha_array2`` à celles de ``alpha_array1``. Les "
+"résultats sont stockés directement dans ``alpha_array1``. Chaque addition "
+"est limitée à l'intervalle ``[0, 255]`` afin d'éviter tout dépassement "
+"de capacité sur 8 bits non signés."
+
+#: ../BlendFlags.rst:206
+msgid ""
+"The actual blending operation is delegated to the optimized C-level "
+"implementation ``blend_add_alpha_c`` for improved execution performance."
+msgstr ""
+"L'opération de fusion proprement dite est déléguée à l'implémentation "
+"optimisée de niveau C ``blend_add_alpha_c`` afin d'améliorer les "
+"performances d'exécution."
+
+#: ../BlendFlags.rst:234
+msgid ""
+"Destination two-dimensional array containing alpha values. Modified in "
+"place by the additive blending operation."
+msgstr ""
+"Tableau bidimensionnel de destination contenant les valeurs alpha. Il est "
+"modifié directement par l'opération de fusion additive."
+
+#: ../BlendFlags.rst:235
+msgid ""
+"Source two-dimensional array containing alpha values to be added element-"
+"wise to ``alpha_array1``. The source array is read-only during the "
+"operation."
+msgstr ""
+"Tableau bidimensionnel source contenant les valeurs alpha à ajouter "
+"élément par élément à ``alpha_array1``. Le tableau source est uniquement "
+"consulté pendant l'opération."
+
+#: ../BlendFlags.rst:241
+msgid ""
+"The function does not return a value. The resulting alpha values are "
+"stored directly in ``alpha_array1``."
+msgstr ""
+"La fonction ne renvoie aucune valeur. Les valeurs alpha résultantes sont "
+"stockées directement dans ``alpha_array1``."
+
+#: ../BlendFlags.rst:245
+msgid "Both arrays must have identical dimensions."
+msgstr "Les deux tableaux doivent avoir des dimensions identiques."
+
+#: ../BlendFlags.rst:246
+msgid "Both arrays contain unsigned 8-bit values representing alpha levels."
+msgstr ""
+"Les deux tableaux contiennent des valeurs non signées sur 8 bits "
+"représentant les niveaux alpha."
+
+#: ../BlendFlags.rst:247
+msgid "Addition is performed element-wise."
+msgstr "L'addition est effectuée élément par élément."
+
+#: ../BlendFlags.rst:248
+msgid ""
+"Resulting values are clamped to the range ``[0, 255]`` to prevent "
+"overflow."
+msgstr ""
+"Les valeurs résultantes sont limitées à l'intervalle ``[0, 255]`` afin "
+"d'éviter tout dépassement."
+
+#: ../BlendFlags.rst:249
+msgid "The destination array ``alpha_array1`` is modified in place."
+msgstr "Le tableau de destination ``alpha_array1`` est modifié directement."
+
+#: ../BlendFlags.rst:250
+msgid ""
+"The optimized C-level implementation ``blend_add_alpha_c`` performs the "
+"actual blending operation."
+msgstr ""
+"L'implémentation optimisée de niveau C ``blend_add_alpha_c`` effectue "
+"l'opération de fusion proprement dite."
+
+#: ../BlendFlags.rst:257
+msgid "Performs per-pixel subtractive blending between two Pygame surfaces."
+msgstr ""
+"Effectue une fusion soustractive pixel par pixel entre deux surfaces Pygame."
+
+#: ../BlendFlags.rst:259
+msgid ""
+"The function subtracts the RGB pixel values of ``image2`` from the "
+"corresponding RGB values of ``image1``. The subtraction is performed "
+"element-wise, and the resulting values are clamped to the range ``[0, "
+"255]`` to prevent underflow."
+msgstr ""
+"La fonction soustrait les valeurs des pixels RGB de ``image2`` aux valeurs "
+"RGB correspondantes de ``image1``. La soustraction est effectuée "
+"élément par élément et les valeurs résultantes sont limitées à "
+"l'intervalle ``[0, 255]`` afin d'éviter tout dépassement négatif."
+
+#: ../BlendFlags.rst:261
+msgid ""
+"The destination surface, ``image1``, is modified directly in place. Only "
+"the RGB channels are processed; alpha channels are ignored."
+msgstr ""
+"La surface de destination ``image1`` est modifiée directement. Seuls les "
+"canaux RGB sont traités ; les canaux alpha sont ignorés."
+
+#: ../BlendFlags.rst:263
+msgid ""
+"The implementation uses OpenMP to parallelize pixel processing and "
+"improve execution performance."
+msgstr ""
+"L'implémentation utilise OpenMP pour paralléliser le traitement des pixels "
+"et améliorer les performances d'exécution."
+
+#: ../BlendFlags.rst:287
+msgid ""
+"Destination ``pygame.Surface`` whose RGB pixel values are modified by the"
+" subtractive blending operation."
+msgstr ""
+"Surface ``pygame.Surface`` de destination dont les valeurs des pixels RGB "
+"sont modifiées par l'opération de fusion soustractive."
+
+#: ../BlendFlags.rst:288
+msgid ""
+"Source ``pygame.Surface`` whose RGB pixel values are subtracted from the "
+"corresponding RGB values of ``image1``."
+msgstr ""
+"Surface ``pygame.Surface`` source dont les valeurs des pixels RGB sont "
+"soustraites des valeurs RGB correspondantes de ``image1``."
+
+#: ../BlendFlags.rst:298 ../BlendFlags.rst:477
+msgid "If either surface cannot be accessed as a three-dimensional pixel array."
+msgstr ""
+"Si l'une des surfaces ne peut pas être accessible sous forme de tableau "
+"de pixels à trois dimensions."
+
+#: ../BlendFlags.rst:299
+msgid "If the two surfaces have different dimensions."
+msgstr "Si les deux surfaces ont des dimensions différentes."
+
+#: ../BlendFlags.rst:300
+msgid "If the surfaces use different pixel formats."
+msgstr "Si les surfaces utilisent des formats de pixels différents."
+
+#: ../BlendFlags.rst:304 ../BlendFlags.rst:483
+msgid "Both surfaces must have identical dimensions."
+msgstr "Les deux surfaces doivent avoir des dimensions identiques."
+
+#: ../BlendFlags.rst:305
+msgid "Both surfaces must use compatible pixel formats."
+msgstr "Les deux surfaces doivent utiliser des formats de pixels compatibles."
+
+#: ../BlendFlags.rst:306
+msgid "Only RGB channels are processed; alpha channels are ignored."
+msgstr "Seuls les canaux RGB sont traités ; les canaux alpha sont ignorés."
+
+#: ../BlendFlags.rst:307
+msgid "Subtraction is performed independently on each RGB channel."
+msgstr "La soustraction est effectuée indépendamment sur chaque canal RGB."
+
+#: ../BlendFlags.rst:308
+msgid "Resulting channel values are clamped to ``[0, 255]`` to prevent underflow."
+msgstr ""
+"Les valeurs résultantes des canaux sont limitées à ``[0, 255]`` afin "
+"d'éviter tout dépassement négatif."
+
+#: ../BlendFlags.rst:309 ../BlendFlags.rst:485 ../BlendFlags.rst:657
+msgid "The destination surface ``image1`` is modified in place."
+msgstr "La surface de destination ``image1`` est modifiée directement."
+
+#: ../BlendFlags.rst:310
+msgid "OpenMP is used for parallel pixel processing."
+msgstr "OpenMP est utilisé pour le traitement parallèle des pixels."
+
+#: ../BlendFlags.rst:317
+msgid ""
+"Performs per-pixel subtractive blending between two three-dimensional RGB"
+" image arrays."
+msgstr ""
+"Effectue une fusion soustractive pixel par pixel entre deux tableaux "
+"d'images RGB à trois dimensions."
+
+#: ../BlendFlags.rst:319
+msgid ""
+"The function subtracts the pixel-channel values of ``rgb_array2`` from "
+"the corresponding values in ``rgb_array1``. The operation is performed "
+"element-wise on the RGB channels, with resulting values clamped to the "
+"range ``[0, 255]`` to prevent unsigned 8-bit underflow."
+msgstr ""
+"La fonction soustrait les valeurs des canaux de pixels de ``rgb_array2`` "
+"aux valeurs correspondantes de ``rgb_array1``. L'opération est effectuée "
+"élément par élément sur les canaux RGB, les valeurs résultantes étant "
+"limitées à l'intervalle ``[0, 255]`` afin d'éviter tout dépassement "
+"négatif sur 8 bits non signés."
+
+#: ../BlendFlags.rst:321
+msgid ""
+"The destination array, ``rgb_array1``, is modified directly in place. The"
+" source array, ``rgb_array2``, remains unchanged."
+msgstr ""
+"Le tableau de destination ``rgb_array1`` est modifié directement. Le "
+"tableau source ``rgb_array2`` reste inchangé."
+
+#: ../BlendFlags.rst:323
+msgid ""
+"The implementation uses OpenMP parallel processing through Cython's "
+"``prange`` to improve execution performance. It must be called from a "
+"context where the GIL is released."
+msgstr ""
+"L'implémentation utilise le traitement parallèle OpenMP via ``prange`` "
+"de Cython afin d'améliorer les performances d'exécution. La fonction "
+"doit être appelée dans un contexte où le GIL est libéré."
+
+#: ../BlendFlags.rst:348 ../BlendFlags.rst:522 ../BlendFlags.rst:691
+msgid "Width of the image arrays."
+msgstr "Largeur des tableaux d'images."
+
+#: ../BlendFlags.rst:349 ../BlendFlags.rst:523 ../BlendFlags.rst:692
+msgid "Height of the image arrays."
+msgstr "Hauteur des tableaux d'images."
+
+#: ../BlendFlags.rst:350
+msgid ""
+"Destination RGB array with shape ``(w, h, 3)``. Its pixel values are "
+"modified in place."
+msgstr ""
+"Tableau RGB de destination de forme ``(w, h, 3)``. Ses valeurs de pixels "
+"sont modifiées directement."
+
+#: ../BlendFlags.rst:351
+msgid ""
+"Source RGB array with shape ``(w, h, 3)``. Its pixel values are "
+"subtracted from the corresponding values in ``rgb_array1``."
+msgstr ""
+"Tableau RGB source de forme ``(w, h, 3)``. Ses valeurs de pixels sont "
+"soustraites des valeurs correspondantes de ``rgb_array1``."
+
+#: ../BlendFlags.rst:357 ../BlendFlags.rst:531 ../BlendFlags.rst:700
+msgid ""
+"The function does not return a value. The resulting pixel values are "
+"stored directly in ``rgb_array1``."
+msgstr ""
+"La fonction ne renvoie aucune valeur. Les valeurs de pixels résultantes "
+"sont stockées directement dans ``rgb_array1``."
+
+#: ../BlendFlags.rst:361 ../BlendFlags.rst:535
+msgid ""
+"Both arrays must have matching dimensions and the expected shape ``(w, h,"
+" 3)``."
+msgstr ""
+"Les deux tableaux doivent avoir les mêmes dimensions et la forme attendue "
+"``(w, h, 3)``."
+
+#: ../BlendFlags.rst:362
+msgid "The final dimension represents the three RGB color channels."
+msgstr "La dernière dimension représente les trois canaux de couleur RGB."
+
+#: ../BlendFlags.rst:363
+msgid ""
+"Only RGB channels are processed; alpha channels are not part of the "
+"operation."
+msgstr ""
+"Seuls les canaux RGB sont traités ; les canaux alpha ne sont pas pris en "
+"compte dans cette opération."
+
+#: ../BlendFlags.rst:364
+msgid "Subtraction is performed independently for each color channel."
+msgstr "La soustraction est effectuée indépendamment pour chaque canal de couleur."
+
+#: ../BlendFlags.rst:365 ../BlendFlags.rst:429
+msgid "Resulting values are clamped to ``[0, 255]`` to prevent underflow."
+msgstr ""
+"Les valeurs résultantes sont limitées à ``[0, 255]`` afin d'éviter tout "
+"dépassement négatif."
+
+#: ../BlendFlags.rst:366 ../BlendFlags.rst:539 ../BlendFlags.rst:707
+msgid "The destination array ``rgb_array1`` is modified in place."
+msgstr "Le tableau de destination ``rgb_array1`` est modifié directement."
+
+#: ../BlendFlags.rst:367 ../BlendFlags.rst:540 ../BlendFlags.rst:777
+#: ../BlendFlags.rst:834 ../BlendFlags.rst:891
+msgid "OpenMP parallelization is performed using ``prange``."
+msgstr "La parallélisation OpenMP est réalisée à l'aide de ``prange``."
+
+#: ../BlendFlags.rst:368 ../BlendFlags.rst:541
+msgid "The function must be called from a ``nogil`` context."
+msgstr "La fonction doit être appelée dans un contexte ``nogil``."
+
+#: ../BlendFlags.rst:375
+msgid ""
+"Performs in-place per-pixel subtractive blending between two flat image "
+"buffers containing BGRA or BGR pixel data."
+msgstr ""
+"Effectue une fusion soustractive directe, pixel par pixel, entre deux "
+"tampons d'image plats contenant des données de pixels BGRA ou BGR."
+
+#: ../BlendFlags.rst:377
+msgid ""
+"The function subtracts the channel values of ``bgra_array2`` from the "
+"corresponding values in ``bgra_array1``. Each resulting value is clamped "
+"to the range ``[0, 255]`` to prevent unsigned 8-bit underflow."
+msgstr ""
+"La fonction soustrait les valeurs des canaux de ``bgra_array2`` aux "
+"valeurs correspondantes de ``bgra_array1``. Chaque valeur résultante est "
+"limitée à l'intervalle ``[0, 255]`` afin d'éviter tout dépassement négatif "
+"sur 8 bits non signés."
+
+#: ../BlendFlags.rst:379
+msgid ""
+"This function acts as a Python-accessible Cython wrapper around the "
+"optimized C-level implementation ``blend_sub_bgra_inplace_c``, which "
+"performs the actual subtraction."
+msgstr ""
+"Cette fonction sert d'interface Cython accessible depuis Python autour "
+"de l'implémentation optimisée de niveau C ``blend_sub_bgra_inplace_c``, "
+"qui effectue la soustraction proprement dite."
+
+#: ../BlendFlags.rst:381 ../BlendFlags.rst:554
+msgid ""
+"The ``format_32`` parameter determines the pixel format used during "
+"processing. When ``True``, the buffers are interpreted as 32-bit BGRA "
+"data. When ``False``, they are interpreted as 24-bit BGR data."
+msgstr ""
+"Le paramètre ``format_32`` détermine le format de pixels utilisé pendant "
+"le traitement. Lorsque sa valeur est ``True``, les tampons sont "
+"interprétés comme des données BGRA de 32 bits. Lorsque sa valeur est "
+"``False``, ils sont interprétés comme des données BGR de 24 bits."
+
+#: ../BlendFlags.rst:412
+msgid ""
+"Destination flat, contiguous image buffer containing BGRA or BGR pixel "
+"data. Modified in place by the subtraction operation."
+msgstr ""
+"Tampon d'image plat et contigu de destination contenant des données de "
+"pixels BGRA ou BGR. Il est modifié directement par l'opération de "
+"soustraction."
+
+#: ../BlendFlags.rst:413
+msgid ""
+"Source flat, contiguous image buffer containing pixel data to subtract "
+"from ``bgra_array1``. The source buffer is read-only during the "
+"operation."
+msgstr ""
+"Tampon d'image plat et contigu source contenant les données de pixels à "
+"soustraire de ``bgra_array1``. Le tampon source est uniquement consulté "
+"pendant l'opération."
+
+#: ../BlendFlags.rst:414 ../BlendFlags.rst:587 ../BlendFlags.rst:758
+msgid ""
+"Determines the pixel format. If ``True``, buffers are interpreted as "
+"32-bit BGRA data (four channels per pixel). If ``False``, they are "
+"interpreted as 24-bit BGR data (three channels per pixel). Defaults to "
+"``True``."
+msgstr ""
+"Détermine le format de pixels. Si la valeur est ``True``, les tampons sont "
+"interprétés comme des données BGRA de 32 bits (quatre canaux par pixel). "
+"Si elle est ``False``, ils sont interprétés comme des données BGR de "
+"24 bits (trois canaux par pixel). La valeur par défaut est ``True``."
+
+#: ../BlendFlags.rst:424
+msgid "Both buffers must have the same length."
+msgstr "Les deux tampons doivent avoir la même longueur."
+
+#: ../BlendFlags.rst:425 ../BlendFlags.rst:598
+msgid "Both buffers must use the same pixel format."
+msgstr "Les deux tampons doivent utiliser le même format de pixels."
+
+#: ../BlendFlags.rst:428
+msgid "Subtraction is performed per channel."
+msgstr "La soustraction est effectuée canal par canal."
+
+#: ../BlendFlags.rst:430
+msgid "The actual processing is delegated to ``blend_sub_bgra_inplace_c``."
+msgstr ""
+"Le traitement proprement dit est délégué à ``blend_sub_bgra_inplace_c``."
+
+#: ../BlendFlags.rst:437
+msgid "Performs per-pixel minimum blending between two Pygame surfaces."
+msgstr ""
+"Effectue une fusion par minimum, pixel par pixel, entre deux surfaces "
+"Pygame."
+
+#: ../BlendFlags.rst:439
+msgid ""
+"The function compares the corresponding RGB channel values of ``image1`` "
+"and ``image2`` and stores the minimum value in each channel of "
+"``image1``. The operation is performed directly on the destination "
+"surface, modifying it in place."
+msgstr ""
+"La fonction compare les valeurs des canaux RGB correspondants de "
+"``image1`` et ``image2`` et stocke la valeur minimale dans chaque canal "
+"de ``image1``. L'opération est effectuée directement sur la surface de "
+"destination, qui est ainsi modifiée sur place."
+
+#: ../BlendFlags.rst:441
+msgid ""
+"The actual pixel-processing operation is delegated to the optimized "
+"C-level implementation ``blend_min_array_c``."
+msgstr ""
+"Le traitement des pixels proprement dit est délégué à l'implémentation "
+"optimisée de niveau C ``blend_min_array_c``."
+
+#: ../BlendFlags.rst:465
+msgid ""
+"Destination ``pygame.Surface`` whose RGB channel values are replaced with"
+" the minimum of the corresponding values from both surfaces. Modified in "
+"place."
+msgstr ""
+"Surface ``pygame.Surface`` de destination dont les valeurs des canaux RGB "
+"sont remplacées par les valeurs minimales correspondantes des deux "
+"surfaces. Elle est modifiée directement."
+
+#: ../BlendFlags.rst:466
+msgid ""
+"Source ``pygame.Surface`` whose RGB channel values are compared with "
+"those of ``image1``."
+msgstr ""
+"Surface ``pygame.Surface`` source dont les valeurs des canaux RGB sont "
+"comparées à celles de ``image1``."
+
+#: ../BlendFlags.rst:472 ../BlendFlags.rst:646
+msgid ""
+"The function does not return a value. The destination surface ``image1`` "
+"is modified directly."
+msgstr ""
+"La fonction ne renvoie aucune valeur. La surface de destination ``image1`` "
+"est modifiée directement."
+
+#: ../BlendFlags.rst:476
+msgid "If the surfaces have different bit depths."
+msgstr "Si les surfaces ont des profondeurs de couleur différentes."
+
+#: ../BlendFlags.rst:478 ../BlendFlags.rst:651
+msgid "If the surfaces have different dimensions."
+msgstr "Si les surfaces ont des dimensions différentes."
+
+#: ../BlendFlags.rst:482
+msgid "Both surfaces must have the same pixel format and bit depth."
+msgstr ""
+"Les deux surfaces doivent avoir le même format de pixels et la même "
+"profondeur de couleur."
+
+#: ../BlendFlags.rst:484
+msgid ""
+"Each RGB channel is processed independently using the minimum of the two "
+"corresponding channel values."
+msgstr ""
+"Chaque canal RGB est traité indépendamment en utilisant la valeur "
+"minimale des deux valeurs de canaux correspondantes."
+
+#: ../BlendFlags.rst:486
+msgid ""
+"The actual pixel-processing operation is delegated to "
+"``blend_min_array_c``."
+msgstr ""
+"Le traitement des pixels proprement dit est délégué à "
+"``blend_min_array_c``."
+
+#: ../BlendFlags.rst:493
+msgid ""
+"Performs per-pixel minimum blending between two three-dimensional RGB "
+"image arrays."
+msgstr ""
+"Effectue une fusion par minimum, pixel par pixel, entre deux tableaux "
+"d'images RGB à trois dimensions."
+
+#: ../BlendFlags.rst:495
+msgid ""
+"The function compares the corresponding RGB channel values in "
+"``rgb_array1`` and ``rgb_array2`` and stores the minimum value in each "
+"channel of ``rgb_array1``. The operation is performed element-wise, "
+"modifying the destination array in place."
+msgstr ""
+"La fonction compare les valeurs des canaux RGB correspondants dans "
+"``rgb_array1`` et ``rgb_array2`` et stocke la valeur minimale dans chaque "
+"canal de ``rgb_array1``. L'opération est effectuée élément par élément "
+"et modifie directement le tableau de destination."
+
+#: ../BlendFlags.rst:497
+msgid ""
+"Pixel processing is parallelized using OpenMP through Cython's ``prange``"
+" to improve execution performance. The function must be called from a "
+"context where the GIL is released."
+msgstr ""
+"Le traitement des pixels est parallélisé à l'aide d'OpenMP et de "
+"``prange`` de Cython afin d'améliorer les performances d'exécution. La "
+"fonction doit être appelée dans un contexte où le GIL est libéré."
+
+#: ../BlendFlags.rst:524
+msgid ""
+"Destination RGB array with shape ``(w, h, 3)``. Its channel values are "
+"replaced with the minimum of the corresponding values from both arrays."
+msgstr ""
+"Tableau RGB de destination de forme ``(w, h, 3)``. Ses valeurs de canaux "
+"sont remplacées par les valeurs minimales correspondantes des deux "
+"tableaux."
+
+#: ../BlendFlags.rst:525
+msgid ""
+"Source RGB array with shape ``(w, h, 3)``. Its channel values are "
+"compared with those of ``rgb_array1`` and remain unchanged."
+msgstr ""
+"Tableau RGB source de forme ``(w, h, 3)``. Ses valeurs de canaux sont "
+"comparées à celles de ``rgb_array1`` et restent inchangées."
+
+#: ../BlendFlags.rst:536
+msgid "The last dimension represents the three RGB color channels."
+msgstr "La dernière dimension représente les trois canaux de couleur RGB."
+
+#: ../BlendFlags.rst:537
+msgid "Only RGB channels are processed; alpha channels, if present, are ignored."
+msgstr ""
+"Seuls les canaux RGB sont traités ; les canaux alpha, s'ils sont présents, "
+"sont ignorés."
+
+#: ../BlendFlags.rst:538
+msgid ""
+"Each output channel contains the minimum of the corresponding values in "
+"the two input arrays."
+msgstr ""
+"Chaque canal de sortie contient la valeur minimale des valeurs "
+"correspondantes des deux tableaux d'entrée."
+
+#: ../BlendFlags.rst:548
+msgid ""
+"Performs in-place per-pixel minimum blending between two flat image "
+"buffers containing BGRA or BGR pixel data."
+msgstr ""
+"Effectue une fusion par minimum directe, pixel par pixel, entre deux "
+"tampons d'image plats contenant des données de pixels BGRA ou BGR."
+
+#: ../BlendFlags.rst:550
+msgid ""
+"The function compares the corresponding channel values in ``bgra_array1``"
+" and ``bgra_array2`` and stores the minimum value in each channel of the "
+"destination buffer, ``bgra_array1``."
+msgstr ""
+"La fonction compare les valeurs des canaux correspondants dans "
+"``bgra_array1`` et ``bgra_array2`` et stocke la valeur minimale dans "
+"chaque canal du tampon de destination ``bgra_array1``."
+
+#: ../BlendFlags.rst:552
+msgid ""
+"This function provides a Python-accessible interface to the optimized "
+"C-level implementation ``blend_min_bgra_inplace_c``. Pixel processing "
+"uses OpenMP parallelization to improve execution performance."
+msgstr ""
+"Cette fonction fournit une interface accessible depuis Python vers "
+"l'implémentation optimisée de niveau C ``blend_min_bgra_inplace_c``. Le "
+"traitement des pixels utilise la parallélisation OpenMP afin d'améliorer "
+"les performances d'exécution."
+
+#: ../BlendFlags.rst:585
+msgid ""
+"Destination flat, contiguous image buffer containing BGRA or BGR pixel "
+"data. Modified in place with the minimum channel values."
+msgstr ""
+"Tampon d'image plat et contigu de destination contenant des données de "
+"pixels BGRA ou BGR. Il est modifié directement avec les valeurs minimales "
+"des canaux."
+
+#: ../BlendFlags.rst:586
+msgid ""
+"Source flat, contiguous image buffer containing pixel data compared with "
+"``bgra_array1`` to determine the minimum channel values."
+msgstr ""
+"Tampon d'image plat et contigu source contenant les données de pixels "
+"comparées à ``bgra_array1`` afin de déterminer les valeurs minimales des "
+"canaux."
+
+#: ../BlendFlags.rst:597
+msgid "Both input buffers must have the same length."
+msgstr "Les deux tampons d'entrée doivent avoir la même longueur."
+
+#: ../BlendFlags.rst:601
+msgid ""
+"Each destination channel is replaced with the minimum of the "
+"corresponding source and destination channel values."
+msgstr ""
+"Chaque canal de destination est remplacé par la valeur minimale des "
+"valeurs correspondantes des canaux source et destination."
+
+#: ../BlendFlags.rst:602
+msgid "The blending operation modifies ``bgra_array1`` in place."
+msgstr "L'opération de fusion modifie directement ``bgra_array1``."
+
+#: ../BlendFlags.rst:603
+msgid "The actual processing is delegated to ``blend_min_bgra_inplace_c``."
+msgstr ""
+"Le traitement proprement dit est délégué à ``blend_min_bgra_inplace_c``."
+
+#: ../BlendFlags.rst:604
+msgid "OpenMP is used for parallel processing."
+msgstr "OpenMP est utilisé pour le traitement parallèle."
+
+#: ../BlendFlags.rst:611
+msgid "Performs in-place per-pixel maximum blending between two Pygame surfaces."
+msgstr ""
+"Effectue une fusion par maximum directe, pixel par pixel, entre deux "
+"surfaces Pygame."
+
+#: ../BlendFlags.rst:613
+msgid ""
+"The function compares the corresponding RGB channel values of ``image1`` "
+"and ``image2`` and stores the maximum value in each channel of "
+"``image1``. The operation modifies the destination surface directly."
+msgstr ""
+"La fonction compare les valeurs des canaux RGB correspondants de "
+"``image1`` et ``image2`` et stocke la valeur maximale dans chaque canal "
+"de ``image1``. L'opération modifie directement la surface de destination."
+
+#: ../BlendFlags.rst:615
+msgid ""
+"The pixel-processing operation is delegated to the optimized C-level "
+"implementation ``blend_max_array_c``."
+msgstr ""
+"Le traitement des pixels est délégué à l'implémentation optimisée de "
+"niveau C ``blend_max_array_c``."
+
+#: ../BlendFlags.rst:639
+msgid ""
+"Destination ``pygame.Surface`` whose RGB channel values are replaced with"
+" the maximum of the corresponding values from both surfaces. Modified in "
+"place."
+msgstr ""
+"Surface ``pygame.Surface`` de destination dont les valeurs des canaux RGB "
+"sont remplacées par les valeurs maximales correspondantes des deux "
+"surfaces. Elle est modifiée directement."
+
+#: ../BlendFlags.rst:640
+msgid ""
+"Source ``pygame.Surface`` whose pixel values are compared with those of "
+"``image1`` during blending."
+msgstr ""
+"Surface ``pygame.Surface`` source dont les valeurs des pixels sont "
+"comparées à celles de ``image1`` pendant la fusion."
+
+#: ../BlendFlags.rst:650
+msgid "If the surfaces have different pixel formats or byte sizes."
+msgstr ""
+"Si les surfaces ont des formats de pixels ou des tailles en octets "
+"différents."
+
+#: ../BlendFlags.rst:655
+msgid "Both surfaces must have the same pixel format and dimensions."
+msgstr ""
+"Les deux surfaces doivent avoir le même format de pixels et les mêmes "
+"dimensions."
+
+#: ../BlendFlags.rst:656
+msgid ""
+"Each RGB channel is processed independently using the maximum of the two "
+"corresponding channel values."
+msgstr ""
+"Chaque canal RGB est traité indépendamment en utilisant la valeur "
+"maximale des deux valeurs de canaux correspondantes."
+
+#: ../BlendFlags.rst:658
+msgid ""
+"The actual pixel-processing operation is delegated to "
+"``blend_max_array_c``."
+msgstr ""
+"Le traitement des pixels proprement dit est délégué à "
+"``blend_max_array_c``."
+
+#: ../BlendFlags.rst:665
+msgid ""
+"Performs per-channel maximum blending between two three-dimensional RGB "
+"image arrays."
+msgstr ""
+"Effectue une fusion par maximum, canal par canal, entre deux tableaux "
+"d'images RGB à trois dimensions."
+
+#: ../BlendFlags.rst:667
+msgid ""
+"The function compares the corresponding RGB channel values in "
+"``rgb_array1`` and ``rgb_array2`` and stores the maximum value in each "
+"channel of ``rgb_array1``. The operation processes all pixels and "
+"modifies the destination array in place."
+msgstr ""
+"La fonction compare les valeurs des canaux RGB correspondants dans "
+"``rgb_array1`` et ``rgb_array2`` et stocke la valeur maximale dans chaque "
+"canal de ``rgb_array1``. L'opération traite tous les pixels et modifie "
+"directement le tableau de destination."
+
+#: ../BlendFlags.rst:669
+msgid ""
+"The actual pixel-processing operation is delegated to the optimized "
+"C-level implementation ``blend_max_array_c``."
+msgstr ""
+"Le traitement des pixels proprement dit est délégué à l'implémentation "
+"optimisée de niveau C ``blend_max_array_c``."
+
+#: ../BlendFlags.rst:693
+msgid ""
+"Destination RGB array. Its channel values are replaced with the maximum "
+"of the corresponding values from both arrays."
+msgstr ""
+"Tableau RGB de destination. Ses valeurs de canaux sont remplacées par les "
+"valeurs maximales correspondantes des deux tableaux."
+
+#: ../BlendFlags.rst:694
+msgid ""
+"Source RGB array whose channel values are compared with those of "
+"``rgb_array1``. The source array is read-only during the operation."
+msgstr ""
+"Tableau RGB source dont les valeurs de canaux sont comparées à celles de "
+"``rgb_array1``. Le tableau source est uniquement consulté pendant "
+"l'opération."
+
+#: ../BlendFlags.rst:704 ../BlendFlags.rst:831 ../BlendFlags.rst:888
+msgid "Both arrays must have matching dimensions."
+msgstr "Les deux tableaux doivent avoir les mêmes dimensions."
+
+#: ../BlendFlags.rst:705
+msgid "The arrays represent RGB image data with three channels per pixel."
+msgstr ""
+"Les tableaux représentent des données d'image RGB avec trois canaux par "
+"pixel."
+
+#: ../BlendFlags.rst:706
+msgid "Each RGB channel is processed independently."
+msgstr "Chaque canal RGB est traité indépendamment."
+
+#: ../BlendFlags.rst:708
+msgid "The actual blending operation is performed by ``blend_max_array_c``."
+msgstr ""
+"L'opération de fusion proprement dite est effectuée par "
+"``blend_max_array_c``."
+
+#: ../BlendFlags.rst:711
+msgid "**See Also:**"
+msgstr "**Voir aussi :**"
+
+#: ../BlendFlags.rst:713
+msgid ""
+"``blend_max_array_c``: C-level function that performs the actual blending"
+" operation."
+msgstr ""
+"``blend_max_array_c`` : fonction de niveau C qui effectue l'opération de "
+"fusion proprement dite."
+
+#: ../BlendFlags.rst:719
+msgid ""
+"Performs in-place per-pixel maximum blending between two flat BGRA or BGR"
+" image buffers."
+msgstr ""
+"Effectue une fusion par maximum directe, pixel par pixel, entre deux "
+"tampons d'image plats au format BGRA ou BGR."
+
+#: ../BlendFlags.rst:721
+msgid ""
+"The function compares the corresponding channel values in ``bgra_array1``"
+" and ``bgra_array2`` and stores the maximum value in each channel of the "
+"destination buffer, ``bgra_array1``."
+msgstr ""
+"La fonction compare les valeurs des canaux correspondants dans "
+"``bgra_array1`` et ``bgra_array2`` et stocke la valeur maximale dans "
+"chaque canal du tampon de destination ``bgra_array1``."
+
+#: ../BlendFlags.rst:723
+msgid ""
+"The ``format_32`` parameter determines the pixel format. When ``True``, "
+"the buffers are interpreted as 32-bit BGRA data (four channels per "
+"pixel). When ``False``, they are interpreted as 24-bit BGR data (three "
+"channels per pixel)."
+msgstr ""
+"Le paramètre ``format_32`` détermine le format de pixels. Lorsque sa "
+"valeur est ``True``, les tampons sont interprétés comme des données BGRA "
+"de 32 bits (quatre canaux par pixel). Lorsque sa valeur est ``False``, "
+"ils sont interprétés comme des données BGR de 24 bits (trois canaux par "
+"pixel)."
+
+#: ../BlendFlags.rst:725 ../BlendFlags.rst:789 ../BlendFlags.rst:846
+msgid ""
+"Pixel processing is parallelized using OpenMP through Cython's "
+"``prange``. The operation runs inside a ``nogil`` block to avoid holding "
+"the Python Global Interpreter Lock during processing."
+msgstr ""
+"Le traitement des pixels est parallélisé à l'aide d'OpenMP via ``prange`` "
+"de Cython. L'opération s'exécute dans un bloc ``nogil`` afin de ne pas "
+"conserver le verrou global de l'interpréteur Python pendant le traitement."
+
+#: ../BlendFlags.rst:756
+msgid ""
+"Destination flat, contiguous BGRA or BGR buffer. Modified in place with "
+"the maximum channel values."
+msgstr ""
+"Tampon BGRA ou BGR plat et contigu de destination. Il est modifié "
+"directement avec les valeurs maximales des canaux."
+
+#: ../BlendFlags.rst:757
+msgid ""
+"Source flat, contiguous BGRA or BGR buffer. Its channel values are "
+"compared with those of ``bgra_array1``."
+msgstr ""
+"Tampon BGRA ou BGR plat et contigu source. Ses valeurs de canaux sont "
+"comparées à celles de ``bgra_array1``."
+
+#: ../BlendFlags.rst:768
+msgid "If ``bgra_array1`` and ``bgra_array2`` have different lengths."
+msgstr "Si ``bgra_array1`` et ``bgra_array2`` ont des longueurs différentes."
+
+#: ../BlendFlags.rst:772
+msgid "Both buffers must have the same length and use the same pixel format."
+msgstr ""
+"Les deux tampons doivent avoir la même longueur et utiliser le même format "
+"de pixels."
+
+#: ../BlendFlags.rst:775
+msgid ""
+"Each channel is replaced with the maximum of the corresponding values in "
+"the two buffers."
+msgstr ""
+"Chaque canal est remplacé par la valeur maximale des valeurs "
+"correspondantes dans les deux tampons."
+
+#: ../BlendFlags.rst:776
+msgid "The operation modifies ``bgra_array1`` in place."
+msgstr "L'opération modifie directement ``bgra_array1``."
+
+#: ../BlendFlags.rst:778 ../BlendFlags.rst:835 ../BlendFlags.rst:892
+msgid "Pixel processing is performed inside a ``nogil`` block."
+msgstr "Le traitement des pixels est effectué dans un bloc ``nogil``."
+
+#: ../BlendFlags.rst:785
+msgid ""
+"Performs in-place per-pixel maximum blending between two two-dimensional "
+"alpha arrays."
+msgstr ""
+"Effectue une fusion par maximum directe, pixel par pixel, entre deux "
+"tableaux alpha bidimensionnels."
+
+#: ../BlendFlags.rst:787
+msgid ""
+"The function compares the corresponding alpha values in ``alpha1_array`` "
+"and ``alpha2_array`` and stores the maximum value in ``alpha1_array``. "
+"The destination array is modified directly."
+msgstr ""
+"La fonction compare les valeurs alpha correspondantes de ``alpha1_array`` "
+"et ``alpha2_array`` et stocke la valeur maximale dans ``alpha1_array``. "
+"Le tableau de destination est modifié directement."
+
+#: ../BlendFlags.rst:816
+msgid ""
+"Destination two-dimensional alpha array. Each value is replaced with the "
+"maximum of the corresponding values from both arrays. Modified in place."
+msgstr ""
+"Tableau alpha bidimensionnel de destination. Chaque valeur est remplacée "
+"par la valeur maximale correspondante des deux tableaux. Il est modifié "
+"directement."
+
+#: ../BlendFlags.rst:817 ../BlendFlags.rst:874
+msgid ""
+"Source two-dimensional alpha array whose values are compared with those "
+"of ``alpha1_array``."
+msgstr ""
+"Tableau alpha bidimensionnel source dont les valeurs sont comparées à "
+"celles de ``alpha1_array``."
+
+#: ../BlendFlags.rst:823 ../BlendFlags.rst:880
+msgid ""
+"The function does not return a value. The resulting alpha values are "
+"stored directly in ``alpha1_array``."
+msgstr ""
+"La fonction ne renvoie aucune valeur. Les valeurs alpha résultantes sont "
+"stockées directement dans ``alpha1_array``."
+
+#: ../BlendFlags.rst:827 ../BlendFlags.rst:884
+msgid "If ``alpha1_array`` and ``alpha2_array`` have different dimensions."
+msgstr ""
+"Si ``alpha1_array`` et ``alpha2_array`` ont des dimensions différentes."
+
+#: ../BlendFlags.rst:832
+msgid ""
+"Each output element contains the maximum of the corresponding alpha "
+"values."
+msgstr ""
+"Chaque élément de sortie contient la valeur maximale des valeurs alpha "
+"correspondantes."
+
+#: ../BlendFlags.rst:833 ../BlendFlags.rst:890
+msgid "The destination array ``alpha1_array`` is modified in place."
+msgstr "Le tableau de destination ``alpha1_array`` est modifié directement."
+
+#: ../BlendFlags.rst:842
+msgid ""
+"Performs in-place per-pixel minimum blending between two two-dimensional "
+"alpha arrays."
+msgstr ""
+"Effectue une fusion par minimum directe, pixel par pixel, entre deux "
+"tableaux alpha bidimensionnels."
+
+#: ../BlendFlags.rst:844
+msgid ""
+"The function compares the corresponding alpha values in ``alpha1_array`` "
+"and ``alpha2_array`` and stores the minimum value in ``alpha1_array``. "
+"The destination array is modified directly."
+msgstr ""
+"La fonction compare les valeurs alpha correspondantes de ``alpha1_array`` "
+"et ``alpha2_array`` et stocke la valeur minimale dans ``alpha1_array``. "
+"Le tableau de destination est modifié directement."
+
+#: ../BlendFlags.rst:873
+msgid ""
+"Destination two-dimensional alpha array. Each value is replaced with the "
+"minimum of the corresponding values from both arrays. Modified in place."
+msgstr ""
+"Tableau alpha bidimensionnel de destination. Chaque valeur est remplacée "
+"par la valeur minimale correspondante des deux tableaux. Il est modifié "
+"directement."
+
+#: ../BlendFlags.rst:889
+msgid ""
+"Each output element contains the minimum of the corresponding alpha "
+"values."
+msgstr ""
+"Chaque élément de sortie contient la valeur minimale des valeurs alpha "
+"correspondantes."
+

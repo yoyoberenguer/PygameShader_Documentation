@@ -1,0 +1,656 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2024, Yoann Berenguer
+# This file is distributed under the same license as the PygameShader
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PygameShader \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 14:42+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: fr\n"
+"Language-Team: fr <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../RGBConvert.rst:2
+msgid "RGBConvert"
+msgstr "RGBConvert"
+
+#: ../RGBConvert.rst:4
+msgid ":mod:`RGBConvert.pyx`"
+msgstr ":mod:`RGBConvert.pyx`"
+
+#: ../RGBConvert.rst:12
+msgid ""
+"Converts an RGB color into the YIQ color model using normalized floating-"
+"point calculations."
+msgstr ""
+"Convertit une couleur RGB dans le modèle colorimétrique YIQ à l’aide de calculs "
+"en virgule flottante normalisés."
+
+#: ../RGBConvert.rst:14 ../RGBConvert.rst:69
+msgid ""
+"The YIQ color model was historically used in NTSC television "
+"broadcasting. It separates image information into three components:"
+msgstr ""
+"Le modèle colorimétrique YIQ était historiquement utilisé pour la diffusion "
+"télévisuelle NTSC. Il sépare les informations de l’image en trois composantes :"
+
+#: ../RGBConvert.rst:16 ../RGBConvert.rst:71
+msgid ""
+"**Y (Luma):** Represents brightness and is the component used by black-"
+"and-white televisions."
+msgstr ""
+"**Y (Luminance) :** représente la luminosité et constitue la composante utilisée "
+"par les téléviseurs noir et blanc."
+
+#: ../RGBConvert.rst:17 ../RGBConvert.rst:72 ../RGBConvert.rst:126
+msgid "**I (In-phase):** Represents orange-blue chrominance."
+msgstr "**I (En phase) :** représente la chrominance orange-bleu."
+
+#: ../RGBConvert.rst:18 ../RGBConvert.rst:73 ../RGBConvert.rst:127
+msgid "**Q (Quadrature):** Represents purple-green chrominance."
+msgstr "**Q (En quadrature) :** représente la chrominance violet-vert."
+
+#: ../RGBConvert.rst:20
+msgid ""
+"The function accepts individual red, green, and blue channel values in "
+"the range ``[0, 255]`` and returns their corresponding YIQ components as "
+"floating-point values."
+msgstr ""
+"La fonction accepte les valeurs individuelles des canaux rouge, vert et bleu "
+"dans l’intervalle ``[0, 255]`` et renvoie les composantes YIQ correspondantes "
+"sous forme de nombres à virgule flottante."
+
+#: ../RGBConvert.rst:22 ../RGBConvert.rst:77 ../RGBConvert.rst:131
+#: ../RGBConvert.rst:186 ../RGBConvert.rst:240 ../RGBConvert.rst:303
+#: ../RGBConvert.rst:359
+msgid "**Example Usage:**"
+msgstr "**Exemple d’utilisation :**"
+
+#: ../RGBConvert.rst:37 ../RGBConvert.rst:92 ../RGBConvert.rst:151
+#: ../RGBConvert.rst:201 ../RGBConvert.rst:259 ../RGBConvert.rst:319
+#: ../RGBConvert.rst:375
+msgid "**Parameters:**"
+msgstr "**Paramètres :**"
+
+#: ../RGBConvert.rst
+msgid "Parameters"
+msgstr "Paramètres"
+
+#: ../RGBConvert.rst:39
+msgid "Red channel value, in the range ``[0, 255]``."
+msgstr "Valeur du canal rouge, dans l’intervalle ``[0, 255]``."
+
+#: ../RGBConvert.rst:40
+msgid "Green channel value, in the range ``[0, 255]``."
+msgstr "Valeur du canal vert, dans l’intervalle ``[0, 255]``."
+
+#: ../RGBConvert.rst:41
+msgid "Blue channel value, in the range ``[0, 255]``."
+msgstr "Valeur du canal bleu, dans l’intervalle ``[0, 255]``."
+
+#: ../RGBConvert.rst:43 ../RGBConvert.rst:98 ../RGBConvert.rst:158
+#: ../RGBConvert.rst:207 ../RGBConvert.rst:265 ../RGBConvert.rst:325
+#: ../RGBConvert.rst:381
+msgid "**Returns:**"
+msgstr "**Valeur de retour :**"
+
+#: ../RGBConvert.rst
+msgid "Return type"
+msgstr "Type de retour"
+
+#: ../RGBConvert.rst:47
+msgid "A tuple containing three floating-point YIQ components:"
+msgstr "Un tuple contenant trois composantes YIQ à virgule flottante :"
+
+#: ../RGBConvert.rst:49
+msgid "``Y``: Luma component representing brightness."
+msgstr "``Y`` : composante de luminance représentant la luminosité."
+
+#: ../RGBConvert.rst:50
+msgid ""
+"``I``: In-phase chrominance component representing orange-blue color "
+"information."
+msgstr ""
+"``I`` : composante de chrominance en phase représentant les informations "
+"de couleur orange-bleu."
+
+#: ../RGBConvert.rst:51
+msgid ""
+"``Q``: Quadrature chrominance component representing purple-green color "
+"information."
+msgstr ""
+"``Q`` : composante de chrominance en quadrature représentant les informations "
+"de couleur violet-vert."
+
+#: ../RGBConvert.rst:53 ../RGBConvert.rst:277 ../RGBConvert.rst:393
+msgid "**Raises:**"
+msgstr "**Exceptions :**"
+
+#: ../RGBConvert.rst
+msgid "Raises"
+msgstr "Exceptions levées"
+
+#: ../RGBConvert.rst:55
+msgid "If any input value is outside the valid range ``[0, 255]``."
+msgstr "Si une valeur d’entrée se trouve en dehors de l’intervalle autorisé ``[0, 255]``."
+
+#: ../RGBConvert.rst:57 ../RGBConvert.rst:110 ../RGBConvert.rst:164
+#: ../RGBConvert.rst:217 ../RGBConvert.rst:281 ../RGBConvert.rst:335
+#: ../RGBConvert.rst:397
+msgid "**Notes:**"
+msgstr "**Remarques :**"
+
+#: ../RGBConvert.rst:59 ../RGBConvert.rst:219
+msgid "Input RGB components are unsigned 8-bit integer values."
+msgstr "Les composantes RGB d’entrée sont des entiers non signés sur 8 bits."
+
+#: ../RGBConvert.rst:60
+msgid "The conversion uses normalized floating-point calculations."
+msgstr "La conversion utilise des calculs en virgule flottante normalisés."
+
+#: ../RGBConvert.rst:61
+msgid ""
+"The returned values represent YIQ components rather than RGB channel "
+"intensities."
+msgstr ""
+"Les valeurs renvoyées représentent les composantes YIQ et non les intensités "
+"des canaux RGB."
+
+#: ../RGBConvert.rst:67
+msgid ""
+"Converts color components from the YIQ color model into their equivalent "
+"RGB values."
+msgstr ""
+"Convertit les composantes colorimétriques du modèle YIQ en leurs valeurs "
+"RGB équivalentes."
+
+#: ../RGBConvert.rst:75
+msgid ""
+"The function converts the supplied YIQ components into RGB format. The "
+"resulting red, green, and blue values are scaled to the range ``[0, "
+"255]`` and rounded to the nearest integer."
+msgstr ""
+"La fonction convertit les composantes YIQ fournies au format RGB. Les valeurs "
+"rouge, verte et bleue obtenues sont mises à l’échelle dans l’intervalle ``[0, "
+"255]`` puis arrondies à l’entier le plus proche."
+
+#: ../RGBConvert.rst:94
+msgid "Luma component representing image brightness."
+msgstr "Composante de luminance représentant la luminosité de l’image."
+
+#: ../RGBConvert.rst:95
+msgid "In-phase chrominance component representing orange-blue color information."
+msgstr "Composante de chrominance en phase représentant les informations de couleur orange-bleu."
+
+#: ../RGBConvert.rst:96
+msgid ""
+"Quadrature chrominance component representing purple-green color "
+"information."
+msgstr ""
+"Composante de chrominance en quadrature représentant les informations de couleur "
+"violet-vert."
+
+#: ../RGBConvert.rst:102
+msgid "A tuple containing three unsigned 8-bit RGB channel values:"
+msgstr "Un tuple contenant trois valeurs de canaux RGB non signées sur 8 bits :"
+
+#: ../RGBConvert.rst:104
+msgid "``R``: Red component in the range ``[0, 255]``."
+msgstr "``R`` : composante rouge dans l’intervalle ``[0, 255]``."
+
+#: ../RGBConvert.rst:105
+msgid "``G``: Green component in the range ``[0, 255]``."
+msgstr "``G`` : composante verte dans l’intervalle ``[0, 255]``."
+
+#: ../RGBConvert.rst:106
+msgid "``B``: Blue component in the range ``[0, 255]``."
+msgstr "``B`` : composante bleue dans l’intervalle ``[0, 255]``."
+
+#: ../RGBConvert.rst:108 ../RGBConvert.rst:391
+msgid "The output RGB components are rounded to the nearest integer."
+msgstr "Les composantes RGB en sortie sont arrondies à l’entier le plus proche."
+
+#: ../RGBConvert.rst:112
+msgid "The input components are floating-point YIQ values."
+msgstr "Les composantes d’entrée sont des valeurs YIQ à virgule flottante."
+
+#: ../RGBConvert.rst:113
+msgid "The output components are unsigned 8-bit RGB values."
+msgstr "Les composantes de sortie sont des valeurs RGB non signées sur 8 bits."
+
+#: ../RGBConvert.rst:114
+msgid "The resulting RGB values are scaled to the range ``[0, 255]``."
+msgstr "Les valeurs RGB obtenues sont mises à l’échelle dans l’intervalle ``[0, 255]``."
+
+#: ../RGBConvert.rst:115
+msgid "Each output channel is rounded to the nearest integer."
+msgstr "Chaque canal de sortie est arrondi à l’entier le plus proche."
+
+#: ../RGBConvert.rst:121
+msgid ""
+"Converts a 24-bit or 32-bit RGB Pygame surface into the YIQ color model "
+"in-place."
+msgstr ""
+"Convertit une surface Pygame RGB 24 bits ou 32 bits dans le modèle colorimétrique "
+"YIQ, directement sur place."
+
+#: ../RGBConvert.rst:123
+msgid ""
+"The YIQ color model separates image brightness (luma) from color "
+"information (chrominance):"
+msgstr ""
+"Le modèle colorimétrique YIQ sépare la luminosité de l’image (luminance) "
+"des informations de couleur (chrominance) :"
+
+#: ../RGBConvert.rst:125
+msgid ""
+"**Y (Luma):** Represents image brightness and is the component used by "
+"black-and-white television."
+msgstr ""
+"**Y (Luminance) :** représente la luminosité de l’image et constitue la composante "
+"utilisée par les téléviseurs noir et blanc."
+
+#: ../RGBConvert.rst:129
+msgid ""
+"The function modifies the pixel data of ``image_surface`` directly rather"
+" than creating a new surface. The three boolean parameters control which "
+"YIQ components are included in the conversion."
+msgstr ""
+"La fonction modifie directement les données de pixels de ``image_surface`` "
+"au lieu de créer une nouvelle surface. Les trois paramètres booléens contrôlent "
+"les composantes YIQ prises en compte lors de la conversion."
+
+#: ../RGBConvert.rst:153
+msgid ""
+"Pygame surface containing the RGB pixel data. Supports 24-bit and 32-bit "
+"surfaces."
+msgstr ""
+"Surface Pygame contenant les données de pixels RGB. Prend en charge les surfaces "
+"24 bits et 32 bits."
+
+#: ../RGBConvert.rst:154
+msgid ""
+"If ``True``, includes the Y (luma) component in the conversion. Defaults "
+"to ``True``."
+msgstr ""
+"Si ``True``, inclut la composante Y (luminance) dans la conversion. La valeur "
+"par défaut est ``True``."
+
+#: ../RGBConvert.rst:155
+msgid ""
+"If ``True``, includes the I (orange-blue chrominance) component in the "
+"conversion. Defaults to ``False``."
+msgstr ""
+"Si ``True``, inclut la composante I (chrominance orange-bleu) dans la "
+"conversion. La valeur par défaut est ``False``."
+
+#: ../RGBConvert.rst:156
+msgid ""
+"If ``True``, includes the Q (purple-green chrominance) component in the "
+"conversion. Defaults to ``False``."
+msgstr ""
+"Si ``True``, inclut la composante Q (chrominance violet-vert) dans la "
+"conversion. La valeur par défaut est ``False``."
+
+#: ../RGBConvert.rst:162
+msgid ""
+"No value is returned. The function modifies the pixel data of "
+"``image_surface`` in-place."
+msgstr ""
+"Aucune valeur n’est renvoyée. La fonction modifie directement les données de "
+"pixels de ``image_surface``."
+
+#: ../RGBConvert.rst:166
+msgid "Supports 24-bit and 32-bit Pygame surfaces."
+msgstr "Prend en charge les surfaces Pygame 24 bits et 32 bits."
+
+#: ../RGBConvert.rst:167
+msgid "The conversion is performed directly on the supplied surface."
+msgstr "La conversion est effectuée directement sur la surface fournie."
+
+#: ../RGBConvert.rst:168
+msgid ""
+"The ``include_y``, ``include_i``, and ``include_q`` parameters control "
+"which YIQ components are included in the conversion."
+msgstr ""
+"Les paramètres ``include_y``, ``include_i`` et ``include_q`` contrôlent "
+"les composantes YIQ prises en compte lors de la conversion."
+
+#: ../RGBConvert.rst:169
+msgid ""
+"The default configuration includes the Y component while excluding I and "
+"Q."
+msgstr ""
+"La configuration par défaut inclut la composante Y tout en excluant les "
+"composantes I et Q."
+
+#: ../RGBConvert.rst:170
+msgid ""
+"The original RGB pixel data is overwritten. Use a copy of the surface if "
+"the original image must be preserved."
+msgstr ""
+"Les données de pixels RGB d’origine sont écrasées. Utilisez une copie de la surface "
+"si vous souhaitez préserver l’image originale."
+
+#: ../RGBConvert.rst:176
+msgid ""
+"Converts individual RGB color components into the HSL (Hue, Saturation, "
+"Lightness) color model using the standard RGB-to-HSL conversion formula."
+msgstr ""
+"Convertit les composantes individuelles d’une couleur RGB dans le modèle "
+"colorimétrique HSL (teinte, saturation, luminosité) à l’aide de la formule "
+"standard de conversion RGB vers HSL."
+
+#: ../RGBConvert.rst:178
+msgid ""
+"The function accepts unsigned 8-bit RGB values in the range ``[0, 255]`` "
+"and returns the corresponding HSL components as floating-point values "
+"with the following ranges:"
+msgstr ""
+"La fonction accepte des valeurs RGB non signées sur 8 bits dans l’intervalle "
+"``[0, 255]`` et renvoie les composantes HSL correspondantes sous forme de "
+"nombres à virgule flottante, dans les intervalles suivants :"
+
+#: ../RGBConvert.rst:180
+msgid "**Hue (H):** ``[0, 360]`` degrees."
+msgstr "**Teinte (H) :** ``[0, 360]`` degrés."
+
+#: ../RGBConvert.rst:181
+msgid "**Saturation (S):** ``[0, 100]``."
+msgstr "**Saturation (S) :** ``[0, 100]``."
+
+#: ../RGBConvert.rst:182
+msgid "**Lightness (L):** ``[0, 100]``."
+msgstr "**Luminosité (L) :** ``[0, 100]``."
+
+#: ../RGBConvert.rst:184 ../RGBConvert.rst:238 ../RGBConvert.rst:301
+#: ../RGBConvert.rst:357
+msgid ""
+"The function is declared ``inline`` for efficient execution and can be "
+"called without holding the Python GIL."
+msgstr ""
+"La fonction est déclarée ``inline`` pour garantir une exécution efficace et peut "
+"être appelée sans maintenir le GIL de Python."
+
+#: ../RGBConvert.rst:203 ../RGBConvert.rst:321
+msgid "Red component of the pixel, in the range ``[0, 255]``."
+msgstr "Composante rouge du pixel, dans l’intervalle ``[0, 255]``."
+
+#: ../RGBConvert.rst:204 ../RGBConvert.rst:322
+msgid "Green component of the pixel, in the range ``[0, 255]``."
+msgstr "Composante verte du pixel, dans l’intervalle ``[0, 255]``."
+
+#: ../RGBConvert.rst:205 ../RGBConvert.rst:323
+msgid "Blue component of the pixel, in the range ``[0, 255]``."
+msgstr "Composante bleue du pixel, dans l’intervalle ``[0, 255]``."
+
+#: ../RGBConvert.rst:211
+msgid "A tuple containing three floating-point HSL components:"
+msgstr "Un tuple contenant trois composantes HSL à virgule flottante :"
+
+#: ../RGBConvert.rst:213
+msgid "``h``: Hue angle in degrees, in the range ``[0, 360]``."
+msgstr "``h`` : angle de teinte en degrés, dans l’intervalle ``[0, 360]``."
+
+#: ../RGBConvert.rst:214
+msgid "``s``: Saturation percentage, in the range ``[0, 100]``."
+msgstr "``s`` : pourcentage de saturation, dans l’intervalle ``[0, 100]``."
+
+#: ../RGBConvert.rst:215
+msgid "``l``: Lightness percentage, in the range ``[0, 100]``."
+msgstr "``l`` : pourcentage de luminosité, dans l’intervalle ``[0, 100]``."
+
+#: ../RGBConvert.rst:220
+msgid "The conversion follows the standard RGB-to-HSL formula."
+msgstr "La conversion suit la formule standard de conversion RGB vers HSL."
+
+#: ../RGBConvert.rst:221
+msgid "The returned HSL components are floating-point values."
+msgstr "Les composantes HSL renvoyées sont des valeurs à virgule flottante."
+
+#: ../RGBConvert.rst:222 ../RGBConvert.rst:287 ../RGBConvert.rst:339
+#: ../RGBConvert.rst:403
+msgid ""
+"The function is declared ``inline`` and ``nogil``, allowing it to execute"
+" without holding the Python GIL."
+msgstr ""
+"La fonction est déclarée ``inline`` et ``nogil``, ce qui lui permet de s’exécuter "
+"sans maintenir le GIL de Python."
+
+#: ../RGBConvert.rst:228
+msgid ""
+"Converts normalized HSL (Hue, Saturation, Lightness) components into "
+"their equivalent RGB pixel values."
+msgstr ""
+"Convertit des composantes HSL (teinte, saturation, luminosité) normalisées "
+"en leurs valeurs de pixels RGB équivalentes."
+
+#: ../RGBConvert.rst:230
+msgid ""
+"The function accepts normalized floating-point HSL values and converts "
+"them into three unsigned 8-bit RGB components. The input ranges are:"
+msgstr ""
+"La fonction accepte des valeurs HSL normalisées à virgule flottante et les "
+"convertit en trois composantes RGB non signées sur 8 bits. Les intervalles "
+"d’entrée sont les suivants :"
+
+#: ../RGBConvert.rst:232 ../RGBConvert.rst:351
+msgid "**Hue (H):** ``[0.0, 1.0]``, corresponding to ``[0°, 360°]``."
+msgstr "**Teinte (H) :** ``[0.0, 1.0]``, correspondant à ``[0°, 360°]``."
+
+#: ../RGBConvert.rst:233 ../RGBConvert.rst:352
+msgid "**Saturation (S):** ``[0.0, 1.0]``, corresponding to ``[0%, 100%]``."
+msgstr "**Saturation (S) :** ``[0.0, 1.0]``, correspondant à ``[0 %, 100 %]``."
+
+#: ../RGBConvert.rst:234
+msgid "**Lightness (L):** ``[0.0, 1.0]``, corresponding to ``[0%, 100%]``."
+msgstr "**Luminosité (L) :** ``[0.0, 1.0]``, correspondant à ``[0 %, 100 %]``."
+
+#: ../RGBConvert.rst:236
+msgid ""
+"The resulting RGB components are rounded to the nearest integer and "
+"constrained to the range ``[0, 255]``."
+msgstr ""
+"Les composantes RGB obtenues sont arrondies à l’entier le plus proche et "
+"limitées à l’intervalle ``[0, 255]``."
+
+#: ../RGBConvert.rst:261 ../RGBConvert.rst:377
+msgid ""
+"Normalized hue value in the range ``[0.0, 1.0]``, where ``0.0`` "
+"represents ``0°`` and ``1.0`` represents ``360°``."
+msgstr ""
+"Valeur de teinte normalisée dans l’intervalle ``[0.0, 1.0]``, où ``0.0`` "
+"correspond à ``0°`` et ``1.0`` à ``360°``."
+
+#: ../RGBConvert.rst:262 ../RGBConvert.rst:378
+msgid ""
+"Normalized saturation value in the range ``[0.0, 1.0]``, where ``0.0`` "
+"represents no saturation and ``1.0`` represents full saturation."
+msgstr ""
+"Valeur de saturation normalisée dans l’intervalle ``[0.0, 1.0]``, où ``0.0`` "
+"correspond à une absence de saturation et ``1.0`` à une saturation maximale."
+
+#: ../RGBConvert.rst:263
+msgid ""
+"Normalized lightness value in the range ``[0.0, 1.0]``, where ``0.0`` "
+"represents black, ``1.0`` represents white, and ``0.5`` represents the "
+"midpoint of the lightness range."
+msgstr ""
+"Valeur de luminosité normalisée dans l’intervalle ``[0.0, 1.0]``, où ``0.0`` "
+"correspond au noir, ``1.0`` au blanc et ``0.5`` au point médian de "
+"l’intervalle de luminosité."
+
+#: ../RGBConvert.rst:269 ../RGBConvert.rst:385
+msgid "A tuple containing three unsigned 8-bit RGB components:"
+msgstr "Un tuple contenant trois composantes RGB non signées sur 8 bits :"
+
+#: ../RGBConvert.rst:271 ../RGBConvert.rst:387
+msgid "``r``: Red channel value in the range ``[0, 255]``."
+msgstr "``r`` : valeur du canal rouge dans l’intervalle ``[0, 255]``."
+
+#: ../RGBConvert.rst:272 ../RGBConvert.rst:388
+msgid "``g``: Green channel value in the range ``[0, 255]``."
+msgstr "``g`` : valeur du canal vert dans l’intervalle ``[0, 255]``."
+
+#: ../RGBConvert.rst:273 ../RGBConvert.rst:389
+msgid "``b``: Blue channel value in the range ``[0, 255]``."
+msgstr "``b`` : valeur du canal bleu dans l’intervalle ``[0, 255]``."
+
+#: ../RGBConvert.rst:275
+msgid "The output RGB values are rounded to the nearest integer."
+msgstr "Les valeurs RGB en sortie sont arrondies à l’entier le plus proche."
+
+#: ../RGBConvert.rst:279
+msgid ""
+"If any input component (``h``, ``s``, or ``l``) is outside the normalized"
+" range ``[0.0, 1.0]``."
+msgstr ""
+"Si l’une des composantes d’entrée (``h``, ``s`` ou ``l``) se trouve en dehors "
+"de l’intervalle normalisé ``[0.0, 1.0]``."
+
+#: ../RGBConvert.rst:283 ../RGBConvert.rst:399
+msgid "All three input components must be normalized before calling the function."
+msgstr "Les trois composantes d’entrée doivent être normalisées avant l’appel de la fonction."
+
+#: ../RGBConvert.rst:284 ../RGBConvert.rst:400
+msgid "Hue is normalized by dividing the degree value by ``360.0``."
+msgstr "La teinte est normalisée en divisant sa valeur en degrés par ``360.0``."
+
+#: ../RGBConvert.rst:285
+msgid ""
+"Saturation and lightness are normalized by dividing their percentage "
+"values by ``100.0``."
+msgstr ""
+"La saturation et la luminosité sont normalisées en divisant leurs valeurs "
+"en pourcentage par ``100.0``."
+
+#: ../RGBConvert.rst:286 ../RGBConvert.rst:402
+msgid ""
+"The output consists of unsigned 8-bit RGB values suitable for pixel "
+"operations."
+msgstr ""
+"La sortie se compose de valeurs RGB non signées sur 8 bits, adaptées aux "
+"opérations sur les pixels."
+
+#: ../RGBConvert.rst:293
+msgid ""
+"Converts RGB pixel color components into their equivalent HSV (Hue, "
+"Saturation, Value) representation."
+msgstr ""
+"Convertit les composantes de couleur d’un pixel RGB en leur représentation "
+"HSV équivalente (teinte, saturation, valeur)."
+
+#: ../RGBConvert.rst:295
+msgid ""
+"The function accepts three unsigned 8-bit RGB components in the range "
+"``[0, 255]`` and converts them into floating-point HSV values. The output"
+" components are scaled as follows:"
+msgstr ""
+"La fonction accepte trois composantes RGB non signées sur 8 bits dans "
+"l’intervalle ``[0, 255]`` et les convertit en valeurs HSV à virgule flottante. "
+"Les composantes de sortie sont mises à l’échelle comme suit :"
+
+#: ../RGBConvert.rst:297
+msgid "**Hue (H):** ``[0.0, 360.0]`` degrees."
+msgstr "**Teinte (H) :** ``[0.0, 360.0]`` degrés."
+
+#: ../RGBConvert.rst:298
+msgid "**Saturation (S):** ``[0.0, 100.0]`` percent."
+msgstr "**Saturation (S) :** ``[0.0, 100.0]`` pour cent."
+
+#: ../RGBConvert.rst:299
+msgid "**Value (V):** ``[0.0, 100.0]`` percent."
+msgstr "**Valeur (V) :** ``[0.0, 100.0]`` pour cent."
+
+#: ../RGBConvert.rst:329
+msgid "A tuple containing three floating-point HSV components:"
+msgstr "Un tuple contenant trois composantes HSV à virgule flottante :"
+
+#: ../RGBConvert.rst:331
+msgid "``h``: Hue angle in degrees, in the range ``[0.0, 360.0]``."
+msgstr "``h`` : angle de teinte en degrés, dans l’intervalle ``[0.0, 360.0]``."
+
+#: ../RGBConvert.rst:332
+msgid "``s``: Saturation percentage, in the range ``[0.0, 100.0]``."
+msgstr "``s`` : pourcentage de saturation, dans l’intervalle ``[0.0, 100.0]``."
+
+#: ../RGBConvert.rst:333
+msgid "``v``: Value (brightness) percentage, in the range ``[0.0, 100.0]``."
+msgstr "``v`` : pourcentage de valeur (luminosité), dans l’intervalle ``[0.0, 100.0]``."
+
+#: ../RGBConvert.rst:337
+msgid "Input RGB components use the unsigned 8-bit range ``[0, 255]``."
+msgstr "Les composantes RGB d’entrée utilisent l’intervalle non signé sur 8 bits ``[0, 255]``."
+
+#: ../RGBConvert.rst:338
+msgid ""
+"Output HSV components use degree and percentage scales rather than "
+"normalized ``[0.0, 1.0]`` values."
+msgstr ""
+"Les composantes HSV de sortie utilisent des échelles en degrés et en pourcentage "
+"plutôt que des valeurs normalisées dans l’intervalle ``[0.0, 1.0]``."
+
+#: ../RGBConvert.rst:347
+msgid ""
+"Converts normalized HSV (Hue, Saturation, Value) components into their "
+"equivalent RGB pixel values."
+msgstr ""
+"Convertit des composantes HSV normalisées (teinte, saturation, valeur) "
+"en leurs valeurs de pixels RGB équivalentes."
+
+#: ../RGBConvert.rst:349
+msgid ""
+"The function accepts normalized floating-point HSV values and converts "
+"them into three unsigned 8-bit RGB components. The expected input ranges "
+"are:"
+msgstr ""
+"La fonction accepte des valeurs HSV normalisées à virgule flottante et les "
+"convertit en trois composantes RGB non signées sur 8 bits. Les intervalles "
+"d’entrée attendus sont les suivants :"
+
+#: ../RGBConvert.rst:353
+msgid "**Value (V):** ``[0.0, 1.0]``, corresponding to ``[0%, 100%]`` brightness."
+msgstr "**Valeur (V) :** ``[0.0, 1.0]``, correspondant à une luminosité de ``[0 %, 100 %]``."
+
+#: ../RGBConvert.rst:355
+msgid ""
+"The resulting RGB components are rounded to the nearest integer and fall "
+"within the range ``[0, 255]``."
+msgstr ""
+"Les composantes RGB obtenues sont arrondies à l’entier le plus proche et "
+"comprises dans l’intervalle ``[0, 255]``."
+
+#: ../RGBConvert.rst:379
+msgid ""
+"Normalized value (brightness) in the range ``[0.0, 1.0]``, where ``0.0`` "
+"represents black and ``1.0`` represents full brightness."
+msgstr ""
+"Valeur normalisée (luminosité) dans l’intervalle ``[0.0, 1.0]``, où ``0.0`` "
+"correspond au noir et ``1.0`` à une luminosité maximale."
+
+#: ../RGBConvert.rst:395
+msgid ""
+"If any input component (``h``, ``s``, or ``v``) is outside the normalized"
+" range ``[0.0, 1.0]``."
+msgstr ""
+"Si l’une des composantes d’entrée (``h``, ``s`` ou ``v``) se trouve en dehors "
+"de l’intervalle normalisé ``[0.0, 1.0]``."
+
+#: ../RGBConvert.rst:401
+msgid ""
+"Saturation and value are normalized by dividing their percentage values "
+"by ``100.0``."
+msgstr ""
+"La saturation et la valeur sont normalisées en divisant leurs valeurs "
+"en pourcentage par ``100.0``."
+

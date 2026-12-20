@@ -1,0 +1,215 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2024, Yoann Berenguer
+# This file is distributed under the same license as the PygameShader
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PygameShader \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 14:42+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: fr\n"
+"Language-Team: fr <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../Fire.rst:4
+msgid "Fire and Cloud Effects"
+msgstr "Effets de feu et de nuages"
+
+#: ../Fire.rst:6
+msgid ":mod:`Fire.pyx`"
+msgstr ":mod:`Fire.pyx`"
+
+#: ../Fire.rst:13
+msgid "Purpose of the Library"
+msgstr "Objectif de la bibliothèque"
+
+#: ../Fire.rst:15
+msgid ""
+"The library provides tools to generate dynamic fire and cloud effects "
+"that can be rendered in real-time. These effects are highly customizable,"
+" allowing developers to control aspects such as:"
+msgstr ""
+"Cette bibliothèque fournit des outils permettant de générer des effets "
+"dynamiques de feu et de nuages pouvant être rendus en temps réel. Ces "
+"effets sont hautement personnalisables et permettent aux développeurs "
+"de contrôler différents paramètres tels que :"
+
+#: ../Fire.rst:19
+msgid "Functions"
+msgstr "Fonctions"
+
+#: ../Fire.rst:22
+msgid "Fire Effect Functions"
+msgstr "Fonctions d'effets de feu"
+
+#: ../Fire.rst:24
+msgid "These functions generate procedural fire effects."
+msgstr "Ces fonctions génèrent des effets de feu procéduraux."
+
+#: ../Fire.rst:28
+msgid "The main Python-callable function for generating fire effects."
+msgstr ""
+"La fonction principale, accessible depuis Python, permettant de générer "
+"des effets de feu."
+
+#: ../Fire.rst:30 ../Fire.rst:47
+msgid ""
+"Includes options for post-processing (bloom, blur, brightness adjustment)"
+" and performance optimization (``reduce_factor_``)."
+msgstr ""
+"Comprend des options de post-traitement (lueur, flou et réglage de la "
+"luminosité) ainsi que des paramètres d'optimisation des performances "
+"(``reduce_factor_``)."
+
+#: ../Fire.rst:35
+msgid ""
+"A helper function for generating fire effects. It processes the fire "
+"intensity array and applies the color palette."
+msgstr ""
+"Une fonction auxiliaire permettant de générer des effets de feu. Elle "
+"traite le tableau d'intensité du feu et applique la palette de couleurs."
+
+#: ../Fire.rst:39
+msgid "Cloud Effect Functions"
+msgstr "Fonctions d'effets de nuages"
+
+#: ../Fire.rst:41
+msgid "These functions generate procedural cloud or smoke effects."
+msgstr "Ces fonctions génèrent des effets procéduraux de nuages ou de fumée."
+
+#: ../Fire.rst:45
+msgid "The main Python-callable function for generating cloud effects."
+msgstr ""
+"La fonction principale, accessible depuis Python, permettant de générer "
+"des effets de nuages."
+
+#: ../Fire.rst:52
+msgid "Core Features"
+msgstr "Fonctionnalités principales"
+
+#: ../Fire.rst:55
+msgid "Customizable Effects"
+msgstr "Effets personnalisables"
+
+#: ../Fire.rst:57
+msgid ""
+"Control the size, intensity, and shape of fire and cloud effects using "
+"parameters like ``factor``, ``intensity``, ``low``, and ``high``."
+msgstr ""
+"Contrôlez la taille, l'intensité et la forme des effets de feu et de "
+"nuages à l'aide de paramètres tels que ``factor``, ``intensity``, "
+"``low`` et ``high``."
+
+#: ../Fire.rst:61
+msgid "Color Palettes"
+msgstr "Palettes de couleurs"
+
+#: ../Fire.rst:63
+msgid ""
+"Use custom color palettes (``palette_``) to define the colors of the fire"
+" or cloud."
+msgstr ""
+"Utilisez des palettes de couleurs personnalisées (``palette_``) pour "
+"définir les couleurs du feu ou des nuages."
+
+#: ../Fire.rst:66
+msgid "Post-Processing"
+msgstr "Post-traitement"
+
+#: ../Fire.rst:68
+msgid "**Bloom**: Adds a glowing effect to bright areas."
+msgstr "**Bloom** : ajoute un effet lumineux aux zones les plus claires."
+
+#: ../Fire.rst:69
+msgid "**Blur**: Softens the edges of the effect for a more realistic appearance."
+msgstr ""
+"**Flou** : adoucit les contours de l'effet pour obtenir un rendu plus "
+"réaliste."
+
+#: ../Fire.rst:70
+msgid ""
+"**Brightness Adjustment**: Increases or decreases the brightness of the "
+"effect."
+msgstr ""
+"**Réglage de la luminosité** : augmente ou diminue la luminosité de "
+"l'effet."
+
+#: ../Fire.rst:71
+msgid "**Smoothing**: Applies bi-linear filtering for smoother textures."
+msgstr ""
+"**Lissage** : applique un filtrage bilinéaire afin d'obtenir des textures "
+"plus douces."
+
+#: ../Fire.rst:74
+msgid "Performance Optimization"
+msgstr "Optimisation des performances"
+
+#: ../Fire.rst:76
+msgid ""
+"**Reduce Factor**: Reduces the resolution of the texture for faster "
+"processing."
+msgstr ""
+"**Facteur de réduction** : diminue la résolution de la texture afin "
+"d'accélérer le traitement."
+
+#: ../Fire.rst:77
+msgid ""
+"**Fast Algorithms**: Options like ``fast_bloom_`` provide a balance "
+"between performance and visual quality."
+msgstr ""
+"**Algorithmes rapides** : des options telles que ``fast_bloom_`` offrent "
+"un compromis entre performances et qualité visuelle."
+
+#: ../Fire.rst:80
+msgid "Flexible Rendering"
+msgstr "Rendu flexible"
+
+#: ../Fire.rst:82
+msgid ""
+"Supports optional Pygame surfaces (``surface_``) for reusing textures and"
+" improving performance."
+msgstr ""
+"Prend en charge les surfaces Pygame facultatives (``surface_``) afin de "
+"réutiliser les textures et d'améliorer les performances."
+
+#: ../Fire.rst:83
+msgid "Allows transposing the effect (``transpose_``) to change its orientation."
+msgstr ""
+"Permet de transposer l'effet (``transpose_``) afin d'en modifier "
+"l'orientation."
+
+#: ../Fire.rst:87
+msgid "Summary"
+msgstr "Résumé"
+
+#: ../Fire.rst:89
+msgid ""
+"This library is a powerful tool for generating procedural fire and cloud "
+"effects in real-time applications. It combines flexibility, performance, "
+"and ease of use, making it suitable for game development, simulations, "
+"and artistic projects. The functions are highly customizable, allowing "
+"developers to fine-tune the appearance and behavior of the effects while "
+"maintaining optimal performance."
+msgstr ""
+"Cette bibliothèque est un outil puissant permettant de générer des effets "
+"procéduraux de feu et de nuages dans des applications fonctionnant en "
+"temps réel. Elle associe flexibilité, performances et facilité "
+"d'utilisation, ce qui la rend adaptée au développement de jeux vidéo, "
+"aux simulations et aux projets artistiques. Ses fonctions sont hautement "
+"personnalisables et permettent aux développeurs d'ajuster précisément "
+"l'apparence et le comportement des effets tout en maintenant des "
+"performances optimales."
+
+#: ../Fire.rst:97
+msgid "Video samples"
+msgstr "Exemples vidéo"
+

@@ -1,0 +1,9 @@
+﻿venv/
+.idea/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.doctrees/
+Sphinx/_build/

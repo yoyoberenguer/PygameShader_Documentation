@@ -1,0 +1,411 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2024, Yoann Berenguer
+# This file is distributed under the same license as the PygameShader
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PygameShader \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 14:42+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: fr\n"
+"Language-Team: fr <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../Sprites.rst:2
+msgid "Sprites"
+msgstr "Sprites"
+
+#: ../Sprites.rst:4
+msgid ":mod:`Sprites.pyx`"
+msgstr ":mod:`Sprites.pyx`"
+
+#: ../Sprites.rst:11
+msgid "1. Sprite and Group Management"
+msgstr "1. Gestion des sprites et des groupes"
+
+#: ../Sprites.rst:13
+msgid ""
+"This library provides an efficient Cython implementation of **sprite "
+"management, collision detection, and rendering** similar to "
+"`pygame.sprite`, but optimized for performance. This functionality "
+"already exists in the **Pygame project**, but has been **Cythonized** to "
+"significantly improve performance by using C-level optimizations for "
+"common operations. It includes:"
+msgstr ""
+"Cette bibliothèque fournit une implémentation Cython efficace de la "
+"**gestion des sprites, de la détection des collisions et du rendu**, "
+"similaire à `pygame.sprite`, mais optimisée pour les performances. Ces "
+"fonctionnalités existent déjà dans le **projet Pygame**, mais ont été "
+"**converties en Cython** afin d'améliorer considérablement les "
+"performances grâce aux optimisations de niveau C appliquées aux "
+"opérations courantes. Elles comprennent :"
+
+#: ../Sprites.rst:18
+msgid "**Sprite Objects** (`Sprite` class)"
+msgstr "**Objets Sprite** (classe `Sprite`)"
+
+#: ../Sprites.rst:19
+msgid "**Group Handling** (`AbstractGroup`, `GroupSingle`, `LayeredUpdates`)"
+msgstr "**Gestion des groupes** (`AbstractGroup`, `GroupSingle`, `LayeredUpdates`)"
+
+#: ../Sprites.rst:20
+msgid "**Collision Detection** (`collide_rect`, `collide_circle`, `collide_mask`)"
+msgstr "**Détection des collisions** (`collide_rect`, `collide_circle`, `collide_mask`)"
+
+#: ../Sprites.rst:21
+msgid "**Layered Sprite Management** (`LayeredUpdates`, `LayeredUpdatesModified`)"
+msgstr "**Gestion des sprites par couches** (`LayeredUpdates`, `LayeredUpdatesModified`)"
+
+#: ../Sprites.rst:24
+msgid "2. Purpose"
+msgstr "2. Objectif"
+
+#: ../Sprites.rst:26
+msgid ""
+"This module enhances **Pygame's sprite system** by providing: - Faster "
+"**group operations** with optimized internal structures. - Efficient "
+"**collision detection** using various methods (rectangles, circles, "
+"masks). - Advanced **layer-based rendering** for handling depth ordering."
+" - Support for **single-object sprite groups** (e.g., `GroupSingle`). - "
+"**In-place updates** to minimize memory allocations."
+msgstr ""
+"Ce module améliore le **système de sprites de Pygame** en fournissant : - "
+"Des **opérations sur les groupes** plus rapides grâce à des structures "
+"internes optimisées. - Une **détection efficace des collisions** à l'aide "
+"de différentes méthodes (rectangles, cercles et masques). - Un **rendu "
+"avancé basé sur des couches** permettant de gérer l'ordre de profondeur. "
+"- La prise en charge des **groupes contenant un seul sprite** (par "
+"exemple, `GroupSingle`). - Des **mises à jour en place** afin de réduire "
+"au minimum les allocations mémoire."
+
+#: ../Sprites.rst:33
+msgid ""
+"The core functionality is inspired by the **Pygame sprite module** but is"
+" **Cythonized** for better performance. It takes advantage of Cython's "
+"ability to compile code into C to achieve faster execution and reduced "
+"memory usage, making it suitable for performance-critical games."
+msgstr ""
+"Les fonctionnalités principales s'inspirent du **module de sprites de "
+"Pygame**, mais ont été **converties en Cython** pour offrir de meilleures "
+"performances. Elles tirent parti de la capacité de Cython à compiler le "
+"code en C afin d'obtenir une exécution plus rapide et une consommation "
+"mémoire réduite, ce qui les rend adaptées aux jeux exigeant des "
+"performances élevées."
+
+#: ../Sprites.rst:38
+msgid "3. Sprite Class"
+msgstr "3. Classe Sprite"
+
+#: ../Sprites.rst:40
+msgid ""
+"**`Sprite`** represents an individual game object that can belong to "
+"multiple groups."
+msgstr ""
+"**`Sprite`** représente un objet de jeu individuel pouvant appartenir à "
+"plusieurs groupes."
+
+#: ../Sprites.rst:48
+msgid ""
+"**Methods** - `add_internal(group)`: Adds the sprite to a group. - "
+"`remove_internal(group)`: Removes the sprite from a group. - "
+"`update(args=*)`: Updates the sprite state. - `kill()`: Removes the "
+"sprite from all groups. - `groups() -> list`: Returns all groups "
+"containing this sprite. - `alive() -> bool`: Checks if the sprite is "
+"still in any group."
+msgstr ""
+"**Méthodes** - `add_internal(group)` : ajoute le sprite à un groupe. - "
+"`remove_internal(group)` : retire le sprite d'un groupe. - "
+"`update(args=*)` : met à jour l'état du sprite. - `kill()` : retire le "
+"sprite de tous les groupes. - `groups() -> list` : renvoie tous les "
+"groupes contenant ce sprite. - `alive() -> bool` : vérifie si le sprite "
+"appartient encore à au moins un groupe."
+
+#: ../Sprites.rst:57
+msgid "**AbstractGroup**"
+msgstr "**AbstractGroup**"
+
+#: ../Sprites.rst:59
+msgid "**`AbstractGroup`** is the base class for managing sprite groups."
+msgstr "**`AbstractGroup`** est la classe de base utilisée pour gérer les groupes de sprites."
+
+#: ../Sprites.rst:61
+msgid ""
+"**Attributes** - `_spritegroup (bool)`: Indicates whether this is a "
+"sprite group. - `spritedict (dict)`: Stores sprites and their data. - "
+"`lostsprites (list)`: Tracks removed sprites."
+msgstr ""
+"**Attributs** - `_spritegroup (bool)` : indique s'il s'agit d'un groupe "
+"de sprites. - `spritedict (dict)` : stocke les sprites et leurs données. "
+"- `lostsprites (list)` : conserve une trace des sprites supprimés."
+
+#: ../Sprites.rst:66
+msgid ""
+"**Methods** - `sprites() -> list`: Returns a list of all sprites in the "
+"group. - `add_internal(sprite)`: Adds a sprite to the group. - "
+"`remove_internal(sprite)`: Removes a sprite from the group. - "
+"`has_internal(sprite) -> bool`: Checks if a sprite is in the group. - "
+"`copy()`: Creates a copy of the group. - `update(args=*)`: Calls the "
+"`update()` method on all sprites. - `draw(surface)`: Draws all sprites "
+"onto the given surface. - `clear(surface, bgd)`: Clears the group from "
+"the screen. - `empty()`: Removes all sprites from the group."
+msgstr ""
+"**Méthodes** - `sprites() -> list` : renvoie une liste de tous les "
+"sprites du groupe. - `add_internal(sprite)` : ajoute un sprite au groupe. "
+"- `remove_internal(sprite)` : retire un sprite du groupe. - "
+"`has_internal(sprite) -> bool` : vérifie si un sprite appartient au "
+"groupe. - `copy()` : crée une copie du groupe. - `update(args=*)` : "
+"appelle la méthode `update()` de tous les sprites. - `draw(surface)` : "
+"dessine tous les sprites sur la surface spécifiée. - `clear(surface, "
+"bgd)` : efface le groupe de l'écran. - `empty()` : retire tous les "
+"sprites du groupe."
+
+#: ../Sprites.rst:78
+msgid "**GroupSingle**"
+msgstr "**GroupSingle**"
+
+#: ../Sprites.rst:80
+msgid ""
+"**`GroupSingle`** is a specialized group that holds only a **single "
+"sprite**."
+msgstr ""
+"**`GroupSingle`** est un groupe spécialisé qui ne contient qu'un **seul "
+"sprite**."
+
+#: ../Sprites.rst:82
+msgid ""
+"**Methods** - `sprites() -> list`: Returns a list containing the single "
+"sprite. - `add_internal(sprite)`: Sets the sprite for this group. - "
+"`remove_internal(sprite)`: Removes the sprite. - `has_internal(sprite) ->"
+" bool`: Checks if a sprite exists in the group."
+msgstr ""
+"**Méthodes** - `sprites() -> list` : renvoie une liste contenant l'unique "
+"sprite. - `add_internal(sprite)` : définit le sprite de ce groupe. - "
+"`remove_internal(sprite)` : retire le sprite. - `has_internal(sprite) -> "
+"bool` : vérifie si un sprite est présent dans le groupe."
+
+#: ../Sprites.rst:90
+msgid "**Collision Detection**"
+msgstr "**Détection des collisions**"
+
+#: ../Sprites.rst:92
+msgid ""
+"**Collision functions** allow efficient detection between sprites and "
+"groups."
+msgstr ""
+"Les **fonctions de collision** permettent de détecter efficacement les "
+"collisions entre les sprites et les groupes."
+
+#: ../Sprites.rst:94
+msgid "`collide_rect(left, right)`: Rectangular collision detection."
+msgstr "`collide_rect(left, right)` : détection des collisions rectangulaires."
+
+#: ../Sprites.rst:95
+msgid "`collide_circle(left, right)`: Circular collision detection."
+msgstr "`collide_circle(left, right)` : détection des collisions circulaires."
+
+#: ../Sprites.rst:96
+msgid "`collide_mask(left, right)`: Pixel-perfect collision detection."
+msgstr "`collide_mask(left, right)` : détection des collisions au pixel près."
+
+#: ../Sprites.rst:97
+msgid ""
+"`groupcollide(groupa, groupb, dokilla, dokillb, collided=*) -> dict`: - "
+"Checks collisions between two groups, optionally removing colliding "
+"sprites."
+msgstr ""
+"`groupcollide(groupa, groupb, dokilla, dokillb, collided=*) -> dict` : - "
+"vérifie les collisions entre deux groupes et peut, en option, supprimer "
+"les sprites qui entrent en collision."
+
+#: ../Sprites.rst:99
+msgid ""
+"`spritecollideany(sprite, group, collided=*)`: - Checks if a sprite "
+"collides with any sprite in a group."
+msgstr ""
+"`spritecollideany(sprite, group, collided=*)` : - vérifie si un sprite "
+"entre en collision avec l'un des sprites d'un groupe."
+
+#: ../Sprites.rst:101
+msgid ""
+"`spritecollide(sprite, group, dokill, collided=*) -> list`: - Returns a "
+"list of sprites that collide with `sprite`."
+msgstr ""
+"`spritecollide(sprite, group, dokill, collided=*) -> list` : - renvoie "
+"une liste des sprites qui entrent en collision avec `sprite`."
+
+#: ../Sprites.rst:106
+msgid "**Layered Sprite Management**"
+msgstr "**Gestion des sprites par couches**"
+
+#: ../Sprites.rst:108
+msgid ""
+"**`LayeredUpdates`** extends `AbstractGroup` to support **layer-based "
+"rendering**."
+msgstr ""
+"**`LayeredUpdates`** étend `AbstractGroup` afin de prendre en charge le "
+"**rendu basé sur des couches**."
+
+#: ../Sprites.rst:110
+msgid "**Attributes**"
+msgstr "**Attributs**"
+
+#: ../Sprites.rst:112
+msgid "`_spritelayers (dict)`: Stores sprite-layer mappings."
+msgstr "`_spritelayers (dict)` : stocke les associations entre les sprites et leurs couches."
+
+#: ../Sprites.rst:113
+msgid "`_spritelist (list)`: Ordered list of sprites."
+msgstr "`_spritelist (list)` : liste ordonnée des sprites."
+
+#: ../Sprites.rst:114
+msgid "`_default_layer (int)`: Default layer for new sprites."
+msgstr "`_default_layer (int)` : couche attribuée par défaut aux nouveaux sprites."
+
+#: ../Sprites.rst:116
+msgid "**Methods**"
+msgstr "**Méthodes**"
+
+#: ../Sprites.rst:118
+msgid "`add_internal(sprite, layer=*)`: Adds a sprite to a specified layer."
+msgstr "`add_internal(sprite, layer=*)` : ajoute un sprite à la couche spécifiée."
+
+#: ../Sprites.rst:119
+msgid "`remove_internal(sprite)`: Removes a sprite."
+msgstr "`remove_internal(sprite)` : retire un sprite."
+
+#: ../Sprites.rst:120
+msgid "`sprites() -> list`: Returns all sprites."
+msgstr "`sprites() -> list` : renvoie tous les sprites."
+
+#: ../Sprites.rst:121
+msgid "`get_sprites_at(pos)`: Retrieves sprites at a given position."
+msgstr "`get_sprites_at(pos)` : récupère les sprites situés à une position donnée."
+
+#: ../Sprites.rst:122
+msgid "`get_sprite(idx)`: Returns a sprite by index."
+msgstr "`get_sprite(idx)` : renvoie un sprite à partir de son indice."
+
+#: ../Sprites.rst:123
+msgid ""
+"`remove_sprites_of_layer(layer)`: Removes all sprites from a specific "
+"layer."
+msgstr ""
+"`remove_sprites_of_layer(layer)` : retire tous les sprites d'une couche "
+"spécifique."
+
+#: ../Sprites.rst:124
+msgid "`layers()`: Returns a list of all layers."
+msgstr "`layers()` : renvoie une liste de toutes les couches."
+
+#: ../Sprites.rst:125
+msgid "`change_layer(sprite, new_layer)`: Moves a sprite to a new layer."
+msgstr "`change_layer(sprite, new_layer)` : déplace un sprite vers une nouvelle couche."
+
+#: ../Sprites.rst:126
+msgid "`get_layer_of_sprite(sprite)`: Returns the layer of a given sprite."
+msgstr "`get_layer_of_sprite(sprite)` : renvoie la couche à laquelle appartient un sprite donné."
+
+#: ../Sprites.rst:127
+msgid ""
+"`get_top_layer() / get_bottom_layer()`: Returns the highest or lowest "
+"layer."
+msgstr ""
+"`get_top_layer() / get_bottom_layer()` : renvoie la couche la plus haute "
+"ou la plus basse."
+
+#: ../Sprites.rst:128
+msgid ""
+"`move_to_front(sprite) / move_to_back(sprite)`: Changes sprite depth "
+"ordering."
+msgstr ""
+"`move_to_front(sprite) / move_to_back(sprite)` : modifie l'ordre de "
+"profondeur des sprites."
+
+#: ../Sprites.rst:129
+msgid "`get_top_sprite()`: Retrieves the topmost sprite."
+msgstr "`get_top_sprite()` : récupère le sprite situé tout au-dessus."
+
+#: ../Sprites.rst:130
+msgid "`get_sprites_from_layer(layer)`: Returns all sprites in a given layer."
+msgstr "`get_sprites_from_layer(layer)` : renvoie tous les sprites d'une couche donnée."
+
+#: ../Sprites.rst:131
+msgid "`switch_layer(layer1, layer2)`: Swaps two layers."
+msgstr "`switch_layer(layer1, layer2)` : échange deux couches."
+
+#: ../Sprites.rst:133
+msgid "**LayeredUpdatesModified**"
+msgstr "**LayeredUpdatesModified**"
+
+#: ../Sprites.rst:135
+msgid "Extends `LayeredUpdates` with additional drawing and update functionality."
+msgstr ""
+"Étend `LayeredUpdates` en ajoutant des fonctionnalités de dessin et de "
+"mise à jour."
+
+#: ../Sprites.rst:137
+msgid "`update(args=*)`: Updates all sprites."
+msgstr "`update(args=*)` : met à jour tous les sprites."
+
+#: ../Sprites.rst:138
+msgid "`draw(surface)`: Draws sprites onto a surface."
+msgstr "`draw(surface)` : dessine les sprites sur une surface."
+
+#: ../Sprites.rst:141
+msgid "**Helper Functions**"
+msgstr "**Fonctions utilitaires**"
+
+#: ../Sprites.rst:143
+msgid "`int_min(a, b) -> int`: Returns the smaller of two integers."
+msgstr "`int_min(a, b) -> int` : renvoie le plus petit de deux entiers."
+
+#: ../Sprites.rst:144
+msgid "`truth(a) -> bool`: Converts a value to boolean."
+msgstr "`truth(a) -> bool` : convertit une valeur en booléen."
+
+#: ../Sprites.rst:149
+msgid "4. Summary"
+msgstr "4. Résumé"
+
+#: ../Sprites.rst:151
+msgid ""
+"This library optimizes **sprite handling** in Pygame by: - **Enhancing "
+"performance** with Cython memoryviews. - **Supporting efficient collision"
+" detection** (rect, circle, mask). - **Managing layered rendering** with "
+"advanced depth ordering. - **Providing various group structures** "
+"(standard, single, layered)."
+msgstr ""
+"Cette bibliothèque optimise la **gestion des sprites** dans Pygame en : "
+"- **Améliorant les performances** grâce aux memoryviews de Cython. - "
+"**Prenant en charge une détection efficace des collisions** (rectangles, "
+"cercles et masques). - **Gérant le rendu par couches** avec un ordre de "
+"profondeur avancé. - **Fournissant différentes structures de groupes** "
+"(standard, simple et par couches)."
+
+#: ../Sprites.rst:157
+msgid ""
+"Although this functionality is available in the **Pygame project**, this "
+"library has been **Cythonized** to provide **significant performance "
+"improvements**, making it ideal for **performance-critical games**."
+msgstr ""
+"Bien que ces fonctionnalités soient disponibles dans le **projet Pygame**, "
+"cette bibliothèque a été **convertie en Cython** afin d'apporter des "
+"**améliorations significatives des performances**, ce qui la rend idéale "
+"pour les **jeux exigeant des performances élevées**."
+
+#: ../Sprites.rst:159
+msgid ""
+"**Ideal for Pygame developers needing fast and efficient sprite "
+"management.** 🚀"
+msgstr ""
+"**Idéal pour les développeurs Pygame qui ont besoin d'une gestion rapide "
+"et efficace des sprites.** 🚀"

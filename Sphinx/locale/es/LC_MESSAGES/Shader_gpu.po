@@ -1,0 +1,5023 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2024, Yoann Berenguer
+# This file is distributed under the same license as the PygameShader
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PygameShader \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 14:42+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: es\n"
+"Language-Team: es <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../Shader_gpu.rst:2
+msgid "Shader_gpu"
+msgstr ""
+
+#: ../Shader_gpu.rst:5
+msgid ":mod:`Shader_gpu.pyx`"
+msgstr ""
+
+#: ../Shader_gpu.rst:12
+msgid "GPU-Accelerated Library"
+msgstr ""
+
+#: ../Shader_gpu.rst:14
+msgid ""
+"This library provides GPU-accelerated image processing functionality "
+"leveraging **CUDA** (via **CuPy**) to efficiently perform various image "
+"transformations and filters on **NVIDIA GPUs**. Its main purpose is to "
+"speed up computationally expensive image processing operations that would"
+" otherwise be slow on a CPU."
+msgstr ""
+
+#: ../Shader_gpu.rst:24
+msgid ""
+"Returns the amount of currently available free memory on the active GPU "
+"device."
+msgstr ""
+
+#: ../Shader_gpu.rst:26
+msgid ""
+"The function queries the active GPU device through "
+"``GPU_DEVICE.mem_info`` and retrieves its current memory information. The"
+" first value returned by this property corresponds to the amount of free "
+"device memory available at the time of the query."
+msgstr ""
+
+#: ../Shader_gpu.rst:28 ../Shader_gpu.rst:78 ../Shader_gpu.rst:113
+#: ../Shader_gpu.rst:160 ../Shader_gpu.rst:199 ../Shader_gpu.rst:248
+#: ../Shader_gpu.rst:330 ../Shader_gpu.rst:383 ../Shader_gpu.rst:476
+#: ../Shader_gpu.rst:550 ../Shader_gpu.rst:609 ../Shader_gpu.rst:654
+#: ../Shader_gpu.rst:712 ../Shader_gpu.rst:771 ../Shader_gpu.rst:823
+#: ../Shader_gpu.rst:878 ../Shader_gpu.rst:954 ../Shader_gpu.rst:1011
+#: ../Shader_gpu.rst:1073 ../Shader_gpu.rst:1141 ../Shader_gpu.rst:1192
+#: ../Shader_gpu.rst:1250 ../Shader_gpu.rst:1308 ../Shader_gpu.rst:1363
+#: ../Shader_gpu.rst:1421 ../Shader_gpu.rst:1480 ../Shader_gpu.rst:1535
+#: ../Shader_gpu.rst:1590 ../Shader_gpu.rst:1645 ../Shader_gpu.rst:1707
+#: ../Shader_gpu.rst:1776 ../Shader_gpu.rst:1851 ../Shader_gpu.rst:1915
+#: ../Shader_gpu.rst:1986 ../Shader_gpu.rst:2043 ../Shader_gpu.rst:2131
+#: ../Shader_gpu.rst:2194 ../Shader_gpu.rst:2259 ../Shader_gpu.rst:2340
+#: ../Shader_gpu.rst:2401 ../Shader_gpu.rst:2457 ../Shader_gpu.rst:2543
+#: ../Shader_gpu.rst:2627 ../Shader_gpu.rst:2694 ../Shader_gpu.rst:2769
+#: ../Shader_gpu.rst:2837 ../Shader_gpu.rst:2907 ../Shader_gpu.rst:2985
+#: ../Shader_gpu.rst:3053 ../Shader_gpu.rst:3124 ../Shader_gpu.rst:3190
+#: ../Shader_gpu.rst:3262 ../Shader_gpu.rst:3323 ../Shader_gpu.rst:3395
+#: ../Shader_gpu.rst:3457 ../Shader_gpu.rst:3519
+msgid "**Example Usage:**"
+msgstr ""
+
+#: ../Shader_gpu.rst:42 ../Shader_gpu.rst:89 ../Shader_gpu.rst:127
+#: ../Shader_gpu.rst:171 ../Shader_gpu.rst:212 ../Shader_gpu.rst:284
+#: ../Shader_gpu.rst:349 ../Shader_gpu.rst:413 ../Shader_gpu.rst:483
+#: ../Shader_gpu.rst:510 ../Shader_gpu.rst:565 ../Shader_gpu.rst:622
+#: ../Shader_gpu.rst:677 ../Shader_gpu.rst:735 ../Shader_gpu.rst:786
+#: ../Shader_gpu.rst:841 ../Shader_gpu.rst:903 ../Shader_gpu.rst:972
+#: ../Shader_gpu.rst:1032 ../Shader_gpu.rst:1100 ../Shader_gpu.rst:1155
+#: ../Shader_gpu.rst:1206 ../Shader_gpu.rst:1269 ../Shader_gpu.rst:1327
+#: ../Shader_gpu.rst:1382 ../Shader_gpu.rst:1440 ../Shader_gpu.rst:1496
+#: ../Shader_gpu.rst:1551 ../Shader_gpu.rst:1606 ../Shader_gpu.rst:1661
+#: ../Shader_gpu.rst:1731 ../Shader_gpu.rst:1797 ../Shader_gpu.rst:1879
+#: ../Shader_gpu.rst:1937 ../Shader_gpu.rst:2005 ../Shader_gpu.rst:2077
+#: ../Shader_gpu.rst:2153 ../Shader_gpu.rst:2221 ../Shader_gpu.rst:2294
+#: ../Shader_gpu.rst:2359 ../Shader_gpu.rst:2417 ../Shader_gpu.rst:2489
+#: ../Shader_gpu.rst:2579 ../Shader_gpu.rst:2654 ../Shader_gpu.rst:2730
+#: ../Shader_gpu.rst:2795 ../Shader_gpu.rst:2865 ../Shader_gpu.rst:2940
+#: ../Shader_gpu.rst:3018 ../Shader_gpu.rst:3079 ../Shader_gpu.rst:3148
+#: ../Shader_gpu.rst:3215 ../Shader_gpu.rst:3286 ../Shader_gpu.rst:3355
+#: ../Shader_gpu.rst:3419 ../Shader_gpu.rst:3484 ../Shader_gpu.rst:3544
+msgid "**Parameters:**"
+msgstr ""
+
+#: ../Shader_gpu.rst:44 ../Shader_gpu.rst:91 ../Shader_gpu.rst:129
+#: ../Shader_gpu.rst:173 ../Shader_gpu.rst:214
+msgid "This function does not require any parameters."
+msgstr ""
+
+#: ../Shader_gpu.rst:46 ../Shader_gpu.rst:93 ../Shader_gpu.rst:131
+#: ../Shader_gpu.rst:175 ../Shader_gpu.rst:216 ../Shader_gpu.rst:289
+#: ../Shader_gpu.rst:353 ../Shader_gpu.rst:418 ../Shader_gpu.rst:487
+#: ../Shader_gpu.rst:516 ../Shader_gpu.rst:569 ../Shader_gpu.rst:626
+#: ../Shader_gpu.rst:681 ../Shader_gpu.rst:739 ../Shader_gpu.rst:790
+#: ../Shader_gpu.rst:845 ../Shader_gpu.rst:912 ../Shader_gpu.rst:977
+#: ../Shader_gpu.rst:1039 ../Shader_gpu.rst:1111 ../Shader_gpu.rst:1159
+#: ../Shader_gpu.rst:1210 ../Shader_gpu.rst:1274 ../Shader_gpu.rst:1332
+#: ../Shader_gpu.rst:1387 ../Shader_gpu.rst:1445 ../Shader_gpu.rst:1500
+#: ../Shader_gpu.rst:1555 ../Shader_gpu.rst:1610 ../Shader_gpu.rst:1675
+#: ../Shader_gpu.rst:1738 ../Shader_gpu.rst:1815 ../Shader_gpu.rst:1887
+#: ../Shader_gpu.rst:1954 ../Shader_gpu.rst:2010 ../Shader_gpu.rst:2090
+#: ../Shader_gpu.rst:2159 ../Shader_gpu.rst:2228 ../Shader_gpu.rst:2307
+#: ../Shader_gpu.rst:2364 ../Shader_gpu.rst:2421 ../Shader_gpu.rst:2498
+#: ../Shader_gpu.rst:2586 ../Shader_gpu.rst:2661 ../Shader_gpu.rst:2737
+#: ../Shader_gpu.rst:2801 ../Shader_gpu.rst:2873 ../Shader_gpu.rst:2949
+#: ../Shader_gpu.rst:3026 ../Shader_gpu.rst:3089 ../Shader_gpu.rst:3156
+#: ../Shader_gpu.rst:3224 ../Shader_gpu.rst:3293 ../Shader_gpu.rst:3362
+#: ../Shader_gpu.rst:3426 ../Shader_gpu.rst:3495 ../Shader_gpu.rst:3552
+msgid "**Returns:**"
+msgstr ""
+
+#: ../Shader_gpu.rst
+msgid "Return type"
+msgstr ""
+
+#: ../Shader_gpu.rst:50
+msgid ""
+"Returns the amount of currently available GPU device memory, expressed in"
+" bytes."
+msgstr ""
+
+#: ../Shader_gpu.rst:52 ../Shader_gpu.rst:99 ../Shader_gpu.rst:137
+#: ../Shader_gpu.rst:181 ../Shader_gpu.rst:222 ../Shader_gpu.rst:312
+#: ../Shader_gpu.rst:359 ../Shader_gpu.rst:429 ../Shader_gpu.rst:493
+#: ../Shader_gpu.rst:527 ../Shader_gpu.rst:585 ../Shader_gpu.rst:637
+#: ../Shader_gpu.rst:691 ../Shader_gpu.rst:750 ../Shader_gpu.rst:801
+#: ../Shader_gpu.rst:856 ../Shader_gpu.rst:923 ../Shader_gpu.rst:988
+#: ../Shader_gpu.rst:1050 ../Shader_gpu.rst:1122 ../Shader_gpu.rst:1170
+#: ../Shader_gpu.rst:1221 ../Shader_gpu.rst:1285 ../Shader_gpu.rst:1343
+#: ../Shader_gpu.rst:1398 ../Shader_gpu.rst:1456 ../Shader_gpu.rst:1511
+#: ../Shader_gpu.rst:1566 ../Shader_gpu.rst:1621 ../Shader_gpu.rst:1686
+#: ../Shader_gpu.rst:1749 ../Shader_gpu.rst:1826 ../Shader_gpu.rst:1893
+#: ../Shader_gpu.rst:1960 ../Shader_gpu.rst:2021 ../Shader_gpu.rst:2096
+#: ../Shader_gpu.rst:2170 ../Shader_gpu.rst:2239 ../Shader_gpu.rst:2318
+#: ../Shader_gpu.rst:2375 ../Shader_gpu.rst:2432 ../Shader_gpu.rst:2515
+#: ../Shader_gpu.rst:2597 ../Shader_gpu.rst:2672 ../Shader_gpu.rst:2747
+#: ../Shader_gpu.rst:2812 ../Shader_gpu.rst:2884 ../Shader_gpu.rst:2960
+#: ../Shader_gpu.rst:3032 ../Shader_gpu.rst:3105 ../Shader_gpu.rst:3170
+#: ../Shader_gpu.rst:3238 ../Shader_gpu.rst:3303 ../Shader_gpu.rst:3375
+#: ../Shader_gpu.rst:3439 ../Shader_gpu.rst:3501 ../Shader_gpu.rst:3563
+msgid "**Notes:**"
+msgstr ""
+
+#: ../Shader_gpu.rst:54
+msgid ""
+"The returned value represents the free memory currently reported by the "
+"active GPU device or context."
+msgstr ""
+
+#: ../Shader_gpu.rst:55
+msgid ""
+"It does not represent the amount of GPU memory allocated specifically by "
+"the current application."
+msgstr ""
+
+#: ../Shader_gpu.rst:56
+msgid ""
+"The available memory can change depending on GPU activity, other "
+"applications, and memory allocations."
+msgstr ""
+
+#: ../Shader_gpu.rst:62
+msgid "Returns the PCI Bus ID of the active GPU device."
+msgstr ""
+
+#: ../Shader_gpu.rst:64
+msgid ""
+"The function queries the active GPU device and retrieves its PCI bus "
+"identifier. This identifier specifies the GPU's physical location on the "
+"system PCI bus and is particularly useful for identifying devices in "
+"multi-GPU configurations, debugging hardware configurations, and managing"
+" GPU resources."
+msgstr ""
+
+#: ../Shader_gpu.rst:66
+msgid "The PCI Bus ID follows the standard format:"
+msgstr ""
+
+#: ../Shader_gpu.rst:72 ../Shader_gpu.rst:153
+msgid "For example:"
+msgstr ""
+
+#: ../Shader_gpu.rst:97
+msgid ""
+"Returns the PCI Bus ID of the active GPU device as a string, using the "
+"format ``[domain]:[bus]:[device].[function]``."
+msgstr ""
+
+#: ../Shader_gpu.rst:101
+msgid ""
+"The domain, bus, device, and function components are represented as "
+"hexadecimal values."
+msgstr ""
+
+#: ../Shader_gpu.rst:102
+msgid "The PCI Bus ID identifies the GPU's location on the system PCI bus."
+msgstr ""
+
+#: ../Shader_gpu.rst:103
+msgid ""
+"It is especially useful when working with multiple GPUs or diagnosing GPU"
+" device-selection issues."
+msgstr ""
+
+#: ../Shader_gpu.rst:109
+msgid "Returns the total memory capacity of the active GPU device."
+msgstr ""
+
+#: ../Shader_gpu.rst:111
+msgid ""
+"The function queries the active GPU device through "
+"``GPU_DEVICE.mem_info`` and retrieves its memory information. The second "
+"value returned by this property corresponds to the total device memory "
+"capacity (VRAM)."
+msgstr ""
+
+#: ../Shader_gpu.rst:135
+msgid "Returns the total GPU device memory capacity, expressed in bytes."
+msgstr ""
+
+#: ../Shader_gpu.rst:139
+msgid ""
+"The returned value represents the total physical VRAM capacity reported "
+"by the active GPU device."
+msgstr ""
+
+#: ../Shader_gpu.rst:140
+msgid ""
+"It is independent of the amount of memory currently allocated by the "
+"application."
+msgstr ""
+
+#: ../Shader_gpu.rst:141
+msgid ""
+"The reported capacity is determined by the active GPU device and its "
+"memory context."
+msgstr ""
+
+#: ../Shader_gpu.rst:147
+msgid "Returns the CUDA compute capability of the active GPU device."
+msgstr ""
+
+#: ../Shader_gpu.rst:149
+msgid ""
+"Compute capability identifies the CUDA architecture supported by the GPU."
+" It describes the hardware features and instruction capabilities "
+"available to CUDA applications and helps determine compatibility with "
+"specific CUDA features, libraries, and GPU-accelerated operations."
+msgstr ""
+
+#: ../Shader_gpu.rst:151
+msgid ""
+"The function queries ``GPU_DEVICE.compute_capability`` and returns the "
+"major and minor compute capability indices as a string in the "
+"``major.minor`` format."
+msgstr ""
+
+#: ../Shader_gpu.rst:179
+msgid ""
+"Returns the GPU compute capability as a string in the ``major.minor`` "
+"format, such as ``\"7.5\"``."
+msgstr ""
+
+#: ../Shader_gpu.rst:183
+msgid ""
+"The compute capability identifies the CUDA architecture supported by the "
+"active GPU."
+msgstr ""
+
+#: ../Shader_gpu.rst:184
+msgid "It consists of a major version and a minor version."
+msgstr ""
+
+#: ../Shader_gpu.rst:185
+msgid ""
+"Depending on the underlying GPU API, ``GPU_DEVICE.compute_capability`` "
+"may provide the value without a separator. The returned string represents"
+" the capability in ``major.minor`` format."
+msgstr ""
+
+#: ../Shader_gpu.rst:187
+msgid ""
+"This information is useful for checking GPU architecture compatibility "
+"with CUDA libraries and features."
+msgstr ""
+
+#: ../Shader_gpu.rst:193
+msgid ""
+"Returns the maximum number of simultaneously resident CUDA blocks allowed"
+" per multiprocessor for the active GPU architecture."
+msgstr ""
+
+#: ../Shader_gpu.rst:195
+msgid ""
+"The function determines the GPU's compute capability and retrieves the "
+"corresponding block residency limit from the ``COMPUTE_CAPABILITY`` "
+"lookup table."
+msgstr ""
+
+#: ../Shader_gpu.rst:197
+msgid ""
+"This value indicates how many thread blocks can be resident "
+"simultaneously on a single Streaming Multiprocessor (SM). It is useful "
+"when configuring CUDA kernel launches and optimizing GPU occupancy."
+msgstr ""
+
+#: ../Shader_gpu.rst:220
+msgid ""
+"Returns the maximum number of simultaneously resident CUDA thread blocks "
+"per multiprocessor for the active GPU architecture."
+msgstr ""
+
+#: ../Shader_gpu.rst:224
+msgid "The returned value depends on the compute capability of the active GPU."
+msgstr ""
+
+#: ../Shader_gpu.rst:225
+msgid "The value is retrieved from the ``COMPUTE_CAPABILITY`` lookup table."
+msgstr ""
+
+#: ../Shader_gpu.rst:226
+msgid "It represents a per-multiprocessor block residency limit."
+msgstr ""
+
+#: ../Shader_gpu.rst:227
+msgid ""
+"It must not be confused with the maximum number of blocks that can be "
+"specified in a CUDA grid launch."
+msgstr ""
+
+#: ../Shader_gpu.rst:228
+msgid ""
+"Actual block residency can also depend on kernel resource requirements, "
+"including register usage and shared memory consumption."
+msgstr ""
+
+#: ../Shader_gpu.rst:234
+msgid ""
+"Automatically computes suitable CUDA grid and block dimensions for a two-"
+"dimensional computational domain."
+msgstr ""
+
+#: ../Shader_gpu.rst:236
+msgid ""
+"The function determines the largest valid block dimensions that evenly "
+"divide the supplied width and height. Each block dimension is limited to "
+"a maximum of 32 threads. The corresponding grid dimensions are then "
+"calculated to ensure that the entire computational domain is covered "
+"exactly, without requiring partial blocks."
+msgstr ""
+
+#: ../Shader_gpu.rst:238
+msgid "**Algorithm:**"
+msgstr ""
+
+#: ../Shader_gpu.rst:240
+msgid "Determines the proper divisors of the supplied width and height."
+msgstr ""
+
+#: ../Shader_gpu.rst:241
+msgid ""
+"Calculates possible block dimensions by dividing the computational "
+"dimensions by their respective divisors."
+msgstr ""
+
+#: ../Shader_gpu.rst:242
+msgid ""
+"Selects the largest valid block dimensions that do not exceed 32 threads "
+"per dimension."
+msgstr ""
+
+#: ../Shader_gpu.rst:243
+msgid ""
+"Calculates the corresponding grid dimensions from the selected block "
+"sizes."
+msgstr ""
+
+#: ../Shader_gpu.rst:244
+msgid ""
+"Verifies that the resulting grid and block dimensions exactly cover the "
+"original computational domain."
+msgstr ""
+
+#: ../Shader_gpu.rst:246
+msgid ""
+"Because the divisors are ordered in ascending order, the resulting block-"
+"size candidates are ordered in descending order. Consequently, the first "
+"valid candidate provides the largest block dimension."
+msgstr ""
+
+#: ../Shader_gpu.rst:275 ../Shader_gpu.rst:340 ../Shader_gpu.rst:390
+#: ../Shader_gpu.rst:671 ../Shader_gpu.rst:729
+msgid "**Example Output:**"
+msgstr ""
+
+#: ../Shader_gpu.rst
+msgid "Parameters"
+msgstr ""
+
+#: ../Shader_gpu.rst:286 ../Shader_gpu.rst:415
+msgid "Width of the computational domain. Must be greater than zero."
+msgstr ""
+
+#: ../Shader_gpu.rst:287 ../Shader_gpu.rst:416
+msgid "Height of the computational domain. Must be greater than zero."
+msgstr ""
+
+#: ../Shader_gpu.rst:293
+msgid "Returns a tuple containing ``(grid, block)``:"
+msgstr ""
+
+#: ../Shader_gpu.rst:295
+msgid ""
+"``grid``: A two-element tuple ``(grid_y, grid_x)`` specifying the number "
+"of blocks along the Y and X dimensions."
+msgstr ""
+
+#: ../Shader_gpu.rst:296
+msgid ""
+"``block``: A two-element tuple ``(block_y, block_x)`` specifying the "
+"number of threads along the Y and X dimensions of each block."
+msgstr ""
+
+#: ../Shader_gpu.rst:298
+msgid ""
+"Both tuples intentionally use ``(Y, X)`` ordering rather than the "
+"conventional CUDA ``(X, Y)`` ordering. This convention is maintained for "
+"consistency with the array and image coordinate conventions used by the "
+"surrounding code."
+msgstr ""
+
+#: ../Shader_gpu.rst:300
+msgid ""
+"When passing the returned dimensions directly to a CUDA kernel, reverse "
+"the tuple elements:"
+msgstr ""
+
+#: ../Shader_gpu.rst:307 ../Shader_gpu.rst:424 ../Shader_gpu.rst:522
+#: ../Shader_gpu.rst:580 ../Shader_gpu.rst:632 ../Shader_gpu.rst:687
+#: ../Shader_gpu.rst:745 ../Shader_gpu.rst:796 ../Shader_gpu.rst:851
+#: ../Shader_gpu.rst:918 ../Shader_gpu.rst:983 ../Shader_gpu.rst:1045
+#: ../Shader_gpu.rst:1117 ../Shader_gpu.rst:1165 ../Shader_gpu.rst:1216
+#: ../Shader_gpu.rst:1280 ../Shader_gpu.rst:1338 ../Shader_gpu.rst:1393
+#: ../Shader_gpu.rst:1451 ../Shader_gpu.rst:1506 ../Shader_gpu.rst:1561
+#: ../Shader_gpu.rst:1616 ../Shader_gpu.rst:1681 ../Shader_gpu.rst:1744
+#: ../Shader_gpu.rst:1821 ../Shader_gpu.rst:2016 ../Shader_gpu.rst:2165
+#: ../Shader_gpu.rst:2234 ../Shader_gpu.rst:2313 ../Shader_gpu.rst:2370
+#: ../Shader_gpu.rst:2427 ../Shader_gpu.rst:2510 ../Shader_gpu.rst:2592
+#: ../Shader_gpu.rst:2667 ../Shader_gpu.rst:2743 ../Shader_gpu.rst:2807
+#: ../Shader_gpu.rst:2879 ../Shader_gpu.rst:2955 ../Shader_gpu.rst:3095
+#: ../Shader_gpu.rst:3162 ../Shader_gpu.rst:3230 ../Shader_gpu.rst:3299
+#: ../Shader_gpu.rst:3368 ../Shader_gpu.rst:3432 ../Shader_gpu.rst:3558
+msgid "**Raises:**"
+msgstr ""
+
+#: ../Shader_gpu.rst
+msgid "Raises"
+msgstr ""
+
+#: ../Shader_gpu.rst:309 ../Shader_gpu.rst:426
+msgid "If ``w`` or ``h`` is less than or equal to zero."
+msgstr ""
+
+#: ../Shader_gpu.rst:310
+msgid ""
+"If the computed grid and block dimensions do not exactly cover the "
+"supplied computational dimensions."
+msgstr ""
+
+#: ../Shader_gpu.rst:314
+msgid "Each block dimension is limited to a maximum of 32 threads."
+msgstr ""
+
+#: ../Shader_gpu.rst:315
+msgid ""
+"The selected block dimensions exactly divide the corresponding "
+"computational dimensions."
+msgstr ""
+
+#: ../Shader_gpu.rst:316
+msgid "No partial blocks are required to cover the computational domain."
+msgstr ""
+
+#: ../Shader_gpu.rst:317
+msgid ""
+"The largest valid block dimensions are selected from the available "
+"divisor-based candidates."
+msgstr ""
+
+#: ../Shader_gpu.rst:318
+msgid ""
+"The returned grid and block tuples use ``(Y, X)`` ordering. Reverse their"
+" elements when using conventional CUDA ``(X, Y)`` launch dimensions."
+msgstr ""
+
+#: ../Shader_gpu.rst:324
+msgid ""
+"Converts a numeric value representing a size into a human-readable string"
+" with an appropriate binary unit."
+msgstr ""
+
+#: ../Shader_gpu.rst:326
+msgid ""
+"The function repeatedly divides the input value by 1024 until the "
+"resulting value is smaller than 1024 or the largest available unit is "
+"reached. This makes it suitable for formatting memory sizes, GPU memory "
+"capacity, file sizes, and other data-volume measurements."
+msgstr ""
+
+#: ../Shader_gpu.rst:328
+msgid ""
+"The converted value is formatted to three decimal places when necessary, "
+"followed by its corresponding unit."
+msgstr ""
+
+#: ../Shader_gpu.rst:351
+msgid ""
+"Numeric value to convert, typically representing a memory or data size in"
+" bytes."
+msgstr ""
+
+#: ../Shader_gpu.rst:357
+msgid ""
+"Returns a human-readable string containing the converted numeric value "
+"followed by its corresponding unit, formatted to three decimal places."
+msgstr ""
+
+#: ../Shader_gpu.rst:361
+msgid "Uses binary conversion units based on a factor of 1024:"
+msgstr ""
+
+#: ../Shader_gpu.rst:363
+msgid "``1024 B`` = ``1 KB``"
+msgstr ""
+
+#: ../Shader_gpu.rst:364
+msgid "``1024 KB`` = ``1 MB``"
+msgstr ""
+
+#: ../Shader_gpu.rst:365
+msgid "``1024 MB`` = ``1 GB``"
+msgstr ""
+
+#: ../Shader_gpu.rst:366
+msgid "``1024 GB`` = ``1 TB``"
+msgstr ""
+
+#: ../Shader_gpu.rst:367
+msgid "``1024 TB`` = ``1 PB``"
+msgstr ""
+
+#: ../Shader_gpu.rst:369
+msgid ""
+"The unit sequence must be ordered from smallest to largest, starting with"
+" ``B``."
+msgstr ""
+
+#: ../Shader_gpu.rst:370
+msgid ""
+"Conversion stops when the value becomes smaller than 1024 or when the "
+"largest available unit is reached."
+msgstr ""
+
+#: ../Shader_gpu.rst:371
+msgid ""
+"Useful for displaying GPU memory capacity, available VRAM, file sizes, "
+"and other byte-based measurements."
+msgstr ""
+
+#: ../Shader_gpu.rst:377
+msgid ""
+"Calculates, validates, and displays detailed CUDA grid and block "
+"configuration information for a computational domain."
+msgstr ""
+
+#: ../Shader_gpu.rst:379
+msgid ""
+"The function uses ``grid_block()`` to determine the largest valid CUDA "
+"block dimensions for the specified width and height. It then validates "
+"the resulting grid and block dimensions to ensure that they exactly cover"
+" the computational domain."
+msgstr ""
+
+#: ../Shader_gpu.rst:381
+msgid ""
+"The displayed information includes the computational domain dimensions, "
+"grid dimensions, block dimensions, total number of CUDA blocks, threads "
+"per block, and total number of launched CUDA threads."
+msgstr ""
+
+#: ../Shader_gpu.rst:422
+msgid ""
+"Displays the calculated CUDA grid and block configuration. The function "
+"does not return a value."
+msgstr ""
+
+#: ../Shader_gpu.rst:427
+msgid ""
+"If the calculated grid and block dimensions do not exactly cover the "
+"computational domain."
+msgstr ""
+
+#: ../Shader_gpu.rst:431
+msgid "``grid_block()`` returns dimensions in the following order:"
+msgstr ""
+
+#: ../Shader_gpu.rst:437
+msgid ""
+"This ordering is opposite to the native CUDA convention, which expects "
+"dimensions in X, Y order:"
+msgstr ""
+
+#: ../Shader_gpu.rst:443
+msgid ""
+"The displayed dimensions are explicitly labelled as ``X`` and ``Y`` to "
+"avoid confusion."
+msgstr ""
+
+#: ../Shader_gpu.rst:444
+msgid "The total number of CUDA blocks is calculated as:"
+msgstr ""
+
+#: ../Shader_gpu.rst:446
+msgid "N_{\\text{blocks}} = grid_x \\times grid_y"
+msgstr ""
+
+#: ../Shader_gpu.rst:450
+msgid "The number of threads in each block is calculated as:"
+msgstr ""
+
+#: ../Shader_gpu.rst:452
+msgid "N_{\\text{threads/block}} = block_x \\times block_y"
+msgstr ""
+
+#: ../Shader_gpu.rst:456
+msgid "The total number of launched CUDA threads is calculated as:"
+msgstr ""
+
+#: ../Shader_gpu.rst:458
+msgid ""
+"N_{\\text{threads}} =\n"
+"grid_x \\times grid_y \\times block_x \\times block_y"
+msgstr ""
+
+#: ../Shader_gpu.rst:463
+msgid ""
+"Because the selected grid and block dimensions exactly cover the "
+"computational domain, the total number of CUDA threads is equal to ``w * "
+"h``."
+msgstr ""
+
+#: ../Shader_gpu.rst:470
+msgid ""
+"Retrieves and displays detailed information about the active GPU device "
+"and its CUDA environment."
+msgstr ""
+
+#: ../Shader_gpu.rst:472
+msgid ""
+"The function queries the active GPU device and displays a comprehensive "
+"overview of its hardware specifications and execution capabilities. The "
+"reported information includes GPU identification, CUDA environment "
+"details, memory usage, compute capability, multiprocessor resources, "
+"thread limits, grid and block dimensions, shared memory capacity, "
+"register limits, clock frequencies, memory bus information, and PCI "
+"identification."
+msgstr ""
+
+#: ../Shader_gpu.rst:474
+msgid ""
+"Device properties are queried using "
+"``cupy.cuda.runtime.getDeviceProperties()`` and retrieved once for the "
+"information report."
+msgstr ""
+
+#: ../Shader_gpu.rst:485
+msgid "This function does not accept any parameters."
+msgstr ""
+
+#: ../Shader_gpu.rst:491
+msgid ""
+"Displays GPU information directly to the console. The function does not "
+"return a value."
+msgstr ""
+
+#: ../Shader_gpu.rst:495
+msgid ""
+"GPU memory values are displayed both as raw byte counts and in human-"
+"readable format using ``conv()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:496
+msgid ""
+"CUDA Runtime and Driver API versions are retrieved as integer version "
+"values and converted into the conventional ``major.minor`` "
+"representation."
+msgstr ""
+
+#: ../Shader_gpu.rst:497
+msgid ""
+"Device properties are queried once using "
+"``cupy.cuda.runtime.getDeviceProperties()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:498
+msgid ""
+"The reported specifications describe the active GPU device and its "
+"available CUDA capabilities."
+msgstr ""
+
+#: ../Shader_gpu.rst:504
+msgid ""
+"Validates the Python-level parameters required by a CUDA image-processing"
+" operation."
+msgstr ""
+
+#: ../Shader_gpu.rst:506
+msgid ""
+"The function checks that ``surface_`` is a valid ``pygame.Surface`` with "
+"a supported pixel format and non-zero dimensions. It also verifies that "
+"``block_`` and ``grid_`` are tuples containing exactly two elements, "
+"representing the CUDA thread-block and grid dimensions respectively."
+msgstr ""
+
+#: ../Shader_gpu.rst:508
+msgid ""
+"This validation ensures that the basic input objects have the expected "
+"types and structure before they are used to configure a CUDA operation."
+msgstr ""
+
+#: ../Shader_gpu.rst:512
+msgid ""
+"Source or destination surface. Must use either 3 bytes per pixel (24-bit "
+"RGB) or 4 bytes per pixel (32-bit RGB/RGBA), and must have non-zero "
+"dimensions."
+msgstr ""
+
+#: ../Shader_gpu.rst:513
+msgid ""
+"CUDA thread-block dimensions, represented as a two-element tuple ``(x, "
+"y)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:514
+msgid "CUDA grid dimensions, represented as a two-element tuple ``(x, y)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:520
+msgid "Returns a tuple containing the validated CUDA parameters."
+msgstr ""
+
+#: ../Shader_gpu.rst:524
+msgid ""
+"If ``surface_`` is not a ``pygame.Surface``, or if ``block_`` or "
+"``grid_`` does not contain exactly two elements."
+msgstr ""
+
+#: ../Shader_gpu.rst:525
+msgid ""
+"If the surface pixel format is unsupported, if ``block_`` or ``grid_`` is"
+" ``None``, or if the surface has invalid dimensions."
+msgstr ""
+
+#: ../Shader_gpu.rst:529
+msgid ""
+"This function validates the basic Python-level structure and types of the"
+" parameters used by CUDA image-processing operations."
+msgstr ""
+
+#: ../Shader_gpu.rst:530
+msgid ""
+"It does not validate the individual numerical values contained in "
+"``block_`` and ``grid_``."
+msgstr ""
+
+#: ../Shader_gpu.rst:531
+msgid "The expected CUDA dimension ordering for both tuples is ``(x, y)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:538
+msgid "Performs GPU-accelerated color inversion on a Pygame surface using CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:540
+msgid ""
+"The function exposes the source ``pygame.Surface`` pixel buffer as a one-"
+"dimensional unsigned-byte memoryview and transfers the data to the GPU. "
+"Each byte is inverted independently using the operation:"
+msgstr ""
+
+#: ../Shader_gpu.rst:542
+#, python-brace-format
+msgid "\\text{inverted\\_value} = 255 - \\text{value}"
+msgstr ""
+
+#: ../Shader_gpu.rst:546
+msgid ""
+"The resulting GPU array is synchronized, transferred back to CPU memory, "
+"and used to create a new Pygame surface. The original surface remains "
+"unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:548
+msgid "Both 24-bit BGR and 32-bit BGRA pixel formats are supported."
+msgstr ""
+
+#: ../Shader_gpu.rst:567
+msgid ""
+"Source Pygame surface containing the image to invert. Supports 24-bit BGR"
+" and 32-bit BGRA pixel formats."
+msgstr ""
+
+#: ../Shader_gpu.rst:573
+msgid ""
+"Returns a new Pygame surface containing the inverted image. The output "
+"pixel format is selected according to the source surface:"
+msgstr ""
+
+#: ../Shader_gpu.rst:575
+msgid "``\"BGR\"`` for 24-bit surfaces."
+msgstr ""
+
+#: ../Shader_gpu.rst:576
+msgid "``\"BGRA\"`` for 32-bit surfaces."
+msgstr ""
+
+#: ../Shader_gpu.rst:578 ../Shader_gpu.rst:1627 ../Shader_gpu.rst:1693
+#: ../Shader_gpu.rst:1755 ../Shader_gpu.rst:2180 ../Shader_gpu.rst:2381
+#: ../Shader_gpu.rst:2437 ../Shader_gpu.rst:3378
+msgid "The original surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:582 ../Shader_gpu.rst:634 ../Shader_gpu.rst:798
+#: ../Shader_gpu.rst:985 ../Shader_gpu.rst:1047 ../Shader_gpu.rst:1167
+#: ../Shader_gpu.rst:1218 ../Shader_gpu.rst:1282 ../Shader_gpu.rst:1340
+#: ../Shader_gpu.rst:1395 ../Shader_gpu.rst:1453 ../Shader_gpu.rst:1508
+#: ../Shader_gpu.rst:1563 ../Shader_gpu.rst:1618 ../Shader_gpu.rst:1823
+#: ../Shader_gpu.rst:2018 ../Shader_gpu.rst:2167 ../Shader_gpu.rst:2315
+#: ../Shader_gpu.rst:2372 ../Shader_gpu.rst:2429 ../Shader_gpu.rst:2594
+#: ../Shader_gpu.rst:2669 ../Shader_gpu.rst:2957
+msgid "If ``surface_`` is not a ``pygame.Surface`` instance."
+msgstr ""
+
+#: ../Shader_gpu.rst:583
+msgid ""
+"If the surface pixel buffer cannot be referenced as a one-dimensional "
+"array, or if the surface has a zero-length pixel buffer."
+msgstr ""
+
+#: ../Shader_gpu.rst:587
+msgid "Pixel inversion is performed entirely on the GPU using CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:588
+msgid "The source Pygame surface is never modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:589 ../Shader_gpu.rst:642
+msgid ""
+"Every byte in the pixel buffer is inverted, including the alpha channel "
+"of 32-bit surfaces."
+msgstr ""
+
+#: ../Shader_gpu.rst:590
+msgid ""
+"GPU synchronization is performed before the processed data is transferred"
+" back to CPU memory."
+msgstr ""
+
+#: ../Shader_gpu.rst:591
+msgid ""
+"The function assumes that the source surface uses a 24-bit BGR or 32-bit "
+"BGRA pixel layout."
+msgstr ""
+
+#: ../Shader_gpu.rst:597
+msgid ""
+"Performs in-place GPU-accelerated color inversion on a Pygame surface "
+"using CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:599
+msgid ""
+"The function exposes the surface pixel buffer as a one-dimensional "
+"unsigned-byte memoryview and transfers it to the GPU. Every byte is "
+"inverted using a bitwise XOR operation with ``0xFF``:"
+msgstr ""
+
+#: ../Shader_gpu.rst:601
+#, python-brace-format
+msgid "\\text{inverted\\_value} = \\text{value} \\oplus 0xFF"
+msgstr ""
+
+#: ../Shader_gpu.rst:605
+msgid ""
+"After GPU processing, the resulting data is synchronized and copied back "
+"into the original surface pixel buffer using ``memcpy()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:607
+msgid ""
+"The supplied surface is modified directly. No additional Pygame surface "
+"is created."
+msgstr ""
+
+#: ../Shader_gpu.rst:624
+msgid ""
+"Pygame surface whose pixel data will be inverted. Supports 24-bit BGR and"
+" 32-bit BGRA pixel formats."
+msgstr ""
+
+#: ../Shader_gpu.rst:630 ../Shader_gpu.rst:1043
+msgid ""
+"Modifies the supplied Pygame surface in-place. The function does not "
+"return a value."
+msgstr ""
+
+#: ../Shader_gpu.rst:635
+msgid ""
+"If the surface pixel buffer cannot be exposed as a one-dimensional array,"
+" or if the pixel buffer has zero length."
+msgstr ""
+
+#: ../Shader_gpu.rst:639 ../Shader_gpu.rst:693 ../Shader_gpu.rst:752
+msgid "Pixel inversion is performed on the GPU using CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:640 ../Shader_gpu.rst:1055
+msgid "The original surface is modified in-place."
+msgstr ""
+
+#: ../Shader_gpu.rst:641
+msgid "The operation uses ``value ^ 0xFF`` instead of ``255 - value``."
+msgstr ""
+
+#: ../Shader_gpu.rst:643
+msgid ""
+"``gpu_array.get()`` performs the GPU-to-CPU synchronization before the "
+"result is copied back into the original surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:644
+msgid "No second Pygame surface is allocated."
+msgstr ""
+
+#: ../Shader_gpu.rst:650
+msgid ""
+"Performs in-place GPU-accelerated inversion of a one-dimensional "
+"unsigned-byte pixel buffer using CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:652
+msgid ""
+"The input buffer is transferred to the GPU, where every byte is inverted "
+"using a bitwise XOR operation with ``0xFF``. The processed data is then "
+"transferred back to CPU memory and copied into the original buffer using "
+"``memcpy()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:679
+msgid ""
+"Mutable, contiguous one-dimensional unsigned-byte pixel buffer. The "
+"buffer may originate from a NumPy array, Python buffer object, or Cython "
+"memoryview."
+msgstr ""
+
+#: ../Shader_gpu.rst:685
+msgid ""
+"Modifies the supplied buffer in-place. The function does not return a "
+"value."
+msgstr ""
+
+#: ../Shader_gpu.rst:689
+msgid "If ``bgr_array`` has zero length."
+msgstr ""
+
+#: ../Shader_gpu.rst:694
+msgid "The original buffer is modified in-place."
+msgstr ""
+
+#: ../Shader_gpu.rst:695
+msgid ""
+"The operation uses ``value ^ 0xFF``, which is equivalent to ``255 - "
+"value`` for unsigned 8-bit data."
+msgstr ""
+
+#: ../Shader_gpu.rst:696
+msgid ""
+"Every byte is inverted, including alpha bytes if the buffer contains BGRA"
+" data."
+msgstr ""
+
+#: ../Shader_gpu.rst:697
+msgid ""
+"``gpu_array.get()`` synchronizes the GPU operation and transfers the "
+"processed data back to CPU memory."
+msgstr ""
+
+#: ../Shader_gpu.rst:698
+msgid "The function expects a writable, contiguous one-dimensional memoryview."
+msgstr ""
+
+#: ../Shader_gpu.rst:704
+msgid ""
+"Performs in-place GPU-accelerated inversion of an RGB image array using "
+"CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:706
+msgid ""
+"The function accepts a three-dimensional NumPy array or compatible "
+"memoryview containing unsigned 8-bit RGB pixel data. The image is "
+"transferred to the GPU, where each channel is inverted using a bitwise "
+"XOR operation with ``0xFF``."
+msgstr ""
+
+#: ../Shader_gpu.rst:708
+msgid ""
+"The processed RGB channels are copied back individually into the original"
+" array. The input array is therefore modified directly without creating a"
+" separate output image."
+msgstr ""
+
+#: ../Shader_gpu.rst:710
+msgid ""
+"The expected image layout is ``(height, width, 3)``, with the last "
+"dimension representing the red, green, and blue channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:737
+msgid ""
+"Three-dimensional RGB image array with shape ``(height, width, 3)`` and "
+"``numpy.uint8`` data type. Memoryview inputs must provide a compatible "
+"three-dimensional layout."
+msgstr ""
+
+#: ../Shader_gpu.rst:743
+msgid ""
+"Modifies the supplied RGB array in-place. The function does not return a "
+"value."
+msgstr ""
+
+#: ../Shader_gpu.rst:747
+msgid "If ``rgb_array`` is neither a NumPy array nor a compatible memoryview."
+msgstr ""
+
+#: ../Shader_gpu.rst:748
+msgid ""
+"If a NumPy array does not have the ``numpy.uint8`` data type, if it does "
+"not have exactly three dimensions, or if its width or height is zero."
+msgstr ""
+
+#: ../Shader_gpu.rst:753
+msgid "The original array is modified in-place."
+msgstr ""
+
+#: ../Shader_gpu.rst:754
+msgid ""
+"The inversion operation is equivalent to ``255 - channel`` for unsigned "
+"8-bit RGB values."
+msgstr ""
+
+#: ../Shader_gpu.rst:755
+msgid "Only the three RGB channels are processed."
+msgstr ""
+
+#: ../Shader_gpu.rst:756
+msgid ""
+"The GPU results are transferred back to CPU memory separately for each "
+"channel."
+msgstr ""
+
+#: ../Shader_gpu.rst:757
+msgid "The expected array layout is ``(height, width, 3)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:763
+msgid ""
+"Applies a GPU-accelerated Sepia effect to a Pygame surface and returns a "
+"new 24-bit RGB surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:765
+msgid ""
+"The function accepts a 24-bit RGB or 32-bit RGBA Pygame surface. It "
+"obtains a three-channel RGB view of the source pixel buffer and transfers"
+" the image data to the GPU using CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:767
+msgid ""
+"The Sepia transformation is performed by the GPU-based ``sepia_cupy()`` "
+"kernel. The processed image is then transposed from Pygame's ``(width, "
+"height, channels)`` layout into ``(height, width, channels)`` layout and "
+"made C-contiguous before being transferred back to CPU memory."
+msgstr ""
+
+#: ../Shader_gpu.rst:769
+msgid ""
+"A new 24-bit RGB Pygame surface is created from the processed pixel data."
+" Any alpha channel present in the original surface is discarded."
+msgstr ""
+
+#: ../Shader_gpu.rst:788
+msgid ""
+"Source Pygame surface containing the image to process. Supports 24-bit "
+"RGB and 32-bit RGBA formats."
+msgstr ""
+
+#: ../Shader_gpu.rst:794
+msgid ""
+"Returns a new 24-bit RGB Pygame surface containing the processed Sepia "
+"image. The original surface is not modified, and any source alpha channel"
+" is discarded."
+msgstr ""
+
+#: ../Shader_gpu.rst:799
+msgid ""
+"If the surface does not use a 24-bit or 32-bit pixel format, if its "
+"dimensions are invalid, or if its RGB pixel data cannot be referenced as "
+"a three-dimensional array."
+msgstr ""
+
+#: ../Shader_gpu.rst:803 ../Shader_gpu.rst:858
+msgid "The Sepia transformation is performed on the GPU using CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:804
+msgid "The source surface is not modified by the function."
+msgstr ""
+
+#: ../Shader_gpu.rst:805
+msgid "The input surface must use either 3 or 4 bytes per pixel."
+msgstr ""
+
+#: ../Shader_gpu.rst:806
+msgid "Only the RGB channels are processed; the alpha channel is discarded."
+msgstr ""
+
+#: ../Shader_gpu.rst:807
+msgid "Pygame's pixel view uses the layout ``(width, height, channels)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:808
+msgid ""
+"The GPU array is transposed and made C-contiguous before being passed to "
+"``frombuffer()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:809 ../Shader_gpu.rst:997
+msgid "The returned surface always uses a 24-bit RGB pixel format."
+msgstr ""
+
+#: ../Shader_gpu.rst:815
+msgid ""
+"Applies a GPU-accelerated Sepia filter in-place to a NumPy RGB image "
+"array using CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:817
+msgid ""
+"The function processes a three-dimensional NumPy array containing "
+"unsigned 8-bit image data. The expected array layout is ``(width, height,"
+" channels)``, where the first two dimensions represent the image "
+"dimensions and the last dimension contains either three RGB channels or "
+"four RGBA channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:819
+msgid ""
+"The image data is transferred to GPU memory using ``cp.asarray()``. The "
+"Sepia transformation is then calculated by ``sepia_kernel()``, which "
+"processes the red, green, and blue channels independently."
+msgstr ""
+
+#: ../Shader_gpu.rst:821
+msgid ""
+"The resulting RGB channels are transferred back to CPU memory and copied "
+"into the corresponding channels of the original NumPy array. The input "
+"array is therefore modified directly without creating a separate output "
+"image array."
+msgstr ""
+
+#: ../Shader_gpu.rst:843
+msgid ""
+"Three-dimensional NumPy array representing an RGB or RGBA image. Expected"
+" shape is ``(width, height, 3)`` or ``(width, height, 4)`` and data type "
+"must be ``numpy.uint8``."
+msgstr ""
+
+#: ../Shader_gpu.rst:849
+msgid ""
+"Modifies the input ``rgb_array`` in-place. The function does not return a"
+" value."
+msgstr ""
+
+#: ../Shader_gpu.rst:853
+msgid "If ``rgb_array`` is not a ``numpy.ndarray`` instance."
+msgstr ""
+
+#: ../Shader_gpu.rst:854
+msgid ""
+"If ``rgb_array`` does not have the ``numpy.uint8`` data type, if it is "
+"not three-dimensional, if its channel count is neither 3 nor 4, or if its"
+" width or height is zero."
+msgstr ""
+
+#: ../Shader_gpu.rst:859
+msgid "The original NumPy array is modified in-place."
+msgstr ""
+
+#: ../Shader_gpu.rst:860
+msgid "Both three-channel RGB and four-channel RGBA arrays are accepted."
+msgstr ""
+
+#: ../Shader_gpu.rst:861
+msgid "Only the first three channels (Red, Green, and Blue) are processed."
+msgstr ""
+
+#: ../Shader_gpu.rst:862
+msgid "For four-channel RGBA arrays, the alpha channel is left unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:863
+msgid ""
+"Each processed RGB channel is transferred back from GPU memory separately"
+" using ``.get()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:864
+msgid "The expected array layout is ``(width, height, channels)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:870
+msgid ""
+"Applies a GPU-accelerated Sepia filter in-place to a packed BGR or BGRA "
+"image buffer using a CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:872
+msgid ""
+"The function accepts a contiguous one-dimensional unsigned-byte buffer "
+"containing packed image data. Each pixel occupies either three bytes "
+"(BGR) or four bytes (BGRA), depending on the ``format_32`` parameter."
+msgstr ""
+
+#: ../Shader_gpu.rst:874
+msgid ""
+"The input buffer is transferred to GPU memory using CuPy. The CUDA "
+"``sepia_buffer_kernel()`` processes the image in parallel, applying the "
+"Sepia transformation to the Blue, Green, and Red channels. For BGRA "
+"images, the alpha channel is preserved because the kernel modifies only "
+"the color channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:876
+msgid ""
+"After processing, the GPU data is transferred back to CPU memory and "
+"copied into the original buffer using ``memcpy()``. The input buffer is "
+"therefore modified in-place without creating a separate image buffer."
+msgstr ""
+
+#: ../Shader_gpu.rst:905
+msgid "CUDA grid dimensions used for the kernel launch."
+msgstr ""
+
+#: ../Shader_gpu.rst:906
+msgid "CUDA thread-block dimensions used for the kernel launch."
+msgstr ""
+
+#: ../Shader_gpu.rst:907
+msgid "Image width in pixels. Must be greater than zero."
+msgstr ""
+
+#: ../Shader_gpu.rst:908
+msgid "Image height in pixels. Must be greater than zero."
+msgstr ""
+
+#: ../Shader_gpu.rst:909
+msgid ""
+"Contiguous one-dimensional unsigned-byte buffer containing packed BGR or "
+"BGRA pixel data. Expected length is ``w * h * 3`` for BGR or ``w * h * "
+"4`` for BGRA."
+msgstr ""
+
+#: ../Shader_gpu.rst:910
+msgid ""
+"Selects the input pixel format. ``False`` indicates BGR (3 bytes per "
+"pixel), while ``True`` indicates BGRA (4 bytes per pixel). Default is "
+"``False``."
+msgstr ""
+
+#: ../Shader_gpu.rst:916
+msgid "Modifies ``bgr_array`` in-place. The function does not return a value."
+msgstr ""
+
+#: ../Shader_gpu.rst:920 ../Shader_gpu.rst:1119
+msgid "If ``bgr_array`` is neither a NumPy array nor a compatible memoryview."
+msgstr ""
+
+#: ../Shader_gpu.rst:921
+msgid ""
+"If the image dimensions are invalid, if the CUDA grid and block "
+"dimensions do not match the image dimensions, or if the buffer length "
+"does not match the expected BGR or BGRA image size."
+msgstr ""
+
+#: ../Shader_gpu.rst:925
+msgid ""
+"The Sepia transformation is performed on the GPU using "
+"``sepia_buffer_kernel()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:926
+msgid "The input buffer is modified in-place."
+msgstr ""
+
+#: ../Shader_gpu.rst:927
+msgid "BGR pixels occupy 3 bytes; BGRA pixels occupy 4 bytes."
+msgstr ""
+
+#: ../Shader_gpu.rst:928
+msgid "The alpha channel is preserved for BGRA buffers."
+msgstr ""
+
+#: ../Shader_gpu.rst:929
+msgid ""
+"The expected buffer length is calculated from the image dimensions and "
+"selected pixel format."
+msgstr ""
+
+#: ../Shader_gpu.rst:930
+msgid "The CUDA grid and block dimensions must satisfy:"
+msgstr ""
+
+#: ../Shader_gpu.rst:932
+msgid ""
+"grid_x \\times block_x = w\n"
+"\n"
+"grid_y \\times block_y = h"
+msgstr ""
+
+#: ../Shader_gpu.rst:938
+msgid ""
+"The processed GPU data is transferred back to CPU memory before being "
+"copied into the original buffer."
+msgstr ""
+
+#: ../Shader_gpu.rst:944
+msgid ""
+"Applies a GPU-accelerated Bright Pass Filter (BPF) to a Pygame surface "
+"and returns a new RGB surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:946
+msgid ""
+"The function obtains a three-dimensional RGB pixel view of the source "
+"``pygame.Surface`` using ``pixels3d()`` and transfers the image data to "
+"GPU memory using CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:948
+msgid ""
+"The GPU-based ``bpf_cupy()`` operation calculates pixel luminance using "
+"an integer approximation of the ITU-R BT.601 luma coefficients. Pixels "
+"whose luminance is greater than the specified threshold are retained and "
+"scaled according to their luminance. Pixels with luminance equal to or "
+"below the threshold are set to black."
+msgstr ""
+
+#: ../Shader_gpu.rst:950
+msgid ""
+"After GPU processing, the image is transposed from Pygame's ``(width, "
+"height, channels)`` layout to ``(height, width, channels)`` and converted"
+" into a new 24-bit RGB Pygame surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:952
+msgid ""
+"The original surface is not modified. If the source surface contains an "
+"alpha channel, it is not included in the output."
+msgstr ""
+
+#: ../Shader_gpu.rst:974
+msgid ""
+"Source Pygame surface containing the image to process. Supports 24-bit "
+"RGB and 32-bit RGBA surfaces."
+msgstr ""
+
+#: ../Shader_gpu.rst:975 ../Shader_gpu.rst:1037
+msgid ""
+"Luminance threshold in the range ``[0, 255]``. Pixels with luminance "
+"greater than this value are processed; pixels with luminance equal to or "
+"below it are set to black. Default is ``128``."
+msgstr ""
+
+#: ../Shader_gpu.rst:981
+msgid ""
+"Returns a new 24-bit RGB Pygame surface containing the Bright Pass Filter"
+" result. The output has the same width and height as the source surface. "
+"The original surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:986
+msgid ""
+"If the source surface does not use a 24-bit or 32-bit pixel format, if "
+"its pixel data cannot be referenced as a three-dimensional array, or if "
+"its dimensions are invalid."
+msgstr ""
+
+#: ../Shader_gpu.rst:990
+msgid "The Bright Pass Filter is performed on the GPU using CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:991
+msgid ""
+"Luminance is calculated using an integer approximation of the ITU-R "
+"BT.601 coefficients."
+msgstr ""
+
+#: ../Shader_gpu.rst:992 ../Shader_gpu.rst:1054
+msgid "Only the RGB channels are processed."
+msgstr ""
+
+#: ../Shader_gpu.rst:993
+msgid ""
+"The alpha channel of a 32-bit source surface is not passed to the BPF "
+"operation and is discarded in the returned image."
+msgstr ""
+
+#: ../Shader_gpu.rst:994
+msgid "The source surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:995
+msgid ""
+"Pygame's ``pixels3d()`` view uses the layout ``(width, height, "
+"channels)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:996
+msgid ""
+"The processed GPU array is transposed before being converted into the "
+"output surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:1003
+msgid ""
+"Applies a GPU-accelerated Bright Pass Filter (BPF) directly to a Pygame "
+"surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:1005
+msgid ""
+"The function obtains a three-dimensional pixel view of the source "
+"``pygame.Surface`` and transfers the RGB image data to GPU memory using "
+"CuPy. The Bright Pass Filter is then applied using a CUDA kernel "
+"operating on the RGB channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:1007
+msgid ""
+"Pixel luminance is calculated using an integer approximation of the ITU-R"
+" BT.601 coefficients. Pixels with luminance greater than the specified "
+"threshold are retained and scaled according to their brightness. Pixels "
+"with luminance equal to or below the threshold are set to black."
+msgstr ""
+
+#: ../Shader_gpu.rst:1009
+msgid ""
+"After GPU processing, the resulting RGB data is copied back into the "
+"original surface pixel buffer. The supplied surface is therefore modified"
+" in-place, without creating a new Pygame surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:1034
+msgid "CUDA grid dimensions used to launch the BPF kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1035
+msgid "CUDA thread-block dimensions used to launch the BPF kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1036 ../Shader_gpu.rst:1799
+msgid ""
+"Source Pygame surface to process. Supports 24-bit RGB and 32-bit RGBA "
+"pixel formats."
+msgstr ""
+
+#: ../Shader_gpu.rst:1048
+msgid ""
+"If the surface does not use a 24-bit or 32-bit pixel format, if its pixel"
+" data cannot be referenced as a three-dimensional array, or if its width "
+"or height is less than one."
+msgstr ""
+
+#: ../Shader_gpu.rst:1052
+msgid "The Bright Pass Filter is performed on the GPU."
+msgstr ""
+
+#: ../Shader_gpu.rst:1053
+msgid ""
+"Pixel luminance is calculated using an integer approximation of the ITU-R"
+" BT.601 coefficients."
+msgstr ""
+
+#: ../Shader_gpu.rst:1056
+msgid "No additional Pygame output surface is created."
+msgstr ""
+
+#: ../Shader_gpu.rst:1057
+msgid ""
+"The CUDA grid and block dimensions must be compatible with the surface "
+"dimensions."
+msgstr ""
+
+#: ../Shader_gpu.rst:1058
+msgid ""
+"The alpha channel of a 32-bit surface is not described as being modified "
+"by the BPF operation."
+msgstr ""
+
+#: ../Shader_gpu.rst:1059
+msgid "The expected Pygame pixel-array layout is ``(width, height, channels)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1065
+msgid ""
+"Applies a GPU-accelerated Bright Pass Filter (BPF) to a packed BGR or "
+"BGRA image buffer using a CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1067
+msgid ""
+"The function transfers the input pixel buffer to GPU memory using CuPy "
+"and processes the image in parallel using the BPF CUDA kernel. The "
+"filtered image data is then transferred back to CPU memory and copied "
+"into the original buffer."
+msgstr ""
+
+#: ../Shader_gpu.rst:1069
+msgid ""
+"The operation modifies the supplied buffer in-place without creating a "
+"separate output image."
+msgstr ""
+
+#: ../Shader_gpu.rst:1071
+msgid ""
+"The input buffer must contain contiguous packed pixel data, with three "
+"bytes per pixel for BGR or four bytes per pixel for BGRA."
+msgstr ""
+
+#: ../Shader_gpu.rst:1102
+msgid ""
+"CUDA grid dimensions, expressed as the number of blocks along each grid "
+"dimension."
+msgstr ""
+
+#: ../Shader_gpu.rst:1103
+msgid "CUDA block dimensions, expressed as the number of threads per block."
+msgstr ""
+
+#: ../Shader_gpu.rst:1104
+msgid "Image width in pixels."
+msgstr ""
+
+#: ../Shader_gpu.rst:1105
+msgid "Image height in pixels."
+msgstr ""
+
+#: ../Shader_gpu.rst:1106
+msgid ""
+"Contiguous one-dimensional image buffer containing packed BGR or BGRA "
+"pixel data. The buffer is modified in-place."
+msgstr ""
+
+#: ../Shader_gpu.rst:1107
+msgid "Number of bytes per pixel. Use ``3`` for BGR or ``4`` for BGRA."
+msgstr ""
+
+#: ../Shader_gpu.rst:1108
+msgid "Threshold used by the Bright Pass Filter. Default is ``128``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1109
+msgid ""
+"Indicates whether the image uses a 32-bit BGRA pixel format. ``True`` "
+"selects BGRA (4 bytes per pixel); ``False`` selects BGR (3 bytes per "
+"pixel). Default is ``False``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1115
+msgid ""
+"Modifies ``bgr_array`` in-place with the filtered pixel data. The "
+"function does not return a value."
+msgstr ""
+
+#: ../Shader_gpu.rst:1120
+msgid ""
+"If the input buffer is empty or its length does not match the expected "
+"image dimensions and pixel format."
+msgstr ""
+
+#: ../Shader_gpu.rst:1124
+msgid "The Bright Pass Filter is performed on the GPU using a CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1125
+msgid "The original input buffer is modified in-place."
+msgstr ""
+
+#: ../Shader_gpu.rst:1126
+msgid "BGR images use 3 bytes per pixel; BGRA images use 4 bytes per pixel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1127
+msgid ""
+"``bytesize`` specifies the number of bytes per pixel, while ``format_32``"
+" indicates the selected pixel format."
+msgstr ""
+
+#: ../Shader_gpu.rst:1128
+msgid "The CUDA grid and block dimensions determine the execution configuration."
+msgstr ""
+
+#: ../Shader_gpu.rst:1129
+msgid ""
+"The processed GPU data is transferred back to CPU memory and copied into "
+"the original buffer."
+msgstr ""
+
+#: ../Shader_gpu.rst:1135
+msgid ""
+"Converts a Pygame surface to grayscale using GPU acceleration and the "
+"ITU-R BT.601 luminance standard."
+msgstr ""
+
+#: ../Shader_gpu.rst:1137
+msgid ""
+"The function obtains a three-dimensional RGB pixel view of the source "
+"surface and transfers the pixel data to GPU memory as a CuPy array. A "
+"grayscale CUDA kernel processes the RGB channels using the BT.601 "
+"luminance calculation."
+msgstr ""
+
+#: ../Shader_gpu.rst:1139
+msgid ""
+"After GPU processing, the resulting pixel data is transferred back to CPU"
+" memory and used to create a new 24-bit RGB Pygame surface. The original "
+"surface remains unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:1157 ../Shader_gpu.rst:1208 ../Shader_gpu.rst:1271
+#: ../Shader_gpu.rst:1498
+msgid "Source Pygame surface containing 24-bit or 32-bit RGB pixel data."
+msgstr ""
+
+#: ../Shader_gpu.rst:1163 ../Shader_gpu.rst:1214
+msgid ""
+"A new 24-bit RGB Pygame surface containing the grayscale image. The "
+"source surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:1168 ../Shader_gpu.rst:1219
+msgid ""
+"If the surface pixel data cannot be exposed as a three-dimensional RGB "
+"view, or if its width or height is less than one."
+msgstr ""
+
+#: ../Shader_gpu.rst:1172
+msgid "Grayscale conversion uses the ITU-R BT.601 luminance standard."
+msgstr ""
+
+#: ../Shader_gpu.rst:1173 ../Shader_gpu.rst:1231
+msgid "GPU processing is performed using CuPy and a CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1174 ../Shader_gpu.rst:1232 ../Shader_gpu.rst:1290
+msgid "The source surface supports 24-bit and 32-bit pixel formats."
+msgstr ""
+
+#: ../Shader_gpu.rst:1175 ../Shader_gpu.rst:1233 ../Shader_gpu.rst:1291
+msgid ""
+"The resulting surface is always 24-bit RGB; the original alpha channel is"
+" not included."
+msgstr ""
+
+#: ../Shader_gpu.rst:1176
+msgid ""
+"Pygame's three-dimensional surface view uses the layout ``(width, height,"
+" channels)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1177
+msgid ""
+"The resulting CuPy array is transposed to ``(height, width, channels)`` "
+"before being passed to ``pygame.image.frombuffer()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1178 ../Shader_gpu.rst:1236 ../Shader_gpu.rst:1294
+#: ../Shader_gpu.rst:1306 ../Shader_gpu.rst:1519 ../Shader_gpu.rst:2678
+#: ../Shader_gpu.rst:2767 ../Shader_gpu.rst:2892
+msgid "The original surface remains unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:1184
+msgid ""
+"Converts a Pygame surface to grayscale using GPU acceleration and the "
+"ITU-R BT.709 luma standard."
+msgstr ""
+
+#: ../Shader_gpu.rst:1186
+msgid ""
+"The function obtains a three-dimensional RGB pixel view of the source "
+"surface and transfers the pixel data to GPU memory using CuPy. A CUDA "
+"grayscale kernel then processes the RGB channels using the BT.709 luma "
+"coefficients."
+msgstr ""
+
+#: ../Shader_gpu.rst:1188
+msgid ""
+"The kernel implements the coefficients using fixed-point integer "
+"arithmetic, avoiding floating-point calculations during pixel processing."
+msgstr ""
+
+#: ../Shader_gpu.rst:1190
+msgid ""
+"After GPU processing, the resulting grayscale RGB data is transferred "
+"back to CPU memory and used to create a new 24-bit RGB Pygame surface. "
+"The original surface remains unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:1223
+msgid "Grayscale conversion uses the ITU-R BT.709 luma standard."
+msgstr ""
+
+#: ../Shader_gpu.rst:1224
+msgid "The BT.709 luma calculation is:"
+msgstr ""
+
+#: ../Shader_gpu.rst:1226
+msgid "Y = 0.2126R + 0.7152G + 0.0722B"
+msgstr ""
+
+#: ../Shader_gpu.rst:1230
+msgid ""
+"The CUDA kernel implements the coefficients using fixed-point integer "
+"arithmetic."
+msgstr ""
+
+#: ../Shader_gpu.rst:1234 ../Shader_gpu.rst:1292
+msgid ""
+"Pygame exposes the three-dimensional pixel view using the layout "
+"``(width, height, channels)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1235
+msgid ""
+"The processed array is transposed to ``(height, width, channels)`` before"
+" being converted into the output surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:1242
+msgid ""
+"Applies a GPU-accelerated generic median filter to a Pygame surface using"
+" CuPy and a CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1244
+msgid ""
+"The function obtains a three-dimensional RGB pixel view of the source "
+"surface and transfers the image data to GPU memory. The generic median "
+"filter kernel processes each color channel independently, replacing pixel"
+" values with the median of the neighboring pixels within the specified "
+"filter window."
+msgstr ""
+
+#: ../Shader_gpu.rst:1246
+msgid ""
+"The filtered RGB data is transferred back to CPU memory and used to "
+"create a new 24-bit RGB Pygame surface. The original surface remains "
+"unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:1248
+msgid ""
+"The generic implementation uses a ``double`` buffer to store neighborhood"
+" values. This provides flexibility for median-filter processing but can "
+"be slower than specialized GPU median filters optimized for 8-bit image "
+"data."
+msgstr ""
+
+#: ../Shader_gpu.rst:1272 ../Shader_gpu.rst:1330
+msgid ""
+"Size of the median-filter neighborhood. Must be greater than zero. "
+"Default is ``5``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1278 ../Shader_gpu.rst:1336
+msgid ""
+"A new 24-bit RGB Pygame surface containing the median-filtered image. The"
+" source surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:1283
+msgid ""
+"If ``size_`` is less than ``1``, if the surface pixel data cannot be "
+"exposed as a three-dimensional RGB view, or if the surface width or "
+"height is less than one."
+msgstr ""
+
+#: ../Shader_gpu.rst:1287
+msgid ""
+"The median filter operates independently on the red, green, and blue "
+"channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:1288
+msgid ""
+"GPU processing is performed using CuPy and a generic CUDA median-filter "
+"kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1289
+msgid ""
+"The generic kernel uses a ``double`` buffer for neighborhood values, "
+"which may require more processing time than specialized kernels designed "
+"for 8-bit image data."
+msgstr ""
+
+#: ../Shader_gpu.rst:1293
+msgid ""
+"The processed CuPy array is transposed to ``(height, width, channels)`` "
+"before being converted into the output surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:1300
+msgid ""
+"Applies a GPU-accelerated median filter to a Pygame surface using CuPy "
+"and ``cupyx.scipy.ndimage.median_filter``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1302
+msgid ""
+"A median filter is a non-linear image-processing operation commonly used "
+"to reduce noise while preserving edges. Each pixel is replaced by the "
+"median value of its surrounding neighborhood. The operation is performed "
+"independently on the red, green, and blue channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:1304
+msgid ""
+"The function obtains a three-dimensional RGB pixel view of the source "
+"surface, transfers the image data to GPU memory, and applies the median "
+"filter using CuPy. The processed pixel data is then transferred back to "
+"CPU memory and used to create a new 24-bit RGB Pygame surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:1329 ../Shader_gpu.rst:1384 ../Shader_gpu.rst:1442
+#: ../Shader_gpu.rst:1553 ../Shader_gpu.rst:1608 ../Shader_gpu.rst:1663
+#: ../Shader_gpu.rst:2581 ../Shader_gpu.rst:2867
+msgid ""
+"Source Pygame surface to process. Supports 24-bit and 32-bit pixel "
+"formats (3 or 4 bytes per pixel)."
+msgstr ""
+
+#: ../Shader_gpu.rst:1341
+msgid ""
+"If ``size_`` is less than or equal to zero, if the surface does not use 3"
+" or 4 bytes per pixel, if its pixel data cannot be referenced as a three-"
+"dimensional array, or if its width or height is less than one."
+msgstr ""
+
+#: ../Shader_gpu.rst:1345
+msgid "The red, green, and blue channels are filtered independently."
+msgstr ""
+
+#: ../Shader_gpu.rst:1346
+msgid ""
+"GPU processing is performed using CuPy and "
+"``cupyx.scipy.ndimage.median_filter``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1347 ../Shader_gpu.rst:1405 ../Shader_gpu.rst:1464
+#: ../Shader_gpu.rst:1572 ../Shader_gpu.rst:1834 ../Shader_gpu.rst:2027
+msgid "The input surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:1348 ../Shader_gpu.rst:1406 ../Shader_gpu.rst:1465
+#: ../Shader_gpu.rst:1573 ../Shader_gpu.rst:1628
+msgid ""
+"The output is always a 24-bit RGB surface, including when the input is "
+"32-bit."
+msgstr ""
+
+#: ../Shader_gpu.rst:1349 ../Shader_gpu.rst:1407 ../Shader_gpu.rst:1466
+#: ../Shader_gpu.rst:1574 ../Shader_gpu.rst:1629 ../Shader_gpu.rst:1757
+#: ../Shader_gpu.rst:2383 ../Shader_gpu.rst:2439
+msgid "The original alpha channel is not included in the output."
+msgstr ""
+
+#: ../Shader_gpu.rst:1355
+msgid ""
+"Applies a GPU-accelerated 5x5 Gaussian blur to a Pygame surface using "
+"CuPy and ``cupyx.scipy.ndimage.convolve``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1357
+msgid ""
+"The function obtains a three-dimensional RGB pixel view of the source "
+"surface and transfers the image data to GPU memory. A predefined 5x5 "
+"Gaussian kernel, ``gaussian_kernel_5x5``, is applied independently to the"
+" red, green, and blue channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:1359 ../Shader_gpu.rst:1417
+msgid ""
+"The convolution is repeated ``times`` times. Increasing this value "
+"produces progressively stronger smoothing."
+msgstr ""
+
+#: ../Shader_gpu.rst:1361
+msgid ""
+"After processing, the resulting RGB data is transferred back to CPU "
+"memory and used to create a new 24-bit RGB Pygame surface. The original "
+"surface remains unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:1385
+msgid ""
+"Number of times the 5x5 Gaussian convolution is applied. Must be greater "
+"than zero. Default is ``5``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1391 ../Shader_gpu.rst:1449
+msgid ""
+"A new 24-bit RGB Pygame surface containing the blurred image. The source "
+"surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:1396 ../Shader_gpu.rst:1454
+msgid ""
+"If the surface does not use 3 or 4 bytes per pixel, if its pixel data "
+"cannot be referenced as a three-dimensional array, if its width or height"
+" is less than one, or if ``times`` is zero."
+msgstr ""
+
+#: ../Shader_gpu.rst:1400
+msgid "The Gaussian blur uses the predefined ``gaussian_kernel_5x5``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1401 ../Shader_gpu.rst:1459
+msgid "The red, green, and blue channels are processed independently."
+msgstr ""
+
+#: ../Shader_gpu.rst:1402 ../Shader_gpu.rst:1460
+msgid "The convolution is repeated ``times`` times."
+msgstr ""
+
+#: ../Shader_gpu.rst:1403 ../Shader_gpu.rst:1461
+msgid "GPU processing uses CuPy and ``cupyx.scipy.ndimage.convolve``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1404 ../Shader_gpu.rst:1463
+msgid "Increasing ``times`` produces progressively stronger smoothing."
+msgstr ""
+
+#: ../Shader_gpu.rst:1413
+msgid ""
+"Applies a GPU-accelerated 3x3 Gaussian blur to a Pygame surface using "
+"CuPy and ``cupyx.scipy.ndimage.convolve``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1415
+msgid ""
+"The function obtains a three-dimensional RGB pixel view of the source "
+"surface and transfers the image data to GPU memory. A predefined 3x3 "
+"Gaussian kernel, ``gaussian_kernel_3x3``, is applied independently to the"
+" red, green, and blue channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:1419 ../Shader_gpu.rst:1533
+msgid ""
+"After GPU processing, the resulting RGB data is transferred back to CPU "
+"memory and used to create a new 24-bit RGB Pygame surface. The original "
+"surface remains unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:1443
+msgid ""
+"Number of times the 3x3 Gaussian convolution is applied. Must be greater "
+"than zero. Default is ``5``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1458
+msgid "The Gaussian blur uses the predefined ``gaussian_kernel_3x3``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1462
+msgid ""
+"The convolution uses ``mode='constant'`` with ``cval=0.0`` for pixels "
+"outside the image boundaries."
+msgstr ""
+
+#: ../Shader_gpu.rst:1472
+msgid ""
+"Applies the Sobel edge detection filter to a Pygame surface using GPU "
+"acceleration and CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:1474
+msgid ""
+"The function obtains a three-dimensional RGB pixel view of the source "
+"surface and transfers the image data to GPU memory. The Sobel filter is "
+"then applied using ``sobel_cupy()``, which performs the edge detection "
+"operation on the GPU."
+msgstr ""
+
+#: ../Shader_gpu.rst:1476
+msgid ""
+"The implementation uses the red channel (R) to calculate image gradients."
+" It therefore assumes that the input image is grayscale, with identical "
+"intensity values in the red, green, and blue channels. If the input is a "
+"color image, the detected edges are determined by the red channel only "
+"and may differ from the edges perceived in the full-color image."
+msgstr ""
+
+#: ../Shader_gpu.rst:1478
+msgid ""
+"After GPU processing, the resulting image data is transferred back to CPU"
+" memory and used to create a new 24-bit RGB Pygame surface. The original "
+"surface remains unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:1504
+msgid ""
+"A new 24-bit RGB Pygame surface containing the Sobel edge detection "
+"result. The source surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:1509
+msgid ""
+"If the surface has invalid dimensions or its pixel data cannot be exposed"
+" as a three-dimensional array."
+msgstr ""
+
+#: ../Shader_gpu.rst:1513
+msgid "GPU processing is performed using CuPy and ``sobel_cupy()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1514
+msgid "The Sobel operation uses the red channel (R) for edge detection."
+msgstr ""
+
+#: ../Shader_gpu.rst:1515
+msgid ""
+"The function assumes that the input image is grayscale, with identical "
+"intensity values across the RGB channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:1516
+msgid ""
+"For non-grayscale input, the detected edges are based exclusively on the "
+"red channel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1517
+msgid ""
+"The resulting image retains the RGB format, but only the red channel is "
+"modified by the Sobel operation."
+msgstr ""
+
+#: ../Shader_gpu.rst:1518
+msgid "The output is always a 24-bit RGB surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:1525
+msgid ""
+"Applies the Prewitt edge detection filter to a Pygame surface using GPU "
+"acceleration and CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:1527
+msgid ""
+"The function obtains a three-dimensional RGB pixel view of the source "
+"surface and transfers the image data to GPU memory. The predefined "
+"Prewitt filter is then applied to the red channel using "
+"``prewitt_cupy()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1529
+msgid ""
+"The resulting edge-detection data is written to all three RGB channels, "
+"producing a grayscale edge image."
+msgstr ""
+
+#: ../Shader_gpu.rst:1531
+msgid ""
+"For accurate grayscale edge detection, the input image should contain "
+"equivalent intensity values in its red, green, and blue channels. If the "
+"input is a color image, the detected edges are determined exclusively by "
+"the red channel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1559
+msgid ""
+"A new 24-bit RGB Pygame surface containing the Prewitt edge-detection "
+"result. The source surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:1564
+msgid ""
+"If the surface does not use 3 or 4 bytes per pixel, if its pixel data "
+"cannot be referenced as a three-dimensional array, or if its width or "
+"height is less than one."
+msgstr ""
+
+#: ../Shader_gpu.rst:1568
+msgid ""
+"GPU processing is performed using CuPy and the predefined Prewitt kernel "
+"in ``prewitt_cupy()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1569
+msgid "Prewitt edge detection is applied exclusively to the red channel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1570
+msgid ""
+"The resulting edge image is written to all three RGB channels, producing "
+"a grayscale output."
+msgstr ""
+
+#: ../Shader_gpu.rst:1571
+msgid ""
+"For accurate grayscale edge detection, the input RGB channels should "
+"contain equivalent intensity values."
+msgstr ""
+
+#: ../Shader_gpu.rst:1580
+msgid ""
+"Applies the Canny edge detection algorithm to a Pygame surface using GPU "
+"acceleration."
+msgstr ""
+
+#: ../Shader_gpu.rst:1582
+msgid ""
+"The function obtains a three-dimensional RGB pixel view of the source "
+"surface and processes the red channel using GPU-accelerated Canny edge "
+"detection."
+msgstr ""
+
+#: ../Shader_gpu.rst:1584
+msgid ""
+"The resulting edge map is copied to all three RGB channels, producing a "
+"grayscale edge-detection image."
+msgstr ""
+
+#: ../Shader_gpu.rst:1586
+msgid ""
+"For consistent edge detection across the image, a grayscale input is "
+"recommended, with equivalent intensity values in the red, green, and blue"
+" channels. If the input is a color image, edge detection is based "
+"exclusively on the red channel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1588
+msgid ""
+"The processed image is converted into a new 24-bit RGB Pygame surface. "
+"The original surface remains unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:1614
+msgid ""
+"A new 24-bit RGB Pygame surface containing the Canny edge-detection "
+"result. The source surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:1619
+msgid ""
+"If the surface does not use 3 or 4 bytes per pixel, if its pixel data "
+"cannot be accessed as a three-dimensional array, or if its width or "
+"height is zero or negative."
+msgstr ""
+
+#: ../Shader_gpu.rst:1623
+msgid "Canny edge detection is applied exclusively to the red channel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1624
+msgid ""
+"The resulting edge map is copied to the red, green, and blue channels, "
+"producing a grayscale output."
+msgstr ""
+
+#: ../Shader_gpu.rst:1625
+msgid "A grayscale input image is recommended for consistent results."
+msgstr ""
+
+#: ../Shader_gpu.rst:1626
+msgid "For color input, edge detection is based on the red channel only."
+msgstr ""
+
+#: ../Shader_gpu.rst:1635
+msgid ""
+"Applies GPU-accelerated color quantization to a Pygame surface, reducing "
+"the number of available intensity levels in each RGB channel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1637
+msgid ""
+"The red, green, and blue channels are quantized independently. The "
+"``color_number`` parameter determines the number of intensity levels "
+"available for each channel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1639
+msgid ""
+"For example, setting ``color_number=8`` provides approximately 8 "
+"intensity levels per channel, resulting in a theoretical maximum of 512 "
+"possible RGB color combinations (8 × 8 × 8)."
+msgstr ""
+
+#: ../Shader_gpu.rst:1641
+msgid ""
+"Higher values preserve more color detail, while lower values produce "
+"stronger color reduction and a more posterized appearance."
+msgstr ""
+
+#: ../Shader_gpu.rst:1643 ../Shader_gpu.rst:2833
+msgid ""
+"The processed image is returned as a new 24-bit RGB Pygame surface. The "
+"original surface remains unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:1664
+msgid ""
+"Number of quantization levels available for each individual RGB channel. "
+"Must be greater than zero. Defaults to ``8``.  Examples:  - ``2``: 2 "
+"levels per channel. - ``4``: 4 levels per channel. - ``8``: 8 levels per "
+"channel. - ``16``: 16 levels per channel.  The theoretical maximum number"
+" of RGB color combinations is ``color_number ** 3``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1664
+msgid ""
+"Number of quantization levels available for each individual RGB channel. "
+"Must be greater than zero. Defaults to ``8``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1666
+msgid "Examples:"
+msgstr ""
+
+#: ../Shader_gpu.rst:1668
+msgid "``2``: 2 levels per channel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1669
+msgid "``4``: 4 levels per channel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1670
+msgid "``8``: 8 levels per channel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1671
+msgid "``16``: 16 levels per channel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1673
+msgid ""
+"The theoretical maximum number of RGB color combinations is "
+"``color_number ** 3``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1679
+msgid ""
+"A new 24-bit RGB Pygame surface containing the color-quantized image. The"
+" source surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:1683 ../Shader_gpu.rst:2881
+msgid "If ``surface_`` is not a valid ``pygame.Surface`` instance."
+msgstr ""
+
+#: ../Shader_gpu.rst:1684
+msgid ""
+"If the surface does not use 3 or 4 bytes per pixel, if its dimensions are"
+" invalid, if its pixel data cannot be referenced as a three-dimensional "
+"array, or if ``color_number`` is less than or equal to zero."
+msgstr ""
+
+#: ../Shader_gpu.rst:1688
+msgid ""
+"Quantization is performed independently on the red, green, and blue "
+"channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:1689
+msgid ""
+"The maximum number of possible RGB combinations is determined by "
+"``color_number ** 3``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1690
+msgid "A smaller ``color_number`` produces a stronger posterization effect."
+msgstr ""
+
+#: ../Shader_gpu.rst:1691
+msgid ""
+"A larger ``color_number`` preserves more of the original color "
+"information."
+msgstr ""
+
+#: ../Shader_gpu.rst:1692 ../Shader_gpu.rst:2382 ../Shader_gpu.rst:2438
+msgid ""
+"The output is always a new 24-bit RGB surface, including when the input "
+"is 32-bit."
+msgstr ""
+
+#: ../Shader_gpu.rst:1699
+msgid ""
+"Applies GPU-accelerated HSV hue rotation to a Pygame surface using a CUDA"
+" kernel through CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:1701
+msgid ""
+"The function obtains a three-dimensional RGB pixel view of the source "
+"surface and transfers the pixel data to GPU memory as a ``float32`` CuPy "
+"array. RGB channel values are normalized before being processed by "
+"``hsv_cupy()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1703
+msgid ""
+"The CUDA kernel converts each pixel from RGB to HSV, modifies its hue "
+"component according to ``val_``, and converts the resulting HSV values "
+"back to RGB."
+msgstr ""
+
+#: ../Shader_gpu.rst:1705
+msgid ""
+"After GPU processing, the resulting image is converted back to 8-bit RGB "
+"data and used to create a new 24-bit RGB Pygame surface. The original "
+"surface remains unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:1733
+msgid ""
+"Source Pygame surface to process. Supports 24-bit and 32-bit pixel "
+"formats (3 or 4 bytes per pixel). Only the RGB channels are processed."
+msgstr ""
+
+#: ../Shader_gpu.rst:1734
+msgid ""
+"Normalized hue rotation value in the range ``[0.0, 1.0]``. The exact "
+"angular interpretation is determined by the ``rgb2hsv`` CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1735
+msgid ""
+"CUDA grid dimensions in ``(x, y)`` format. Both dimensions must be "
+"positive integers. Defaults to ``None``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1736
+msgid ""
+"CUDA block dimensions in ``(x, y)`` format. Both dimensions must be "
+"positive integers, and the resulting number of threads must comply with "
+"the CUDA device limits. Defaults to ``None``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1742
+msgid ""
+"A new 24-bit RGB Pygame surface containing the HSV hue-rotated image. The"
+" source surface is not modified. An alpha channel from a 32-bit input "
+"surface is not preserved."
+msgstr ""
+
+#: ../Shader_gpu.rst:1746
+msgid ""
+"If ``surface_`` is not a ``pygame.Surface`` instance, or if ``grid_`` or "
+"``block_`` is not a tuple containing two integers."
+msgstr ""
+
+#: ../Shader_gpu.rst:1747
+msgid ""
+"If the surface does not use 3 or 4 bytes per pixel, if ``grid_`` or "
+"``block_`` is missing or contains invalid dimensions, if the pixel data "
+"cannot be accessed as a three-dimensional RGB array, if the surface "
+"dimensions are invalid, or if ``val_`` is outside the range ``[0.0, "
+"1.0]``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1751
+msgid "RGB channel values are converted to ``float32`` before GPU processing."
+msgstr ""
+
+#: ../Shader_gpu.rst:1752
+msgid ""
+"RGB-to-HSV conversion, hue modification, and HSV-to-RGB conversion are "
+"performed by the CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:1753
+msgid ""
+"The processed image remains in GPU memory until it is transferred back to"
+" CPU memory."
+msgstr ""
+
+#: ../Shader_gpu.rst:1754
+msgid "CUDA grid and block dimensions must be valid for the target GPU."
+msgstr ""
+
+#: ../Shader_gpu.rst:1756 ../Shader_gpu.rst:2028
+msgid "The output is always a new 24-bit RGB surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:1763
+msgid ""
+"Applies a GPU-accelerated bloom effect to a Pygame surface by extracting "
+"bright image regions, blurring them at multiple resolutions, and "
+"additively blending the resulting layers onto a copy of the original "
+"image."
+msgstr ""
+
+#: ../Shader_gpu.rst:1765
+msgid ""
+"The processing pipeline uses a bright-pass filter to isolate pixels above"
+" the specified brightness threshold. Gaussian blur is then applied to the"
+" extracted bright regions, and the resulting images are upscaled to the "
+"original resolution."
+msgstr ""
+
+#: ../Shader_gpu.rst:1767
+msgid ""
+"Each downscaled image is generated independently from the original GPU "
+"image rather than from a previously downscaled image."
+msgstr ""
+
+#: ../Shader_gpu.rst:1769
+msgid "The number of bloom layers processed depends on ``fast_``:"
+msgstr ""
+
+#: ../Shader_gpu.rst:1771
+msgid ""
+"When ``fast_=True``, fewer downscaled layers are processed to reduce GPU "
+"and CPU workload."
+msgstr ""
+
+#: ../Shader_gpu.rst:1772
+msgid ""
+"When ``fast_=False``, the available x2, x4, x8, and x16 resolution layers"
+" are processed to produce a more detailed multi-resolution bloom effect."
+msgstr ""
+
+#: ../Shader_gpu.rst:1774
+msgid ""
+"The processed layers are converted back to Pygame surfaces and additively"
+" blended onto a copy of the original surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:1800
+msgid ""
+"Brightness threshold used by the bright-pass filter. Pixels below the "
+"threshold are suppressed, while brighter pixels contribute to the bloom "
+"effect. Valid range: ``0`` to ``255``. Defaults to ``128``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1801
+msgid ""
+"Controls the number of bloom layers processed. When ``True``, fewer "
+"downscaled layers are processed for better performance. When ``False``, "
+"the available x2, x4, x8, and x16 layers are processed for a more "
+"detailed bloom effect. Defaults to ``True``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1802
+msgid ""
+"Pygame blending flag intended for combining bloom layers with the "
+"original surface. Defaults to ``pygame.BLEND_RGB_ADD``.  **Note:** The "
+"current implementation uses ``pygame.BLEND_RGB_ADD`` directly. The "
+"``flag_`` argument is therefore not currently used."
+msgstr ""
+
+#: ../Shader_gpu.rst:1802
+msgid ""
+"Pygame blending flag intended for combining bloom layers with the "
+"original surface. Defaults to ``pygame.BLEND_RGB_ADD``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1804
+msgid ""
+"**Note:** The current implementation uses ``pygame.BLEND_RGB_ADD`` "
+"directly. The ``flag_`` argument is therefore not currently used."
+msgstr ""
+
+#: ../Shader_gpu.rst:1805
+msgid ""
+"Initial downscaling factor applied to the input surface before GPU "
+"processing. Valid range: ``0`` to ``4``. The value determines the initial"
+" resolution reduction using a bit shift:  - ``0``: No initial reduction. "
+"- ``1``: Divide each dimension by 2. - ``2``: Divide each dimension by 4."
+" - ``3``: Divide each dimension by 8. - ``4``: Divide each dimension by "
+"16.  Defaults to ``0``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1805
+msgid ""
+"Initial downscaling factor applied to the input surface before GPU "
+"processing. Valid range: ``0`` to ``4``. The value determines the initial"
+" resolution reduction using a bit shift:"
+msgstr ""
+
+#: ../Shader_gpu.rst:1807
+msgid "``0``: No initial reduction."
+msgstr ""
+
+#: ../Shader_gpu.rst:1808
+msgid "``1``: Divide each dimension by 2."
+msgstr ""
+
+#: ../Shader_gpu.rst:1809
+msgid "``2``: Divide each dimension by 4."
+msgstr ""
+
+#: ../Shader_gpu.rst:1810
+msgid "``3``: Divide each dimension by 8."
+msgstr ""
+
+#: ../Shader_gpu.rst:1811
+msgid "``4``: Divide each dimension by 16."
+msgstr ""
+
+#: ../Shader_gpu.rst:1813
+msgid "Defaults to ``0``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1819
+msgid ""
+"A copy of the input Pygame surface with the generated bloom layers "
+"additively blended onto it. The original surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:1824
+msgid ""
+"If the surface is not a 24-bit or 32-bit surface, if ``factor_`` is "
+"greater than ``4``, or if the resulting image is too small to generate "
+"the required downscaled bloom levels."
+msgstr ""
+
+#: ../Shader_gpu.rst:1828
+msgid ""
+"Each bloom layer follows the processing sequence: ``downscale -> bright-"
+"pass filter -> Gaussian blur -> upscale``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1829
+msgid ""
+"Each downscaled image is generated from the original GPU image, not from "
+"another downscaled layer."
+msgstr ""
+
+#: ../Shader_gpu.rst:1830
+msgid ""
+"In fast mode, fewer resolution levels are processed to reduce "
+"computational workload."
+msgstr ""
+
+#: ../Shader_gpu.rst:1831
+msgid "Normal mode processes the available x2, x4, x8, and x16 resolution layers."
+msgstr ""
+
+#: ../Shader_gpu.rst:1832
+msgid "Bloom layers are additively blended onto a copy of the original surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:1833
+msgid ""
+"Although ``flag_`` is provided as a parameter, the current implementation"
+" uses ``pygame.BLEND_RGB_ADD`` directly."
+msgstr ""
+
+#: ../Shader_gpu.rst:1840
+msgid ""
+"Applies a multi-resolution bloom effect to an image represented by a GPU-"
+"resident CuPy array."
+msgstr ""
+
+#: ../Shader_gpu.rst:1842
+msgid ""
+"The function generates progressively smaller versions of the input image "
+"at x2, x4, x8, and x16 resolutions. A bright-pass filter isolates high-"
+"intensity pixels in each resolution level, and Gaussian blur is applied "
+"to the extracted bright regions to create a glow effect."
+msgstr ""
+
+#: ../Shader_gpu.rst:1844
+msgid ""
+"The processed layers are returned as Pygame surfaces at their respective "
+"downscaled resolutions. They can subsequently be upscaled and blended "
+"with the original image to produce the final bloom effect."
+msgstr ""
+
+#: ../Shader_gpu.rst:1846
+msgid "The number of resolution levels used depends on ``fast_``:"
+msgstr ""
+
+#: ../Shader_gpu.rst:1848
+msgid ""
+"When ``fast_=True``, only the x16 downscaled level is used, reducing "
+"processing time."
+msgstr ""
+
+#: ../Shader_gpu.rst:1849
+msgid ""
+"When ``fast_=False``, the x2, x4, x8, and x16 levels are processed to "
+"produce a richer multi-resolution bloom effect."
+msgstr ""
+
+#: ../Shader_gpu.rst:1881
+msgid ""
+"Three-dimensional CuPy array containing the source image in GPU memory. "
+"The array must use the ``cupy.uint8`` data type."
+msgstr ""
+
+#: ../Shader_gpu.rst:1882
+msgid ""
+"Brightness threshold used by the bright-pass filter. Pixels above this "
+"value contribute to the bloom effect. Valid range: ``[0, 255]``. Defaults"
+" to ``128``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1883
+msgid ""
+"Controls the number of downscaled resolution levels processed. When "
+"``True``, only the x16 level is used. When ``False``, the x2, x4, x8, and"
+" x16 levels are processed. Defaults to ``True``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1884
+msgid ""
+"Pygame blending mode intended for merging the bloom effect layers. "
+"Defaults to ``pygame.BLEND_RGB_ADD``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1885
+msgid ""
+"Reserved for future implementations. This parameter is currently unused "
+"and defaults to ``None``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1891
+msgid ""
+"A tuple containing the processed bloom effect surfaces at the x2, x4, x8,"
+" and x16 downscaling levels, in that order. When ``fast_=True``, only the"
+" x16 level is used."
+msgstr ""
+
+#: ../Shader_gpu.rst:1895
+msgid ""
+"The input image is expected to be a GPU-resident CuPy array with "
+"``uint8`` elements."
+msgstr ""
+
+#: ../Shader_gpu.rst:1896
+msgid ""
+"The bloom effect is generated using progressively smaller image "
+"resolutions."
+msgstr ""
+
+#: ../Shader_gpu.rst:1897
+msgid ""
+"Each resolution level undergoes bright-pass filtering and Gaussian "
+"blurring."
+msgstr ""
+
+#: ../Shader_gpu.rst:1898
+msgid "In fast mode, only the x16 downscaled level is used."
+msgstr ""
+
+#: ../Shader_gpu.rst:1899
+msgid "In normal mode, all four resolution levels are processed."
+msgstr ""
+
+#: ../Shader_gpu.rst:1900
+msgid "The ``mask_`` parameter is currently unused."
+msgstr ""
+
+#: ../Shader_gpu.rst:1901
+msgid ""
+"The ``flag_`` parameter specifies the intended blending mode for "
+"subsequent layer composition."
+msgstr ""
+
+#: ../Shader_gpu.rst:1907
+msgid ""
+"Applies a GPU-accelerated cartoon effect to a Pygame surface by combining"
+" edge detection, median filtering, and color quantization."
+msgstr ""
+
+#: ../Shader_gpu.rst:1909
+msgid ""
+"The processing pipeline uses Sobel edge detection to identify image "
+"boundaries, median filtering to reduce noise while preserving edges, and "
+"color reduction to produce a simplified, posterized appearance."
+msgstr ""
+
+#: ../Shader_gpu.rst:1911
+msgid ""
+"An optional contour effect can be enabled to emphasize detected edges. "
+"The resulting cartoon image is returned as a Pygame surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:1913
+msgid "Supports both 24-bit RGB and 32-bit RGBA input surfaces."
+msgstr ""
+
+#: ../Shader_gpu.rst:1939
+msgid ""
+"Source Pygame surface to process. Supports 24-bit RGB and 32-bit RGBA "
+"formats."
+msgstr ""
+
+#: ../Shader_gpu.rst:1940
+msgid ""
+"Threshold value used by the Sobel edge detection filter. Defaults to "
+"``128``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1941
+msgid ""
+"Kernel size used by the median filter to reduce noise while preserving "
+"image edges. Defaults to ``3``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1942
+msgid ""
+"Number of color levels used for color reduction. Smaller values produce "
+"stronger color simplification and a more posterized appearance. Defaults "
+"to ``8``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1943
+msgid ""
+"Enables or disables contour outlining based on the detected edges. When "
+"``True``, contours are drawn to emphasize image boundaries. Defaults to "
+"``False``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1944
+msgid ""
+"Pygame blending flag used to combine the effect with the original image. "
+"Defaults to ``BLEND_RGB_ADD``.  Available blending modes include:  - "
+"``BLEND_RGB_ADD`` - ``BLEND_RGB_SUB`` - ``BLEND_RGB_MULT`` - "
+"``BLEND_RGB_MAX`` - ``BLEND_RGB_MIN``"
+msgstr ""
+
+#: ../Shader_gpu.rst:1944
+msgid ""
+"Pygame blending flag used to combine the effect with the original image. "
+"Defaults to ``BLEND_RGB_ADD``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1946
+msgid "Available blending modes include:"
+msgstr ""
+
+#: ../Shader_gpu.rst:1948
+msgid "``BLEND_RGB_ADD``"
+msgstr ""
+
+#: ../Shader_gpu.rst:1949
+msgid "``BLEND_RGB_SUB``"
+msgstr ""
+
+#: ../Shader_gpu.rst:1950
+msgid "``BLEND_RGB_MULT``"
+msgstr ""
+
+#: ../Shader_gpu.rst:1951
+msgid "``BLEND_RGB_MAX``"
+msgstr ""
+
+#: ../Shader_gpu.rst:1952
+msgid "``BLEND_RGB_MIN``"
+msgstr ""
+
+#: ../Shader_gpu.rst:1958
+msgid "A Pygame surface containing the processed cartoon effect."
+msgstr ""
+
+#: ../Shader_gpu.rst:1962
+msgid ""
+"The effect combines Sobel edge detection, median filtering, and color "
+"quantization."
+msgstr ""
+
+#: ../Shader_gpu.rst:1963
+msgid "``sobel_threshold_`` controls the edge detection threshold."
+msgstr ""
+
+#: ../Shader_gpu.rst:1964
+msgid "``median_kernel_`` controls the median filtering kernel size."
+msgstr ""
+
+#: ../Shader_gpu.rst:1965
+msgid "``color_`` controls the number of color levels used in the cartoon effect."
+msgstr ""
+
+#: ../Shader_gpu.rst:1966
+msgid "Set ``contour_=True`` to enable contour outlining."
+msgstr ""
+
+#: ../Shader_gpu.rst:1967
+msgid "Supports 24-bit and 32-bit input surfaces."
+msgstr ""
+
+#: ../Shader_gpu.rst:1973
+msgid ""
+"Applies a GPU-accelerated 3x3 sharpening filter to a Pygame surface using"
+" CuPy and ``cupyx.scipy.ndimage.generic_filter()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:1975
+msgid ""
+"The function obtains a three-dimensional RGB pixel view of the input "
+"surface and transfers the image data to GPU memory. The predefined "
+"sharpening kernel is applied independently to the red, green, and blue "
+"channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:1977
+msgid ""
+"The sharpening kernel is selected according to the requested number of "
+"passes:"
+msgstr ""
+
+#: ../Shader_gpu.rst:1979
+msgid ""
+"A single pass uses a stronger sharpening kernel to produce a more "
+"pronounced sharpening effect."
+msgstr ""
+
+#: ../Shader_gpu.rst:1980
+msgid ""
+"Multiple passes use a softer kernel to reduce excessive sharpening and "
+"limit image degradation caused by repeated filtering."
+msgstr ""
+
+#: ../Shader_gpu.rst:1982
+msgid ""
+"Each pass processes all three RGB channels independently. The filtered "
+"pixel values are converted to 8-bit unsigned integers before being stored"
+" in the GPU array."
+msgstr ""
+
+#: ../Shader_gpu.rst:1984
+msgid ""
+"The resulting image is transferred back to CPU memory and used to create "
+"a new 24-bit RGB Pygame surface. The original surface remains unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:2007 ../Shader_gpu.rst:2155
+msgid "Source Pygame surface containing the RGB image to sharpen."
+msgstr ""
+
+#: ../Shader_gpu.rst:2008
+msgid ""
+"Number of sharpening passes to perform. Valid range: ``[1, 10]``. A "
+"single pass uses the stronger sharpening kernel, while multiple passes "
+"use a softer kernel to reduce accumulated sharpening artifacts. Defaults "
+"to ``1``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2014
+msgid ""
+"A new 24-bit RGB Pygame surface containing the sharpened image. The "
+"source surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:2019
+msgid ""
+"If ``repeat`` is zero or greater than ``10``, if the RGB pixel data "
+"cannot be referenced as a three-dimensional array, or if the surface has "
+"zero width or height."
+msgstr ""
+
+#: ../Shader_gpu.rst:2023
+msgid ""
+"Sharpening is performed independently on the red, green, and blue "
+"channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:2024 ../Shader_gpu.rst:2377
+msgid "GPU processing uses CuPy and ``cupyx.scipy.ndimage.generic_filter()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2025
+msgid "The source RGB array has the shape ``(width, height, 3)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2026
+msgid ""
+"Before conversion to bytes for ``pygame.image.frombuffer()``, the "
+"processed array is transposed to ``(height, width, 3)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2029
+msgid ""
+"A maximum of 10 sharpening passes is allowed to limit excessive image "
+"degradation."
+msgstr ""
+
+#: ../Shader_gpu.rst:2035
+msgid ""
+"Executes one GPU-accelerated water ripple simulation step on an RGB "
+"texture by launching the CUDA ``ripple_kernel``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2037
+msgid ""
+"The kernel updates the ripple height field using the previous simulation "
+"state stored in ``previous`` and the current state stored in ``current``."
+" The resulting height variations are used to displace the texture "
+"coordinates of ``texture_array``, generating a distorted image that is "
+"written to ``background_array``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2039
+msgid ""
+"All simulation and image buffers are CuPy arrays residing in GPU memory. "
+"They are passed directly to the CUDA kernel without transferring their "
+"contents back to CPU memory."
+msgstr ""
+
+#: ../Shader_gpu.rst:2041
+msgid ""
+"This function prepares the kernel arguments and launches "
+"``ripple_kernel`` using the supplied CUDA grid and block configuration. "
+"The ripple calculations themselves are performed by the CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:2079
+msgid ""
+"CUDA grid dimensions in ``(grid_x, grid_y)`` format. Specifies the number"
+" of CUDA blocks launched in each dimension."
+msgstr ""
+
+#: ../Shader_gpu.rst:2080
+msgid ""
+"CUDA block dimensions in ``(block_x, block_y)`` format. Specifies the "
+"number of threads per block in each dimension."
+msgstr ""
+
+#: ../Shader_gpu.rst:2081
+msgid "Width of the texture and ripple simulation buffers."
+msgstr ""
+
+#: ../Shader_gpu.rst:2082
+msgid "Height of the texture and ripple simulation buffers."
+msgstr ""
+
+#: ../Shader_gpu.rst:2083
+msgid ""
+"CuPy ``float32`` array containing the previous ripple simulation state. "
+"Expected shape: ``(w, h)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2084
+msgid ""
+"CuPy ``float32`` array containing the current ripple simulation state. "
+"Expected shape: ``(w, h)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2085
+msgid ""
+"CuPy ``uint8`` array containing the source RGB texture used for texture "
+"displacement. Expected shape: ``(w, h, 3)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2086
+msgid ""
+"CuPy ``uint8`` array receiving the RGB image after ripple displacement. "
+"Expected shape: ``(w, h, 3)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2087
+msgid ""
+"Ripple damping coefficient passed directly to ``ripple_kernel``. Controls"
+" how much energy is removed from the simulated wave during each "
+"iteration."
+msgstr ""
+
+#: ../Shader_gpu.rst:2088
+msgid ""
+"Texture displacement coefficient passed directly to ``ripple_kernel``. "
+"Controls the strength of the texture-coordinate displacement produced by "
+"the ripple height field."
+msgstr ""
+
+#: ../Shader_gpu.rst:2094
+msgid ""
+"A tuple containing ``(previous, current)``. These are the same CuPy "
+"arrays supplied as input; no new ripple-state arrays are allocated by "
+"this function."
+msgstr ""
+
+#: ../Shader_gpu.rst:2098
+msgid ""
+"The actual ripple calculations and texture displacement are performed by "
+"the CUDA ``ripple_kernel``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2099
+msgid "All input and output buffers remain in GPU memory during processing."
+msgstr ""
+
+#: ../Shader_gpu.rst:2100
+msgid "The source texture in ``texture_array`` is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:2101
+msgid "The distorted RGB image is written to ``background_array``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2102
+msgid ""
+"The CUDA grid and block dimensions must be compatible with the texture "
+"dimensions and kernel launch requirements."
+msgstr ""
+
+#: ../Shader_gpu.rst:2103
+msgid ""
+"The kernel is launched asynchronously according to the normal CUDA "
+"execution model. No explicit device synchronization is performed before "
+"returning."
+msgstr ""
+
+#: ../Shader_gpu.rst:2104
+msgid ""
+"The returned ripple-state buffers can be used for subsequent simulation "
+"steps, exchanging their roles between iterations as required by the "
+"simulation."
+msgstr ""
+
+#: ../Shader_gpu.rst:2105
+msgid ""
+"This function performs one simulation step only; repeated calls are "
+"required to advance the ripple animation."
+msgstr ""
+
+#: ../Shader_gpu.rst:2111
+msgid ""
+"Applies a GPU-accelerated 5-point sharpening convolution to a Pygame "
+"surface using a custom CUDA ``RawKernel``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2113
+msgid ""
+"The function obtains a three-dimensional RGB pixel view of the source "
+"surface and transfers the image data to GPU memory as a CuPy array. The "
+"source data is converted to ``float32`` before being processed by "
+"``sharpen1_kernel``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2115
+msgid ""
+"Each RGB channel is processed independently using the following 5-point "
+"sharpening stencil::"
+msgstr ""
+
+#: ../Shader_gpu.rst:2121
+msgid ""
+"For each color component, the convolution calculates the sharpened pixel "
+"value as follows::"
+msgstr ""
+
+#: ../Shader_gpu.rst:2125
+msgid ""
+"The CUDA kernel clamps the resulting values to the valid 8-bit image "
+"range ``[0, 255]``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2127
+msgid ""
+"Border pixels are excluded from the convolution because they do not have "
+"all four required neighboring pixels. The destination GPU array is "
+"allocated using ``cupy.empty()``, so border values are not explicitly "
+"initialized by the function."
+msgstr ""
+
+#: ../Shader_gpu.rst:2129
+msgid ""
+"The processed image is transferred back to CPU memory and used to create "
+"a new Pygame surface. The original surface remains unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:2156
+msgid ""
+"CUDA grid dimensions used to launch the RawKernel. Must provide "
+"sufficient coverage for the image dimensions."
+msgstr ""
+
+#: ../Shader_gpu.rst:2157
+msgid ""
+"CUDA block dimensions used to launch the RawKernel. The total number of "
+"threads per block is ``block_x * block_y`` and must comply with the CUDA "
+"hardware limits."
+msgstr ""
+
+#: ../Shader_gpu.rst:2163
+msgid ""
+"A new Pygame surface containing the sharpened RGB image. The original "
+"surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:2168
+msgid ""
+"If the surface pixels cannot be referenced as a three-dimensional array, "
+"or if the surface width or height is zero."
+msgstr ""
+
+#: ../Shader_gpu.rst:2172
+msgid ""
+"GPU processing is performed using a custom CUDA ``RawKernel`` named "
+"``sharpen1_kernel``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2173
+msgid ""
+"The sharpening convolution is applied independently to the red, green, "
+"and blue channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:2174
+msgid ""
+"Source and destination GPU arrays use the logical shape ``(width, height,"
+" 3)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2175
+msgid ""
+"Each pixel contains three consecutive floating-point values representing "
+"red, green, and blue."
+msgstr ""
+
+#: ../Shader_gpu.rst:2176
+msgid "Source pixel data is converted to ``float32`` before convolution."
+msgstr ""
+
+#: ../Shader_gpu.rst:2177
+msgid "The CUDA kernel clamps the output values to the 8-bit range ``[0, 255]``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2178
+msgid ""
+"Border pixels are not processed by the convolution and are not explicitly"
+" initialized in the destination array."
+msgstr ""
+
+#: ../Shader_gpu.rst:2179
+msgid ""
+"The CUDA grid and block dimensions must provide sufficient image coverage"
+" and comply with device launch limits."
+msgstr ""
+
+#: ../Shader_gpu.rst:2186
+msgid ""
+"Applies a GPU-accelerated mirroring effect to a Pygame surface using a "
+"CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:2188
+msgid ""
+"The function obtains a three-dimensional pixel view of the source surface"
+" and transfers the pixel data to GPU memory. The mirroring operation is "
+"then performed by the CUDA kernel using the supplied grid and block "
+"dimensions."
+msgstr ""
+
+#: ../Shader_gpu.rst:2190
+msgid ""
+"Supports 24-bit RGB and 32-bit RGB/RGBA pixel formats (3 or 4 bytes per "
+"pixel)."
+msgstr ""
+
+#: ../Shader_gpu.rst:2192
+msgid ""
+"The processed image is returned as a Pygame surface containing the "
+"mirrored result."
+msgstr ""
+
+#: ../Shader_gpu.rst:2223
+msgid ""
+"Source Pygame surface whose pixel data will be mirrored. Supports 24-bit "
+"and 32-bit pixel formats (3 or 4 bytes per pixel)."
+msgstr ""
+
+#: ../Shader_gpu.rst:2224
+msgid ""
+"CUDA grid dimensions specified as ``(x, y)``. Must contain exactly two "
+"elements."
+msgstr ""
+
+#: ../Shader_gpu.rst:2225
+msgid ""
+"CUDA block dimensions specified as ``(x, y)``. Must contain exactly two "
+"elements."
+msgstr ""
+
+#: ../Shader_gpu.rst:2226
+msgid ""
+"Selects the pixel format handling used by the GPU implementation. "
+"Defaults to ``False`` (``0``)."
+msgstr ""
+
+#: ../Shader_gpu.rst:2232
+msgid "A Pygame surface containing the mirrored image."
+msgstr ""
+
+#: ../Shader_gpu.rst:2236
+msgid ""
+"If ``surface_`` is not a ``pygame.Surface`` instance, or if ``grid_`` or "
+"``block_`` is not a tuple containing exactly two elements."
+msgstr ""
+
+#: ../Shader_gpu.rst:2237
+msgid ""
+"If the surface does not use 3 or 4 bytes per pixel, if ``grid_`` or "
+"``block_`` is ``None``, if the pixel buffer cannot be referenced as a "
+"three-dimensional array, or if the surface has zero width or height."
+msgstr ""
+
+#: ../Shader_gpu.rst:2241
+msgid "Pixel data is transferred to GPU memory before processing."
+msgstr ""
+
+#: ../Shader_gpu.rst:2242
+msgid "The mirroring operation is performed by a CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:2243
+msgid ""
+"The CUDA grid and block dimensions must be compatible with the image "
+"dimensions and kernel launch requirements."
+msgstr ""
+
+#: ../Shader_gpu.rst:2244
+msgid ""
+"The ``format_`` parameter controls pixel format handling in the GPU "
+"implementation."
+msgstr ""
+
+#: ../Shader_gpu.rst:2245
+msgid "Supports both 24-bit RGB and 32-bit RGB/RGBA input surfaces."
+msgstr ""
+
+#: ../Shader_gpu.rst:2251
+msgid ""
+"Adjusts the colour saturation of a Pygame surface using GPU acceleration "
+"and CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:2253
+msgid ""
+"The function obtains a three-dimensional pixel view of the source surface"
+" using Pygame's ``get_view('3')`` interface and transfers the RGB pixel "
+"data to GPU memory."
+msgstr ""
+
+#: ../Shader_gpu.rst:2255
+msgid ""
+"Saturation adjustment is performed in HSV colour space by the GPU "
+"implementation. The RGB image is converted to HSV, the saturation "
+"component is modified according to ``val_``, and the resulting HSV values"
+" are converted back to RGB using ``saturation_cupy()`` and "
+"``saturation_kernel``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2257
+msgid "The processed image is returned as a new 24-bit RGB Pygame surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:2296
+msgid ""
+"Source Pygame surface to process. Its pixel buffer must be accessible "
+"through ``get_view('3')``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2297
+msgid ""
+"CUDA grid dimensions used by the saturation kernel. Must provide "
+"sufficient thread coverage to process the entire image."
+msgstr ""
+
+#: ../Shader_gpu.rst:2298
+msgid ""
+"CUDA thread-block dimensions used by the saturation kernel. The total "
+"number of threads per block is ``block_x * block_y`` and must comply with"
+" CUDA hardware limits."
+msgstr ""
+
+#: ../Shader_gpu.rst:2299
+msgid ""
+"Saturation adjustment value in the range ``[-1.0, 1.0]``.  - ``-1.0``: "
+"Completely removes saturation, producing a grayscale image. - ``0.0``: "
+"Leaves the original saturation unchanged. - ``1.0``: Increases saturation"
+" to the maximum allowed value.  Defaults to ``1.0``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2299
+msgid "Saturation adjustment value in the range ``[-1.0, 1.0]``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2301
+msgid "``-1.0``: Completely removes saturation, producing a grayscale image."
+msgstr ""
+
+#: ../Shader_gpu.rst:2302
+msgid "``0.0``: Leaves the original saturation unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:2303
+msgid "``1.0``: Increases saturation to the maximum allowed value."
+msgstr ""
+
+#: ../Shader_gpu.rst:2305
+msgid "Defaults to ``1.0``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2311
+msgid "A new 24-bit RGB Pygame surface containing the saturation-adjusted image."
+msgstr ""
+
+#: ../Shader_gpu.rst:2316
+msgid ""
+"If the surface pixel buffer cannot be referenced as a three-dimensional "
+"array, if the surface width or height is zero, or if ``val_`` is outside "
+"the range ``[-1.0, 1.0]``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2320
+msgid "Saturation adjustment is performed in HSV colour space."
+msgstr ""
+
+#: ../Shader_gpu.rst:2321
+msgid ""
+"RGB-to-HSV conversion, saturation modification, and HSV-to-RGB conversion"
+" are performed on the GPU."
+msgstr ""
+
+#: ../Shader_gpu.rst:2322
+msgid ""
+"GPU processing uses CuPy and the ``saturation_kernel`` CUDA "
+"implementation."
+msgstr ""
+
+#: ../Shader_gpu.rst:2323
+msgid ""
+"The CUDA grid and block dimensions must provide sufficient coverage for "
+"the image and comply with device launch limits."
+msgstr ""
+
+#: ../Shader_gpu.rst:2324
+msgid "The output is always a new 24-bit RGB Pygame surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:2330
+msgid "Applies a GPU-accelerated bilateral filter to a Pygame surface using CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:2332
+msgid ""
+"The function obtains a three-dimensional RGB pixel view of the source "
+"surface and transfers the image data to a contiguous CuPy array in GPU "
+"memory."
+msgstr ""
+
+#: ../Shader_gpu.rst:2334
+msgid ""
+"The bilateral filter is applied independently to the red, green, and blue"
+" channels using ``bilateral_cupy()`` and the custom ``bilateral_kernel`` "
+"through ``cupyx.scipy.ndimage.generic_filter()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2336
+msgid ""
+"Unlike a conventional Gaussian blur, bilateral filtering performs edge-"
+"preserving smoothing by considering both the spatial distance between "
+"neighbouring pixels and their intensity differences. This reduces image "
+"noise while helping preserve important edges and boundaries."
+msgstr ""
+
+#: ../Shader_gpu.rst:2338
+msgid ""
+"The filtered image is converted back to 8-bit RGB data and returned as a "
+"new 24-bit RGB Pygame surface. The original surface remains unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:2361
+msgid ""
+"Source Pygame surface to process. Supports 24-bit RGB and 32-bit RGBA "
+"pixel formats (3 or 4 bytes per pixel)."
+msgstr ""
+
+#: ../Shader_gpu.rst:2362
+msgid ""
+"Size of the filtering neighbourhood used by the bilateral filter. Must be"
+" greater than zero. Larger values increase the neighbourhood considered "
+"during filtering."
+msgstr ""
+
+#: ../Shader_gpu.rst:2368
+msgid ""
+"A new 24-bit RGB Pygame surface containing the bilateral-filtered image. "
+"The source surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:2373
+msgid ""
+"If the surface does not use a 24-bit or 32-bit pixel format, if its width"
+" or height is zero, if its pixel data cannot be referenced through a "
+"three-dimensional buffer, or if ``kernel_size_`` is less than or equal to"
+" zero."
+msgstr ""
+
+#: ../Shader_gpu.rst:2378
+msgid ""
+"The bilateral filter is applied independently to the red, green, and blue"
+" channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:2379
+msgid ""
+"Both spatial distance and pixel intensity differences influence the "
+"filtering operation."
+msgstr ""
+
+#: ../Shader_gpu.rst:2380
+msgid ""
+"Edge-preserving smoothing helps reduce noise without excessively blurring"
+" image boundaries."
+msgstr ""
+
+#: ../Shader_gpu.rst:2389
+msgid ""
+"Applies a GPU-accelerated 3x3 emboss convolution to a Pygame surface "
+"using CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:2391
+msgid ""
+"The function obtains a three-dimensional pixel view of the source surface"
+" and transfers the RGB pixel data to a contiguous CuPy array in GPU "
+"memory. The image is then processed by ``emboss3x3_cupy()`` using the "
+"predefined 3x3 emboss convolution kernel::"
+msgstr ""
+
+#: ../Shader_gpu.rst:2397
+msgid ""
+"Each RGB channel is processed independently. The convolution emphasizes "
+"directional intensity transitions, creating a raised or engraved "
+"appearance that highlights image edges and surface details."
+msgstr ""
+
+#: ../Shader_gpu.rst:2399
+msgid ""
+"The processed image is converted back to 8-bit RGB data and returned as a"
+" new 24-bit Pygame surface. The original surface remains unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:2419
+msgid ""
+"Source Pygame surface containing the image to process. Supports 24-bit "
+"RGB and 32-bit RGBA pixel formats (3 or 4 bytes per pixel)."
+msgstr ""
+
+#: ../Shader_gpu.rst:2425
+msgid ""
+"A new 24-bit RGB Pygame surface containing the embossed image. The source"
+" surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:2430
+msgid ""
+"If the surface does not use a 24-bit or 32-bit pixel format, if its pixel"
+" data cannot be accessed through a three-dimensional buffer, or if its "
+"width or height is zero."
+msgstr ""
+
+#: ../Shader_gpu.rst:2434
+msgid "GPU processing uses CuPy through ``emboss3x3_cupy()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2435
+msgid ""
+"The predefined 3x3 emboss kernel is applied independently to the red, "
+"green, and blue channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:2436
+msgid ""
+"The convolution emphasizes directional intensity transitions to create an"
+" embossed appearance."
+msgstr ""
+
+#: ../Shader_gpu.rst:2445
+msgid ""
+"Applies an intensity-scaled alpha mask to a local RGB image area using "
+"GPU acceleration and CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:2447
+msgid ""
+"The function extracts a rectangular region from ``rgb_array`` centred "
+"around the coordinates ``(x, y)`` and applies the corresponding region of"
+" ``mask_alpha`` to the RGB channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:2449
+msgid ""
+"The source RGB image must use the layout ``(height, width, 3)``, where "
+"axis 0 represents the vertical coordinate (Y), axis 1 represents the "
+"horizontal coordinate (X), and axis 2 contains the RGB channels. The "
+"alpha mask must use the layout ``(height, width)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2451
+msgid ""
+"Mask values are multiplied by ``ONE_255 * intensity`` to calculate an "
+"intensity factor. This factor is then applied independently to each RGB "
+"channel. The resulting pixel values are clamped to the valid 8-bit range "
+"``[0, 255]`` and converted to ``uint8``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2453
+msgid ""
+"The requested area is automatically clipped when it extends beyond the "
+"image boundaries. Only the portion of the mask that overlaps the source "
+"image is processed."
+msgstr ""
+
+#: ../Shader_gpu.rst:2455
+msgid ""
+"If ``x`` or ``y`` lies outside the source image, the function returns an "
+"empty Pygame surface with ``SRCALPHA``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2491
+msgid "X-coordinate of the centre of the requested area in the source image."
+msgstr ""
+
+#: ../Shader_gpu.rst:2492
+msgid "Y-coordinate of the centre of the requested area in the source image."
+msgstr ""
+
+#: ../Shader_gpu.rst:2493
+msgid ""
+"Three-dimensional CuPy array containing the source RGB image. Must use "
+"the layout ``(height, width, 3)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2494
+msgid ""
+"Two-dimensional CuPy array containing the alpha/intensity mask. Must use "
+"the layout ``(height, width)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2495
+msgid ""
+"Scaling factor applied to the alpha mask. The current implementation "
+"requires a value greater than zero. Defaults to ``1.0``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2496
+msgid ""
+"Three-element RGB colour array. Defaults to a contiguous ``float32`` CuPy"
+" array containing ``[128.0, 128.0, 128.0]``. This parameter is retained "
+"for API compatibility but is not currently used by the implementation."
+msgstr ""
+
+#: ../Shader_gpu.rst:2502
+msgid "Returns a tuple containing ``(surface, width, height)``:"
+msgstr ""
+
+#: ../Shader_gpu.rst:2504
+msgid ""
+"``surface``: A 24-bit RGB Pygame surface containing the processed image "
+"area."
+msgstr ""
+
+#: ../Shader_gpu.rst:2505
+msgid "``width``: Actual width of the processed area after clipping."
+msgstr ""
+
+#: ../Shader_gpu.rst:2506
+msgid "``height``: Actual height of the processed area after clipping."
+msgstr ""
+
+#: ../Shader_gpu.rst:2508
+msgid ""
+"If the requested centre coordinates are outside the source image, an "
+"empty Pygame surface with ``SRCALPHA`` is returned."
+msgstr ""
+
+#: ../Shader_gpu.rst:2512
+msgid "If ``rgb_array`` or ``mask_alpha`` is not a CuPy ndarray."
+msgstr ""
+
+#: ../Shader_gpu.rst:2513
+msgid ""
+"If ``intensity`` is less than or equal to zero, or if the dimensions of "
+"the supplied arrays cannot be determined."
+msgstr ""
+
+#: ../Shader_gpu.rst:2517
+msgid "GPU processing uses CuPy arrays."
+msgstr ""
+
+#: ../Shader_gpu.rst:2518
+msgid ""
+"The source RGB array uses ``(height, width, 3)`` layout, not Pygame's "
+"conventional ``(width, height, channels)`` surfarray layout."
+msgstr ""
+
+#: ../Shader_gpu.rst:2519
+msgid "The alpha mask uses a two-dimensional ``(height, width)`` layout."
+msgstr ""
+
+#: ../Shader_gpu.rst:2520
+msgid "The mask is applied independently to the three RGB channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:2521
+msgid "Pixel values are clamped to ``[0, 255]`` before conversion to ``uint8``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2522
+msgid ""
+"Areas extending beyond the source image boundaries are automatically "
+"clipped."
+msgstr ""
+
+#: ../Shader_gpu.rst:2523
+msgid "The ``color`` parameter is currently unused."
+msgstr ""
+
+#: ../Shader_gpu.rst:2529
+msgid ""
+"Adjusts the brightness of a Pygame surface using GPU acceleration and "
+"CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:2531
+msgid ""
+"The function obtains a three-dimensional pixel view of the source surface"
+" and transfers the pixel data to a CuPy array in GPU memory. The image "
+"data is converted to single-precision floating-point values before being "
+"processed by the CUDA brightness kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:2533
+msgid ""
+"Brightness adjustment is performed in HSL colour space. The "
+"``brightness_factor`` modifies the lightness component while preserving "
+"hue and saturation for chromatic pixels. Achromatic pixels are handled "
+"directly by the CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:2535
+msgid "The brightness factor is restricted to the range ``[-1.0, 1.0]``:"
+msgstr ""
+
+#: ../Shader_gpu.rst:2537
+msgid "``-1.0``: Maximum decrease in lightness."
+msgstr ""
+
+#: ../Shader_gpu.rst:2538
+msgid "``0.0``: No brightness adjustment."
+msgstr ""
+
+#: ../Shader_gpu.rst:2539
+msgid "``1.0``: Maximum increase in lightness."
+msgstr ""
+
+#: ../Shader_gpu.rst:2541
+msgid "The processed image is returned as a Pygame surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:2582
+msgid ""
+"Amount by which the image lightness is adjusted. Valid range is ``[-1.0, "
+"1.0]``. Negative values decrease lightness, positive values increase it, "
+"and zero leaves the image unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:2583
+msgid ""
+"CUDA grid dimensions used to launch the brightness kernel. Must provide "
+"sufficient thread coverage for the image."
+msgstr ""
+
+#: ../Shader_gpu.rst:2584
+msgid ""
+"CUDA thread-block dimensions used to launch the brightness kernel. Must "
+"comply with CUDA hardware thread and block limits."
+msgstr ""
+
+#: ../Shader_gpu.rst:2590
+msgid "A Pygame surface containing the brightness-adjusted image."
+msgstr ""
+
+#: ../Shader_gpu.rst:2595
+msgid ""
+"If the surface does not use 3 or 4 bytes per pixel, if its pixel buffer "
+"cannot be exposed as a three-dimensional array, if its width or height is"
+" zero, or if ``brightness_factor`` is outside the range ``[-1.0, 1.0]``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2599
+msgid "GPU processing uses CuPy and a CUDA brightness kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:2600
+msgid ""
+"Pixel data is converted to single-precision floating-point values before "
+"processing."
+msgstr ""
+
+#: ../Shader_gpu.rst:2601
+msgid ""
+"Brightness adjustment is performed in HSL colour space by modifying the "
+"lightness component."
+msgstr ""
+
+#: ../Shader_gpu.rst:2602
+msgid "Hue and saturation are preserved for chromatic pixels."
+msgstr ""
+
+#: ../Shader_gpu.rst:2603
+msgid "Achromatic pixels are processed directly by the CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:2604
+msgid ""
+"The CUDA grid and block dimensions must be compatible with the image "
+"dimensions and device launch limits."
+msgstr ""
+
+#: ../Shader_gpu.rst:2605
+msgid "Supports both 24-bit and 32-bit input surfaces."
+msgstr ""
+
+#: ../Shader_gpu.rst:2611
+msgid ""
+"Applies a GPU-accelerated hue rotation to a Pygame surface using CuPy and"
+" a CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:2613
+msgid ""
+"The function obtains a three-dimensional RGB pixel view of the source "
+"surface and transfers the image data to GPU memory as a single-precision "
+"floating-point CuPy array."
+msgstr ""
+
+#: ../Shader_gpu.rst:2615
+msgid ""
+"The RGB channels are processed by ``hsl_cupy()``, which converts each "
+"pixel from RGB to HSL colour space, applies the requested hue rotation, "
+"and converts the resulting values back to RGB."
+msgstr ""
+
+#: ../Shader_gpu.rst:2617
+msgid "The hue rotation is specified in normalized HSL units using ``val_``:"
+msgstr ""
+
+#: ../Shader_gpu.rst:2619
+msgid "``0.0``: No hue rotation."
+msgstr ""
+
+#: ../Shader_gpu.rst:2620
+msgid "``0.5``: Half a rotation (180 degrees)."
+msgstr ""
+
+#: ../Shader_gpu.rst:2621
+msgid "``1.0``: Complete rotation (360 degrees), returning to the original hue."
+msgstr ""
+
+#: ../Shader_gpu.rst:2623
+msgid ""
+"After GPU processing, the image is converted back to 8-bit RGB data and "
+"returned as a new Pygame surface. The original surface remains unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:2625 ../Shader_gpu.rst:2835 ../Shader_gpu.rst:2983
+#: ../Shader_gpu.rst:3122 ../Shader_gpu.rst:3393
+msgid "Supports 24-bit RGB and 32-bit RGBA input surfaces."
+msgstr ""
+
+#: ../Shader_gpu.rst:2656
+msgid ""
+"Source Pygame surface containing the RGB image. Supports 24-bit and "
+"32-bit pixel formats."
+msgstr ""
+
+#: ../Shader_gpu.rst:2657
+msgid ""
+"Hue rotation amount in normalized HSL units. Valid range is ``[0.0, "
+"1.0]``, where ``1.0`` represents a complete 360-degree rotation."
+msgstr ""
+
+#: ../Shader_gpu.rst:2658
+msgid ""
+"CUDA grid dimensions expressed as ``(grid_y, grid_x)``. Defaults to "
+"``None``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2659
+msgid ""
+"CUDA thread-block dimensions expressed as ``(block_y, block_x)``. "
+"Defaults to ``None``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2665
+msgid ""
+"A new Pygame surface containing the hue-rotated 24-bit RGB image. The "
+"original surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:2670
+msgid ""
+"If the surface does not use a 24-bit or 32-bit pixel format, if its "
+"dimensions are invalid, if its pixels cannot be exposed as a three-"
+"dimensional RGB array, or if ``val_`` is outside the range ``[0.0, "
+"1.0]``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2674
+msgid "GPU processing uses CuPy and ``hsl_cupy()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2675
+msgid ""
+"RGB-to-HSL conversion, hue rotation, and HSL-to-RGB conversion are "
+"performed on the GPU."
+msgstr ""
+
+#: ../Shader_gpu.rst:2676
+msgid "The input pixel data is transferred as a ``float32`` CuPy array."
+msgstr ""
+
+#: ../Shader_gpu.rst:2677
+msgid "The output is converted back to ``uint8`` RGB data."
+msgstr ""
+
+#: ../Shader_gpu.rst:2679
+msgid ""
+"The output is a new 24-bit RGB surface; the original alpha channel is not"
+" included."
+msgstr ""
+
+#: ../Shader_gpu.rst:2680 ../Shader_gpu.rst:2967
+msgid "CUDA grid and block dimensions are expressed in ``(Y, X)`` order."
+msgstr ""
+
+#: ../Shader_gpu.rst:2686
+msgid ""
+"Applies GPU-accelerated blue-noise ordered dithering to a Pygame surface "
+"using CUDA."
+msgstr ""
+
+#: ../Shader_gpu.rst:2688
+msgid ""
+"The function transfers the source surface pixel data to GPU memory and "
+"processes it using a CUDA blue-noise dithering kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:2690
+msgid ""
+"The two-dimensional blue-noise threshold map determines the dithering "
+"threshold applied to each pixel. Its spatial distribution helps produce a"
+" visually uniform dithering pattern while reducing the structured "
+"patterns commonly associated with conventional ordered dithering."
+msgstr ""
+
+#: ../Shader_gpu.rst:2692
+msgid ""
+"The processed image is converted back into RGB pixel data and returned as"
+" a new Pygame surface. The original surface remains unchanged."
+msgstr ""
+
+#: ../Shader_gpu.rst:2732
+msgid "Source Pygame surface containing the RGB pixel data to process."
+msgstr ""
+
+#: ../Shader_gpu.rst:2733 ../Shader_gpu.rst:3547
+msgid "CUDA grid dimensions expressed as ``(grid_x, grid_y)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2734 ../Shader_gpu.rst:3548
+msgid "CUDA thread-block dimensions expressed as ``(block_x, block_y)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2735
+msgid ""
+"Two-dimensional square blue-noise threshold map used by the CUDA kernel "
+"to determine the dithering threshold for each pixel. The array must "
+"contain unsigned 8-bit values."
+msgstr ""
+
+#: ../Shader_gpu.rst:2741
+msgid ""
+"A new Pygame surface containing the blue-noise dithered RGB image. The "
+"original surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:2745
+msgid ""
+"If the CUDA parameters or Pygame pixel view cannot be created, or if the "
+"blue-noise threshold map is not square."
+msgstr ""
+
+#: ../Shader_gpu.rst:2749
+msgid "Dithering is performed on the GPU using a CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:2750
+msgid "The blue-noise map must be a two-dimensional square array."
+msgstr ""
+
+#: ../Shader_gpu.rst:2751
+msgid ""
+"The map supplies spatially distributed thresholds for the dithering "
+"operation."
+msgstr ""
+
+#: ../Shader_gpu.rst:2752 ../Shader_gpu.rst:2818
+msgid "CUDA grid and block dimensions are expressed in ``(X, Y)`` order."
+msgstr ""
+
+#: ../Shader_gpu.rst:2753
+msgid "The processed image is returned as a new Pygame RGB surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:2759
+msgid ""
+"Applies GPU-accelerated 4x4 Bayer ordered dithering to a Pygame surface "
+"using CUDA and CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:2761
+msgid ""
+"The function obtains a three-dimensional pixel view of the source surface"
+" and transfers the RGB pixel data to GPU memory using CuPy. The pixel "
+"values are converted to ``float32`` before being processed by the Bayer "
+"CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:2763
+msgid ""
+"The 4x4 Bayer threshold matrix determines the intensity adjustment "
+"applied to individual pixels according to their spatial position. This "
+"produces an ordered dithering pattern that simulates additional tonal "
+"detail using spatially distributed pixel intensity variations."
+msgstr ""
+
+#: ../Shader_gpu.rst:2765
+msgid ""
+"After GPU processing, the resulting array is converted back to ``uint8`` "
+"RGB data and transposed into the appropriate layout before being "
+"converted into a new Pygame surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:2797
+msgid "Source Pygame surface containing the image to process."
+msgstr ""
+
+#: ../Shader_gpu.rst:2798
+msgid "CUDA grid dimensions expressed as ``(x, y)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2799
+msgid "CUDA thread-block dimensions expressed as ``(x, y)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2805
+msgid ""
+"A new RGB Pygame surface containing the 4x4 Bayer-dithered image. The "
+"original surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:2809
+msgid "If the supplied surface, grid, or block parameters are invalid."
+msgstr ""
+
+#: ../Shader_gpu.rst:2810
+msgid ""
+"If the Pygame surface pixels cannot be referenced as a three-dimensional "
+"array."
+msgstr ""
+
+#: ../Shader_gpu.rst:2814
+msgid "Uses a fixed 4x4 Bayer ordered dithering matrix."
+msgstr ""
+
+#: ../Shader_gpu.rst:2815
+msgid ""
+"Source RGB pixels are accessed through a Pygame three-dimensional pixel "
+"view."
+msgstr ""
+
+#: ../Shader_gpu.rst:2816
+msgid ""
+"Pixel data is transferred to GPU memory using CuPy and converted to "
+"``float32`` before CUDA processing."
+msgstr ""
+
+#: ../Shader_gpu.rst:2817
+msgid ""
+"The processed GPU array is converted back to ``uint8`` and transposed "
+"before creating the output surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:2819
+msgid "The output is a new RGB Pygame surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:2825
+msgid ""
+"Applies a GPU-accelerated fisheye distortion to a Pygame surface using "
+"CuPy and a CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:2827
+msgid ""
+"The function obtains a three-dimensional RGB pixel view of the source "
+"surface using Pygame's ``get_view('3')`` interface. The pixel data is "
+"transferred to GPU memory as a CuPy array and made contiguous before "
+"being processed by the CUDA fisheye kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:2829
+msgid ""
+"The CUDA kernel calculates the radial distance of each pixel from the "
+"image centre, applies the fisheye transformation controlled by ``focal`` "
+"and ``focal_texture``, and samples the corresponding RGB pixel from the "
+"source image."
+msgstr ""
+
+#: ../Shader_gpu.rst:2831
+msgid ""
+"The ``focal`` parameter controls the strength of the radial distortion, "
+"while ``focal_texture`` scales the transformed radial coordinates "
+"relative to the normalized texture boundary."
+msgstr ""
+
+#: ../Shader_gpu.rst:2868
+msgid ""
+"Controls the strength of the radial fisheye distortion. Increasing this "
+"value increases the radial displacement applied by the transformation. "
+"Positive values are recommended; the useful range depends on "
+"``focal_texture`` and the desired distortion."
+msgstr ""
+
+#: ../Shader_gpu.rst:2869
+msgid ""
+"Scales the radial position produced by the fisheye transformation. "
+"Increasing this value causes transformed coordinates to reach the "
+"normalized texture boundary more quickly. Positive values are "
+"recommended; the useful range depends on ``focal`` and the desired image "
+"coverage."
+msgstr ""
+
+#: ../Shader_gpu.rst:2870
+msgid ""
+"CUDA grid dimensions used to distribute the image-processing workload "
+"across the GPU."
+msgstr ""
+
+#: ../Shader_gpu.rst:2871
+msgid ""
+"CUDA thread-block dimensions specifying the number of CUDA threads "
+"assigned to each block. The total number of threads must comply with GPU "
+"hardware limits."
+msgstr ""
+
+#: ../Shader_gpu.rst:2877
+msgid ""
+"A new 24-bit RGB Pygame surface containing the fisheye-transformed image."
+" The original surface is not modified."
+msgstr ""
+
+#: ../Shader_gpu.rst:2882
+msgid ""
+"If the surface does not use 3 or 4 bytes per pixel, or if its pixel data "
+"cannot be accessed as a three-dimensional array."
+msgstr ""
+
+#: ../Shader_gpu.rst:2886
+msgid "GPU processing uses CuPy and a CUDA fisheye kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:2887
+msgid ""
+"The source pixels are accessed through Pygame's ``get_view('3')`` "
+"interface."
+msgstr ""
+
+#: ../Shader_gpu.rst:2888
+msgid ""
+"The pixel data is transferred to GPU memory and made contiguous before "
+"CUDA processing."
+msgstr ""
+
+#: ../Shader_gpu.rst:2889
+msgid ""
+"The transformation calculates radial distances relative to the image "
+"centre."
+msgstr ""
+
+#: ../Shader_gpu.rst:2890
+msgid ""
+"``focal`` and ``focal_texture`` jointly control the distortion and "
+"texture sampling behaviour."
+msgstr ""
+
+#: ../Shader_gpu.rst:2891
+msgid ""
+"The CUDA grid and block dimensions should be selected according to the "
+"image dimensions and GPU capabilities."
+msgstr ""
+
+#: ../Shader_gpu.rst:2893
+msgid ""
+"The output is always a new 24-bit RGB surface; the original alpha channel"
+" is not included."
+msgstr ""
+
+#: ../Shader_gpu.rst:2899
+msgid ""
+"Applies a GPU-accelerated swirl distortion effect to a Pygame surface "
+"using CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:2901
+msgid ""
+"The function obtains a three-dimensional pixel view of the source surface"
+" through Pygame's ``get_view('3')`` interface and transfers the pixel "
+"data to GPU memory as a contiguous CuPy array."
+msgstr ""
+
+#: ../Shader_gpu.rst:2903
+msgid ""
+"The swirl transformation is performed by ``swirl_cupy()``, which applies "
+"a radial rotation around the specified centre coordinates. The rotation "
+"angle is controlled by ``rad`` and determines the intensity of the "
+"distortion. Pixels are rotated according to their distance from the swirl"
+" centre, producing a circular twisting effect around that point."
+msgstr ""
+
+#: ../Shader_gpu.rst:2905
+msgid "Supports input surfaces using 3 or 4 bytes per pixel."
+msgstr ""
+
+#: ../Shader_gpu.rst:2942
+msgid ""
+"Source Pygame surface containing the image to process. Supports pixel "
+"formats using 3 or 4 bytes per pixel."
+msgstr ""
+
+#: ../Shader_gpu.rst:2943
+msgid ""
+"Swirl rotation angle in radians. Controls the intensity of the distortion"
+" applied around the swirl centre."
+msgstr ""
+
+#: ../Shader_gpu.rst:2944
+msgid ""
+"CUDA grid dimensions passed to the GPU implementation, expressed as "
+"``(grid_y, grid_x)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2945
+msgid ""
+"CUDA thread-block dimensions passed to the GPU implementation, expressed "
+"as ``(block_y, block_x)``. The total number of threads per block must "
+"comply with CUDA device limits."
+msgstr ""
+
+#: ../Shader_gpu.rst:2946
+msgid "X-coordinate of the swirl centre in the source image."
+msgstr ""
+
+#: ../Shader_gpu.rst:2947
+msgid "Y-coordinate of the swirl centre in the source image."
+msgstr ""
+
+#: ../Shader_gpu.rst:2953
+msgid ""
+"A Pygame-compatible image result returned by ``swirl_cupy()`` after the "
+"swirl transformation has been applied."
+msgstr ""
+
+#: ../Shader_gpu.rst:2958
+msgid ""
+"If the surface does not use 3 or 4 bytes per pixel, or if its pixel data "
+"cannot be referenced as a three-dimensional array."
+msgstr ""
+
+#: ../Shader_gpu.rst:2962
+msgid "GPU processing uses CuPy and ``swirl_cupy()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2963
+msgid "Source pixels are accessed through Pygame's ``get_view('3')`` interface."
+msgstr ""
+
+#: ../Shader_gpu.rst:2964
+msgid ""
+"``cupy.ascontiguousarray()`` ensures that the GPU pixel array has "
+"contiguous memory before processing."
+msgstr ""
+
+#: ../Shader_gpu.rst:2965
+msgid ""
+"The swirl transformation applies radial rotation around ``(centre_x, "
+"centre_y)``."
+msgstr ""
+
+#: ../Shader_gpu.rst:2966
+msgid "The ``rad`` parameter controls the rotation angle in radians."
+msgstr ""
+
+#: ../Shader_gpu.rst:2973
+msgid ""
+"Applies a GPU-accelerated wave distortion effect to a Pygame surface "
+"using CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:2975
+msgid ""
+"The function obtains a three-dimensional pixel view of the source surface"
+" and transfers the image data to GPU memory as a CuPy array. The wave "
+"transformation is then performed by ``wave_cupy()``, which generates a "
+"continuously variable displacement across the image."
+msgstr ""
+
+#: ../Shader_gpu.rst:2977
+msgid ""
+"The wave phase is controlled by ``rad_``. Changing this value between "
+"successive calls produces an animated wave effect."
+msgstr ""
+
+#: ../Shader_gpu.rst:2979
+msgid ""
+"The ``size_`` parameter controls the displacement magnitude. For a "
+"realistic-looking wave effect, values below 15 are recommended."
+msgstr ""
+
+#: ../Shader_gpu.rst:2981
+msgid ""
+"The resulting image can optionally be enlarged slightly to hide texture "
+"wrap-around along the left and bottom borders when displaced coordinates "
+"sample pixels outside the original image boundaries."
+msgstr ""
+
+#: ../Shader_gpu.rst:3020
+msgid ""
+"Source Pygame surface containing the image to process. Supports 24-bit "
+"and 32-bit pixel formats."
+msgstr ""
+
+#: ../Shader_gpu.rst:3021
+msgid ""
+"Wave phase or angle in radians. Incrementing this value between "
+"successive calls produces an animated wave effect."
+msgstr ""
+
+#: ../Shader_gpu.rst:3022
+msgid ""
+"Controls the wave displacement size. Values below 15 are recommended for "
+"a realistic wave effect."
+msgstr ""
+
+#: ../Shader_gpu.rst:3023
+msgid ""
+"CUDA grid dimensions, typically expressed as ``(grid_y, grid_x)``. The "
+"configuration must be compatible with the processed image dimensions and "
+"CUDA block configuration."
+msgstr ""
+
+#: ../Shader_gpu.rst:3024
+msgid ""
+"CUDA thread-block dimensions, typically expressed as ``(block_y, "
+"block_x)``. The product of ``block_y`` and ``block_x`` must not exceed "
+"the maximum number of threads supported by the CUDA device. For example, "
+"``(32, 32)`` uses 1024 threads per block."
+msgstr ""
+
+#: ../Shader_gpu.rst:3030
+msgid "A Pygame surface containing the GPU-generated wave distortion."
+msgstr ""
+
+#: ../Shader_gpu.rst:3034
+msgid "GPU processing uses CuPy and ``wave_cupy()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3035
+msgid "Source pixels are accessed through a three-dimensional Pygame pixel view."
+msgstr ""
+
+#: ../Shader_gpu.rst:3036
+msgid "The wave phase can be varied between calls to create animation."
+msgstr ""
+
+#: ../Shader_gpu.rst:3037
+msgid "The ``size_`` parameter controls the displacement magnitude."
+msgstr ""
+
+#: ../Shader_gpu.rst:3038
+msgid ""
+"The output may be enlarged slightly to conceal texture wrap-around along "
+"the left and bottom borders."
+msgstr ""
+
+#: ../Shader_gpu.rst:3039
+msgid ""
+"CUDA grid and block dimensions are typically expressed in ``(Y, X)`` "
+"order."
+msgstr ""
+
+#: ../Shader_gpu.rst:3045
+msgid ""
+"Applies a CUDA-accelerated chromatic displacement effect to a Pygame "
+"surface using CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:3047
+msgid ""
+"The effect creates color separation by applying horizontal and vertical "
+"displacement to the RGB channels. The displacement strength is controlled"
+" by ``delta_x``, ``delta_y``, and ``fx``, while ``zoom`` controls the "
+"scale of the processed image."
+msgstr ""
+
+#: ../Shader_gpu.rst:3049
+msgid ""
+"The function exposes the input surface pixels as a three-dimensional "
+"array and transfers them to GPU memory as a CuPy array. The chromatic "
+"transformation is then performed by ``chromatic_cupy()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3051
+msgid ""
+"Supports 24-bit RGB and 32-bit RGBA input surfaces. The processing "
+"pipeline returns a new 24-bit RGB Pygame surface containing the resulting"
+" image."
+msgstr ""
+
+#: ../Shader_gpu.rst:3081 ../Shader_gpu.rst:3217
+msgid "Input Pygame surface to process. Must use either 3 or 4 bytes per pixel."
+msgstr ""
+
+#: ../Shader_gpu.rst:3082
+msgid ""
+"Horizontal displacement applied to the chromatic effect. The value is "
+"normalized to the image width before GPU processing."
+msgstr ""
+
+#: ../Shader_gpu.rst:3083
+msgid ""
+"Vertical displacement applied to the chromatic effect. The value is "
+"normalized to the image height before GPU processing."
+msgstr ""
+
+#: ../Shader_gpu.rst:3084 ../Shader_gpu.rst:3220 ../Shader_gpu.rst:3289
+msgid ""
+"CUDA grid dimensions defining the number of thread blocks used for "
+"parallel processing."
+msgstr ""
+
+#: ../Shader_gpu.rst:3085
+msgid ""
+"CUDA block dimensions defining the number of threads in each block. The "
+"product of ``block_x`` and ``block_y`` must not exceed the CUDA device's "
+"maximum threads per block."
+msgstr ""
+
+#: ../Shader_gpu.rst:3086
+msgid ""
+"Zoom factor controlling the scale of the processed image. Must be greater"
+" than ``0.0`` and less than or equal to ``1.0``. Defaults to ``0.999``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3087
+msgid ""
+"Chromatic displacement intensity controlling the strength of RGB channel "
+"separation. Must be in the range ``[0.0, 0.2]``. Defaults to ``0.05``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3093
+msgid ""
+"A new 24-bit RGB Pygame surface containing the chromatic displacement "
+"effect."
+msgstr ""
+
+#: ../Shader_gpu.rst:3097 ../Shader_gpu.rst:3164 ../Shader_gpu.rst:3232
+#: ../Shader_gpu.rst:3370 ../Shader_gpu.rst:3434
+msgid "If ``surface_`` is not a ``pygame.Surface``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3098 ../Shader_gpu.rst:3233
+msgid "If the surface does not use 3 or 4 bytes per pixel."
+msgstr ""
+
+#: ../Shader_gpu.rst:3099 ../Shader_gpu.rst:3234 ../Shader_gpu.rst:3372
+#: ../Shader_gpu.rst:3436
+msgid "If the surface width or height is zero."
+msgstr ""
+
+#: ../Shader_gpu.rst:3100
+msgid "If ``delta_x`` or ``delta_y`` is negative."
+msgstr ""
+
+#: ../Shader_gpu.rst:3101 ../Shader_gpu.rst:3235
+msgid "If ``zoom`` is outside the range ``(0.0, 1.0]``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3102
+msgid "If ``fx`` is outside the range ``[0.0, 0.2]``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3103 ../Shader_gpu.rst:3236
+msgid "If the surface pixel data cannot be exposed as a three-dimensional array."
+msgstr ""
+
+#: ../Shader_gpu.rst:3107
+msgid ""
+"The chromatic transformation is performed on the GPU using CuPy and "
+"``chromatic_cupy()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3108
+msgid ""
+"Horizontal and vertical displacement values are normalized to the input "
+"image dimensions."
+msgstr ""
+
+#: ../Shader_gpu.rst:3109 ../Shader_gpu.rst:3243
+msgid ""
+"The output is a 24-bit RGB surface, regardless of whether the input is "
+"24-bit or 32-bit."
+msgstr ""
+
+#: ../Shader_gpu.rst:3110
+msgid ""
+"CUDA grid and block dimensions must be compatible with the image "
+"dimensions and the device's execution limits."
+msgstr ""
+
+#: ../Shader_gpu.rst:3116
+msgid ""
+"Applies a GPU-accelerated RGB channel split effect to a Pygame surface "
+"using CuPy and a CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:3118
+msgid ""
+"The function exposes the input surface pixels as a three-dimensional "
+"array and transfers the pixel data to GPU memory through CuPy. The CUDA "
+"kernel then applies independent spatial displacements to the individual "
+"color channels, producing a chromatic aberration or RGB-split effect."
+msgstr ""
+
+#: ../Shader_gpu.rst:3120
+msgid ""
+"The displacement values are reduced modulo the original image dimensions "
+"before being passed to the CUDA implementation. This keeps the resulting "
+"offsets within the image dimensions."
+msgstr ""
+
+#: ../Shader_gpu.rst:3150
+msgid ""
+"Input Pygame surface containing the image to process. Supports 24-bit RGB"
+" and 32-bit RGBA formats."
+msgstr ""
+
+#: ../Shader_gpu.rst:3151
+msgid ""
+"Horizontal displacement applied to the color channels, measured in "
+"pixels. Must be greater than zero."
+msgstr ""
+
+#: ../Shader_gpu.rst:3152
+msgid ""
+"Vertical displacement applied to the color channels, measured in pixels. "
+"Must be greater than zero."
+msgstr ""
+
+#: ../Shader_gpu.rst:3153
+msgid ""
+"CUDA grid dimensions used to launch the GPU kernel. The configuration "
+"should be compatible with the image dimensions and target GPU."
+msgstr ""
+
+#: ../Shader_gpu.rst:3154
+msgid ""
+"CUDA block dimensions used to launch the GPU kernel. The configuration "
+"must respect the target GPU's execution limits."
+msgstr ""
+
+#: ../Shader_gpu.rst:3160
+msgid "A new Pygame surface containing the RGB channel split effect."
+msgstr ""
+
+#: ../Shader_gpu.rst:3165
+msgid "If the input surface does not use 3 or 4 bytes per pixel."
+msgstr ""
+
+#: ../Shader_gpu.rst:3166
+msgid "If the input surface has a zero width or height."
+msgstr ""
+
+#: ../Shader_gpu.rst:3167
+msgid "If ``delta_x`` or ``delta_y`` is less than or equal to zero."
+msgstr ""
+
+#: ../Shader_gpu.rst:3168 ../Shader_gpu.rst:3373 ../Shader_gpu.rst:3437
+msgid ""
+"If the surface pixel buffer cannot be accessed as a three-dimensional "
+"array."
+msgstr ""
+
+#: ../Shader_gpu.rst:3172
+msgid ""
+"The RGB split effect shifts color information spatially between "
+"individual channels."
+msgstr ""
+
+#: ../Shader_gpu.rst:3173
+msgid ""
+"The effect is suitable for glitch, distortion, and chromatic aberration "
+"effects."
+msgstr ""
+
+#: ../Shader_gpu.rst:3174
+msgid ""
+"Displacement values are reduced modulo the original image dimensions "
+"before GPU processing."
+msgstr ""
+
+#: ../Shader_gpu.rst:3175 ../Shader_gpu.rst:3240 ../Shader_gpu.rst:3377
+msgid "Pixel processing is performed on the GPU using CuPy and a CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:3176 ../Shader_gpu.rst:3445
+msgid ""
+"CUDA grid and block dimensions should be selected according to the image "
+"dimensions and target GPU."
+msgstr ""
+
+#: ../Shader_gpu.rst:3182
+msgid ""
+"Applies a CUDA-accelerated zoom transformation to a Pygame surface using "
+"CuPy."
+msgstr ""
+
+#: ../Shader_gpu.rst:3184
+msgid ""
+"The function exposes the input surface pixels as a three-dimensional RGB "
+"array and transfers the data to GPU memory. A CUDA kernel then processes "
+"the image in parallel, using ``(centre_x, centre_y)`` as the focal point "
+"of the zoom transformation."
+msgstr ""
+
+#: ../Shader_gpu.rst:3186
+msgid ""
+"The ``zoom`` parameter controls the scaling transformation. A value of "
+"``1.0`` leaves the image scale unchanged, while smaller positive values "
+"move pixels toward the specified zoom centre, producing an increasingly "
+"strong zoom effect."
+msgstr ""
+
+#: ../Shader_gpu.rst:3188
+msgid ""
+"Supports 24-bit RGB and 32-bit RGBA input surfaces. The processing "
+"pipeline returns a new 24-bit RGB Pygame surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:3218
+msgid ""
+"Horizontal coordinate of the zoom centre. The value is normalized to the "
+"image width before being passed to the CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:3219
+msgid ""
+"Vertical coordinate of the zoom centre. The value is normalized to the "
+"image height before being passed to the CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:3221
+msgid ""
+"CUDA block dimensions defining the number of threads contained in each "
+"block. The product of ``block_x`` and ``block_y`` must not exceed the "
+"CUDA device's maximum number of threads per block."
+msgstr ""
+
+#: ../Shader_gpu.rst:3222
+msgid ""
+"Zoom factor controlling the scaling transformation. Must be greater than "
+"``0.0`` and less than or equal to ``1.0``. A value of ``1.0`` produces no"
+" scaling, while smaller positive values increase the zoom effect. "
+"Defaults to ``1.0``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3228
+msgid "A new 24-bit RGB Pygame surface containing the zoom-transformed image."
+msgstr ""
+
+#: ../Shader_gpu.rst:3241
+msgid ""
+"The zoom transformation is centred on the coordinates specified by "
+"``centre_x`` and ``centre_y``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3242
+msgid ""
+"The centre coordinates are normalized to the corresponding image "
+"dimensions before GPU processing."
+msgstr ""
+
+#: ../Shader_gpu.rst:3244
+msgid ""
+"CUDA grid and block dimensions must be compatible with the image "
+"dimensions and the target GPU's execution limits."
+msgstr ""
+
+#: ../Shader_gpu.rst:3250
+msgid ""
+"Applies a wavelength-based RGB color map to a Pygame surface using CUDA "
+"acceleration."
+msgstr ""
+
+#: ../Shader_gpu.rst:3252
+msgid ""
+"The function exposes the source surface pixels as a three-dimensional "
+"memory view and transfers the pixel data to GPU memory. A CUDA kernel "
+"then applies the selected wavelength color map according to the "
+"accumulated RGB intensity of each pixel."
+msgstr ""
+
+#: ../Shader_gpu.rst:3254
+msgid ""
+"The ``layer_`` parameter selects the wavelength range used for color "
+"mapping:"
+msgstr ""
+
+#: ../Shader_gpu.rst:3256
+msgid "``0``: Red wavelength range."
+msgstr ""
+
+#: ../Shader_gpu.rst:3257
+msgid "``1``: Green wavelength range."
+msgstr ""
+
+#: ../Shader_gpu.rst:3258
+msgid "``2``: Blue wavelength range."
+msgstr ""
+
+#: ../Shader_gpu.rst:3260
+msgid ""
+"The function returns a new RGB Pygame surface containing the wavelength-"
+"mapped image."
+msgstr ""
+
+#: ../Shader_gpu.rst:3288
+msgid "Source Pygame surface containing the RGB pixel data."
+msgstr ""
+
+#: ../Shader_gpu.rst:3290
+msgid "CUDA thread-block dimensions defining the number of threads per block."
+msgstr ""
+
+#: ../Shader_gpu.rst:3291
+msgid ""
+"Selects the wavelength map to apply. Supported values are ``0`` for red, "
+"``1`` for green, and ``2`` for blue. Defaults to ``0``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3297
+msgid "A new RGB Pygame surface containing the wavelength-mapped image."
+msgstr ""
+
+#: ../Shader_gpu.rst:3301
+msgid ""
+"If the surface pixels cannot be exposed through a three-dimensional "
+"memory view."
+msgstr ""
+
+#: ../Shader_gpu.rst:3305
+msgid "Pixel processing is performed on the GPU using a CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:3306
+msgid "The wavelength map is selected through ``layer_``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3307
+msgid "The color mapping is based on the accumulated RGB intensity of each pixel."
+msgstr ""
+
+#: ../Shader_gpu.rst:3308
+msgid ""
+"The function returns a new surface rather than documenting an in-place "
+"modification of the source."
+msgstr ""
+
+#: ../Shader_gpu.rst:3309
+msgid ""
+"CUDA grid and block dimensions should be configured according to the "
+"image dimensions and target GPU."
+msgstr ""
+
+#: ../Shader_gpu.rst:3315
+msgid ""
+"Applies a GPU-accelerated heatmap effect to a Pygame surface using CuPy "
+"and a CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:3317
+msgid ""
+"The function exposes the input surface pixels as a three-dimensional "
+"memory view and transfers the pixel data to GPU memory as a CuPy array. A"
+" CUDA kernel then performs the heatmap transformation and generates the "
+"resulting RGB image."
+msgstr ""
+
+#: ../Shader_gpu.rst:3319
+msgid ""
+"The ``invert_`` parameter controls the direction of the heatmap color "
+"mapping. When set to ``False``, the normal heatmap mapping is applied. "
+"When set to ``True``, the color mapping is reversed."
+msgstr ""
+
+#: ../Shader_gpu.rst:3321
+msgid ""
+"Supports 24-bit RGB and 32-bit RGBA input surfaces. The original surface "
+"is not modified; the processed image is returned as a new Pygame surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:3357
+msgid ""
+"Input Pygame surface to process. Supports 24-bit RGB and 32-bit RGBA "
+"formats (3 or 4 bytes per pixel)."
+msgstr ""
+
+#: ../Shader_gpu.rst:3358 ../Shader_gpu.rst:3422
+msgid "CUDA grid dimensions used to launch the heatmap kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:3359 ../Shader_gpu.rst:3423
+msgid "CUDA block dimensions used to launch the heatmap kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:3360
+msgid ""
+"If ``True``, reverses the heatmap color mapping. If ``False``, applies "
+"the normal heatmap mapping. Defaults to ``False``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3366
+msgid "A new Pygame surface containing the heatmap-transformed RGB image."
+msgstr ""
+
+#: ../Shader_gpu.rst:3371 ../Shader_gpu.rst:3435
+msgid "If ``surface_`` does not use 3 or 4 bytes per pixel."
+msgstr ""
+
+#: ../Shader_gpu.rst:3379
+msgid "The processed result is returned as a new Pygame surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:3380
+msgid "The ``invert_`` parameter reverses the heatmap color mapping."
+msgstr ""
+
+#: ../Shader_gpu.rst:3381
+msgid ""
+"CUDA grid and block dimensions should be selected according to the input "
+"image dimensions and the capabilities of the target GPU."
+msgstr ""
+
+#: ../Shader_gpu.rst:3387
+msgid ""
+"Applies a GPU-accelerated heatmap effect directly to an existing Pygame "
+"surface using CuPy and a CUDA kernel."
+msgstr ""
+
+#: ../Shader_gpu.rst:3389
+msgid ""
+"The function accesses the surface pixel data as a three-dimensional RGB "
+"array through ``pixels3d()`` and exposes the resulting memory view to "
+"CuPy for GPU processing. The heatmap transformation is applied directly "
+"to the existing pixel buffer, modifying the original surface without "
+"creating a new Pygame surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:3391
+msgid ""
+"The ``invert_`` parameter controls the direction of the heatmap mapping. "
+"When set to ``True``, the heatmap mapping is inverted. Otherwise, the "
+"normal heatmap mapping is applied."
+msgstr ""
+
+#: ../Shader_gpu.rst:3421
+msgid ""
+"Pygame surface to process. Must use either 3 or 4 bytes per pixel (24-bit"
+" RGB or 32-bit RGBA)."
+msgstr ""
+
+#: ../Shader_gpu.rst:3424
+msgid ""
+"If ``True``, inverts the heatmap color mapping. If ``False``, applies the"
+" normal heatmap mapping. Defaults to ``False``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3430
+msgid "The function modifies ``surface_`` directly and does not return a value."
+msgstr ""
+
+#: ../Shader_gpu.rst:3441
+msgid "The pixel buffer is accessed through ``pixels3d()``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3442
+msgid ""
+"The resulting memory view is exposed to CuPy without explicitly "
+"duplicating the pixel data."
+msgstr ""
+
+#: ../Shader_gpu.rst:3443
+msgid ""
+"The heatmap transformation is performed in place, modifying the original "
+"Pygame surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:3444
+msgid "No new Pygame surface is created or returned."
+msgstr ""
+
+#: ../Shader_gpu.rst:3451
+msgid ""
+"Applies a predator vision effect to a Pygame surface using GPU "
+"acceleration."
+msgstr ""
+
+#: ../Shader_gpu.rst:3453
+msgid ""
+"The function processes the input surface using CUDA kernel execution and "
+"applies a predator-style color mapping. The colormap can optionally be "
+"inverted, and the final rendering can use a configurable Pygame RGB "
+"blending mode."
+msgstr ""
+
+#: ../Shader_gpu.rst:3455
+msgid ""
+"Bloom processing can also be controlled through the ``bloom_smooth``, "
+"``bloom_threshold``, and ``bloom_flag`` parameters."
+msgstr ""
+
+#: ../Shader_gpu.rst:3486
+msgid "Input Pygame surface to process."
+msgstr ""
+
+#: ../Shader_gpu.rst:3487
+msgid "CUDA grid dimensions used for GPU kernel execution."
+msgstr ""
+
+#: ../Shader_gpu.rst:3488
+msgid "CUDA block dimensions used for GPU kernel execution."
+msgstr ""
+
+#: ../Shader_gpu.rst:3489
+msgid "Smoothing factor controlling the bloom effect. Defaults to ``50``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3490
+msgid "Intensity threshold used for the bloom effect. Defaults to ``50``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3491
+msgid ""
+"If ``True``, inverts the colormap. If ``False``, uses the normal "
+"colormap. Defaults to ``False``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3492
+msgid ""
+"Pygame RGB blending mode used for final rendering. Defaults to "
+"``pygame.BLEND_RGB_ADD``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3493
+msgid "Flag controlling the bloom effect. Defaults to ``pygame.BLEND_RGB_ADD``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3499
+msgid "A processed Pygame surface containing the predator vision effect."
+msgstr ""
+
+#: ../Shader_gpu.rst:3503
+msgid ""
+"GPU processing uses CUDA grid and block dimensions supplied through "
+"``grid_`` and ``block_``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3504
+msgid "The colormap can be inverted using ``inv_colormap``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3505
+msgid "The final rendering blend mode is configurable through ``blend``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3506
+msgid ""
+"Bloom processing is configured through ``bloom_smooth``, "
+"``bloom_threshold``, and ``bloom_flag``."
+msgstr ""
+
+#: ../Shader_gpu.rst:3507
+msgid ""
+"The supplied documentation does not specify supported input pixel "
+"formats, parameter ranges, or possible exceptions."
+msgstr ""
+
+#: ../Shader_gpu.rst:3513
+msgid "Downscales a Pygame surface using GPU acceleration."
+msgstr ""
+
+#: ../Shader_gpu.rst:3515
+msgid ""
+"The function exposes the source surface pixel data as a three-dimensional"
+" memory view, transfers it to GPU memory as a contiguous CuPy array, and "
+"passes the resulting array to the GPU downscaling function for "
+"processing."
+msgstr ""
+
+#: ../Shader_gpu.rst:3517
+msgid ""
+"The output dimensions are explicitly specified through ``new_width`` and "
+"``new_height``. Both dimensions must be at least 1 and must not exceed "
+"the corresponding dimensions of the source surface."
+msgstr ""
+
+#: ../Shader_gpu.rst:3546
+msgid "Source Pygame surface to downscale."
+msgstr ""
+
+#: ../Shader_gpu.rst:3549
+msgid ""
+"Requested width of the output surface. Must be between 1 and the source "
+"surface width, inclusive."
+msgstr ""
+
+#: ../Shader_gpu.rst:3550
+msgid ""
+"Requested height of the output surface. Must be between 1 and the source "
+"surface height, inclusive."
+msgstr ""
+
+#: ../Shader_gpu.rst:3556
+msgid "The downscaled Pygame surface returned by the GPU processing function."
+msgstr ""
+
+#: ../Shader_gpu.rst:3560
+msgid "If the requested output dimensions are outside the source surface bounds."
+msgstr ""
+
+#: ../Shader_gpu.rst:3561
+msgid "If the surface pixels cannot be exposed as a three-dimensional array."
+msgstr ""
+
+#: ../Shader_gpu.rst:3565
+msgid "The source pixel data is accessed through a three-dimensional memory view."
+msgstr ""
+
+#: ../Shader_gpu.rst:3566
+msgid ""
+"Pixel data is transferred to GPU memory as a contiguous CuPy array before"
+" processing."
+msgstr ""
+
+#: ../Shader_gpu.rst:3567
+msgid "CUDA grid and block dimensions use ``(X, Y)`` ordering."
+msgstr ""
+
+#: ../Shader_gpu.rst:3568
+msgid "The output dimensions are determined by ``new_width`` and ``new_height``."
+msgstr ""
+

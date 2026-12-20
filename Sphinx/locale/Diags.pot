@@ -1,0 +1,150 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2024, Yoann Berenguer
+# This file is distributed under the same license as the PygameShader package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PygameShader \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 14:42+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: ../Diags.rst:2
+msgid "Diags"
+msgstr ""
+
+#: ../Diags.rst:4
+msgid ":mod:`diags.pyx`"
+msgstr ""
+
+#: ../Diags.rst:12
+msgid "Diagnoses the memory layout, address characteristics, traversal efficiency, and color properties of a three-dimensional ``uint8`` NumPy array or Cython memoryview."
+msgstr ""
+
+#: ../Diags.rst:14
+msgid "The function analyses the array's dimensions, element count, logical memory size, data address, physical address range, and address-space efficiency. It also examines strides, stride directions, negative or zero strides, C/F contiguity, memory alignment, and possible memory aliasing."
+msgstr ""
+
+#: ../Diags.rst:16
+msgid "For image data, it identifies RGB or RGBA channel layouts, calculates the expected C-contiguous strides, determines the fastest, middle, and slowest axes, and evaluates recommended traversal order and cache friendliness. It also reports SIMD and AVX2 suitability, verifies memory addresses, and displays relevant NumPy array flags."
+msgstr ""
+
+#: ../Diags.rst:18
+msgid "When ``analyze_colors=True``, the function additionally calculates the exact number of unique RGB or RGBA colors. This analysis is optional because it can be considerably more expensive than examining the memory layout."
+msgstr ""
+
+#: ../Diags.rst:20
+msgid "The ``show`` parameter controls whether the diagnostic report is printed. Color analysis is controlled independently by ``analyze_colors``."
+msgstr ""
+
+#: ../Diags.rst:22
+msgid "**Example Usage:**"
+msgstr ""
+
+#: ../Diags.rst:52
+msgid "**Parameters:**"
+msgstr ""
+
+#: ../Diags.rst:0
+msgid "Parameters"
+msgstr ""
+
+#: ../Diags.rst:54
+msgid "Three-dimensional, read-only ``uint8`` memoryview representing image data. Typical layouts are ``(height, width, 3)`` for RGB and ``(height, width, 4)`` for RGBA."
+msgstr ""
+
+#: ../Diags.rst:55
+msgid "If ``True``, prints the diagnostic report. Defaults to ``True``."
+msgstr ""
+
+#: ../Diags.rst:56
+msgid "If ``True``, calculates the exact number of unique RGB or RGBA colors. This operation is independent of ``show`` and is disabled by default."
+msgstr ""
+
+#: ../Diags.rst:58
+msgid "**Returns:**"
+msgstr ""
+
+#: ../Diags.rst:0
+msgid "Return type"
+msgstr ""
+
+#: ../Diags.rst:62
+msgid "Returns ``True`` if the input array is C-contiguous; otherwise, returns ``False``."
+msgstr ""
+
+#: ../Diags.rst:64
+msgid "**Notes:**"
+msgstr ""
+
+#: ../Diags.rst:66
+msgid "``logical_bytes`` represents the logical size of the array:"
+msgstr ""
+
+#: ../Diags.rst:68
+msgid "\\mathrm{logical\\_bytes}\n"
+"=\n"
+"\\mathrm{height}\n"
+"\\times\n"
+"\\mathrm{width}\n"
+"\\times\n"
+"\\mathrm{channels}\n"
+"\\times\n"
+"\\mathrm{itemsize}"
+msgstr ""
+
+#: ../Diags.rst:80
+msgid "``address_span`` represents the inclusive physical address range covered by the array:"
+msgstr ""
+
+#: ../Diags.rst:82
+msgid "\\operatorname{address\\_span}\n"
+"=\n"
+"\\operatorname{maximum\\_physical\\_address}\n"
+"-\n"
+"\\operatorname{minimum\\_physical\\_address}\n"
+"+ 1"
+msgstr ""
+
+#: ../Diags.rst:91
+msgid "For a normal C-contiguous image, ``logical_bytes`` and ``address_span`` are equal."
+msgstr ""
+
+#: ../Diags.rst:92
+msgid "For strided views, ``address_span`` can be larger than ``logical_bytes`` because of gaps between addressed elements."
+msgstr ""
+
+#: ../Diags.rst:93
+msgid "``address_span`` is not the size of the underlying NumPy allocation."
+msgstr ""
+
+#: ../Diags.rst:94
+msgid "For broadcasted or overlapping arrays, ``address_span`` does not represent the number of unique physical bytes accessed."
+msgstr ""
+
+#: ../Diags.rst:95
+msgid "Unique RGB and RGBA colors are represented internally using packed ``uint32`` values:"
+msgstr ""
+
+#: ../Diags.rst:97
+msgid "RGB: ``0x00BBGGRR``"
+msgstr ""
+
+#: ../Diags.rst:98
+msgid "RGBA: ``0xAABBGGRR``"
+msgstr ""
+
+#: ../Diags.rst:99
+msgid "Unique-color analysis is optional because it can be significantly more expensive than memory-layout diagnostics."
+msgstr ""
+
+#: ../Diags.rst:100
+msgid "The function is declared ``inline`` in Cython."
+msgstr ""

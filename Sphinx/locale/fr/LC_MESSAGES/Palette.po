@@ -1,0 +1,464 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2024, Yoann Berenguer
+# This file is distributed under the same license as the PygameShader
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PygameShader \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 14:42+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: fr\n"
+"Language-Team: fr <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: ../Palette.rst:2
+msgid "Palette"
+msgstr "Palette"
+
+#: ../Palette.rst:4
+msgid ":mod:`Palette.pyx`"
+msgstr ":mod:`Palette.pyx`"
+
+#: ../Palette.rst:12
+msgid ""
+"Replaces the colors of a Pygame surface with the closest matching colors "
+"from a specified RGB palette."
+msgstr ""
+"Remplace les couleurs d'une surface Pygame par les couleurs les plus "
+"proches provenant d'une palette RGB spécifiée."
+
+#: ../Palette.rst:14
+msgid ""
+"The function processes each pixel of the input surface and compares its "
+"RGB components against every color in the supplied palette. It calculates"
+" the squared Euclidean distance in RGB space and selects the palette "
+"entry with the smallest distance."
+msgstr ""
+"La fonction traite chaque pixel de la surface d'entrée et compare ses "
+"composantes RGB à chacune des couleurs de la palette fournie. Elle calcule "
+"la distance euclidienne au carré dans l'espace RGB et sélectionne "
+"l'entrée de la palette présentant la distance la plus faible."
+
+#: ../Palette.rst:16
+msgid ""
+"The selected palette color replaces the original pixel's RGB components, "
+"while the original alpha channel is preserved. The operation modifies the"
+" input surface directly, without creating a separate output surface."
+msgstr ""
+"La couleur sélectionnée dans la palette remplace les composantes RGB du "
+"pixel d'origine, tandis que son canal alpha est préservé. L'opération "
+"modifie directement la surface d'entrée, sans créer de surface de sortie "
+"distincte."
+
+#: ../Palette.rst:18 ../Palette.rst:82 ../Palette.rst:141 ../Palette.rst:186
+msgid "**Example Usage:**"
+msgstr "**Exemple d'utilisation :**"
+
+#: ../Palette.rst:42 ../Palette.rst:106 ../Palette.rst:156 ../Palette.rst:212
+msgid "**Parameters:**"
+msgstr "**Paramètres :**"
+
+#: ../Palette.rst
+msgid "Parameters"
+msgstr "Paramètres"
+
+#: ../Palette.rst:44
+msgid ""
+"Surface whose pixel colors will be modified in place. The surface must "
+"expose a writable BGRA pixel buffer."
+msgstr ""
+"Surface dont les couleurs des pixels seront modifiées en place. La "
+"surface doit exposer un tampon de pixels BGRA accessible en écriture."
+
+#: ../Palette.rst:45
+msgid ""
+"Two-dimensional palette array of shape ``(N, 3)``, containing RGB colors "
+"as unsigned 8-bit values in the range ``[0, 255]``. Each row represents "
+"one palette color in ``(R, G, B)`` order."
+msgstr ""
+"Tableau de palette à deux dimensions de forme ``(N, 3)``, contenant des "
+"couleurs RGB sous forme de valeurs non signées sur 8 bits, comprises dans "
+"l'intervalle ``[0, 255]``. Chaque ligne représente une couleur de la "
+"palette dans l'ordre ``(R, G, B)``."
+
+#: ../Palette.rst:47 ../Palette.rst:111 ../Palette.rst:163 ../Palette.rst:218
+msgid "**Returns:**"
+msgstr "**Valeur de retour :**"
+
+#: ../Palette.rst
+msgid "Return type"
+msgstr "Type de retour"
+
+#: ../Palette.rst:51
+msgid ""
+"The function modifies ``image_surface`` in place and does not return a "
+"new surface."
+msgstr ""
+"La fonction modifie ``image_surface`` en place et ne renvoie aucune "
+"nouvelle surface."
+
+#: ../Palette.rst:53 ../Palette.rst:117 ../Palette.rst:224
+msgid "**Raises:**"
+msgstr "**Exceptions :**"
+
+#: ../Palette.rst
+msgid "Raises"
+msgstr "Exceptions levées"
+
+#: ../Palette.rst:55 ../Palette.rst:119
+msgid "If ``image_surface`` is not a ``pygame.Surface``."
+msgstr "Si ``image_surface`` n'est pas une instance de ``pygame.Surface``."
+
+#: ../Palette.rst:56
+msgid "If the surface buffer cannot be accessed or is incompatible."
+msgstr "Si le tampon de la surface est inaccessible ou incompatible."
+
+#: ../Palette.rst:58 ../Palette.rst:122 ../Palette.rst:169 ../Palette.rst:229
+msgid "**Notes:**"
+msgstr "**Remarques :**"
+
+#: ../Palette.rst:60
+msgid "Color matching uses the squared Euclidean distance between RGB values."
+msgstr ""
+"La correspondance des couleurs utilise la distance euclidienne au carré "
+"entre les valeurs RGB."
+
+#: ../Palette.rst:61
+msgid ""
+"Every pixel is compared against the palette entries to find the closest "
+"color."
+msgstr ""
+"Chaque pixel est comparé aux entrées de la palette afin de trouver la "
+"couleur la plus proche."
+
+#: ../Palette.rst:62
+msgid "The original alpha channel is preserved."
+msgstr "Le canal alpha d'origine est préservé."
+
+#: ../Palette.rst:63
+msgid "The input surface must provide a writable BGRA pixel buffer."
+msgstr ""
+"La surface d'entrée doit fournir un tampon de pixels BGRA accessible en "
+"écriture."
+
+#: ../Palette.rst:64
+msgid "The palette must contain three channels per entry, ordered as RGB."
+msgstr ""
+"La palette doit contenir trois canaux par entrée, dans l'ordre RGB."
+
+#: ../Palette.rst:70
+msgid ""
+"Quantizes the colors of a Pygame surface by replacing each pixel with the"
+" nearest color from a predefined RGB palette, using the CIE L*a*b* color "
+"space for perceptual color matching."
+msgstr ""
+"Quantifie les couleurs d'une surface Pygame en remplaçant chaque pixel "
+"par la couleur la plus proche d'une palette RGB prédéfinie, en utilisant "
+"l'espace colorimétrique CIE L*a*b* pour effectuer une correspondance "
+"perceptuelle des couleurs."
+
+#: ../Palette.rst:72
+msgid ""
+"The function first converts the palette colors from sRGB to CIE L*a*b*. "
+"It then converts each image pixel to the same color space and compares it"
+" against the precomputed palette entries using the squared CIE76 color "
+"difference:"
+msgstr ""
+"La fonction convertit d'abord les couleurs de la palette de sRGB vers "
+"CIE L*a*b*. Elle convertit ensuite chaque pixel de l'image dans le même "
+"espace colorimétrique et le compare aux entrées de la palette précalculées "
+"à l'aide de la différence de couleur CIE76 au carré :"
+
+#: ../Palette.rst:74
+msgid "d^2 = (\\Delta L^*)^2 + (\\Delta a^*)^2 + (\\Delta b^*)^2"
+msgstr "d^2 = (\\Delta L^*)^2 + (\\Delta a^*)^2 + (\\Delta b^*)^2"
+
+#: ../Palette.rst:78
+msgid ""
+"The palette color with the smallest squared distance is selected and "
+"replaces the original pixel. The operation modifies the input surface in "
+"place, preserving the alpha channel when present."
+msgstr ""
+"La couleur de la palette présentant la plus petite distance au carré est "
+"sélectionnée et remplace le pixel d'origine. L'opération modifie la "
+"surface d'entrée en place et préserve le canal alpha lorsqu'il est présent."
+
+#: ../Palette.rst:80
+msgid "Pixel processing is internally parallelized using Cython's ``prange``."
+msgstr ""
+"Le traitement des pixels est parallélisé en interne à l'aide de "
+"``prange`` de Cython."
+
+#: ../Palette.rst:108
+msgid ""
+"Pygame surface whose colors will be quantized in place. Supported pixel "
+"formats are 24-bit BGR and 32-bit BGRA."
+msgstr ""
+"Surface Pygame dont les couleurs seront quantifiées en place. Les formats "
+"de pixels pris en charge sont BGR 24 bits et BGRA 32 bits."
+
+#: ../Palette.rst:109
+msgid ""
+"Two-dimensional palette array of shape ``(N, 3)``, containing unsigned "
+"8-bit RGB colors in the range ``[0, 255]``. Each row represents one "
+"palette color in ``[R, G, B]`` order."
+msgstr ""
+"Tableau de palette à deux dimensions de forme ``(N, 3)``, contenant des "
+"couleurs RGB non signées sur 8 bits, comprises dans l'intervalle "
+"``[0, 255]``. Chaque ligne représente une couleur de la palette dans "
+"l'ordre ``[R, G, B]``."
+
+#: ../Palette.rst:115
+msgid ""
+"The function modifies ``image_surface`` in place and does not return a "
+"separate surface."
+msgstr ""
+"La fonction modifie ``image_surface`` en place et ne renvoie pas de "
+"surface distincte."
+
+#: ../Palette.rst:120
+msgid ""
+"If the palette is empty, the surface pixel format is unsupported, or a "
+"writable pixel buffer cannot be obtained."
+msgstr ""
+"Si la palette est vide, si le format de pixels de la surface n'est pas "
+"pris en charge ou si aucun tampon de pixels accessible en écriture ne "
+"peut être obtenu."
+
+#: ../Palette.rst:124
+msgid ""
+"Palette colors are converted from sRGB to CIE L*a*b* once before pixel "
+"processing begins."
+msgstr ""
+"Les couleurs de la palette sont converties de sRGB vers CIE L*a*b* une "
+"seule fois, avant le début du traitement des pixels."
+
+#: ../Palette.rst:125
+msgid ""
+"Pixel comparisons are performed in perceptual CIELAB space rather than "
+"directly in RGB space."
+msgstr ""
+"Les comparaisons entre les pixels sont effectuées dans l'espace "
+"perceptuel CIELAB plutôt que directement dans l'espace RGB."
+
+#: ../Palette.rst:126
+msgid "Color matching uses the squared CIE76 distance."
+msgstr ""
+"La correspondance des couleurs utilise la distance CIE76 au carré."
+
+#: ../Palette.rst:127
+msgid "The original alpha channel is preserved when present."
+msgstr "Le canal alpha d'origine est préservé lorsqu'il est présent."
+
+#: ../Palette.rst:128
+msgid "Supported surface formats are 24-bit BGR and 32-bit BGRA."
+msgstr ""
+"Les formats de surface pris en charge sont BGR 24 bits et BGRA 32 bits."
+
+#: ../Palette.rst:129
+msgid "Pixel processing is parallelized internally using ``prange``."
+msgstr ""
+"Le traitement des pixels est parallélisé en interne à l'aide de "
+"``prange``."
+
+#: ../Palette.rst:135
+msgid ""
+"Generates a one-dimensional RGB palette by sampling the HSL color space "
+"and converting the resulting HSL colors into packed RGB values."
+msgstr ""
+"Génère une palette RGB à une dimension en échantillonnant l'espace "
+"colorimétrique HSL, puis en convertissant les couleurs HSL obtenues en "
+"valeurs RGB empaquetées."
+
+#: ../Palette.rst:137
+msgid ""
+"The function creates ``palette_size`` colors using the underlying "
+"Cython/C routine ``make_palette_c()``. The hue component is multiplied by"
+" ``hue_scale``, while saturation remains fixed at the supplied "
+"``saturation`` value. Lightness is varied according to "
+"``lightness_scale``."
+msgstr ""
+"La fonction crée ``palette_size`` couleurs à l'aide de la routine "
+"Cython/C sous-jacente ``make_palette_c()``. La composante de teinte est "
+"multipliée par ``hue_scale``, tandis que la saturation reste fixée à la "
+"valeur ``saturation`` fournie. La luminosité varie en fonction de "
+"``lightness_scale``."
+
+#: ../Palette.rst:139
+msgid ""
+"The function acts as a lightweight Python wrapper around the underlying "
+"implementation and returns the generated palette as a NumPy array without"
+" copying the data."
+msgstr ""
+"La fonction sert de wrapper Python léger autour de l'implémentation "
+"sous-jacente et renvoie la palette générée sous forme de tableau NumPy, "
+"sans copier les données."
+
+#: ../Palette.rst:158
+msgid "Number of RGB colors to generate."
+msgstr "Nombre de couleurs RGB à générer."
+
+#: ../Palette.rst:159
+msgid ""
+"Scaling factor applied to the hue component. Larger values produce more "
+"hue cycles across the palette."
+msgstr ""
+"Facteur d'échelle appliqué à la composante de teinte. Des valeurs plus "
+"élevées produisent davantage de cycles de teinte dans la palette."
+
+#: ../Palette.rst:160
+msgid ""
+"Saturation value in the range ``[0.0, 255.0]``. Values outside this range"
+" are handled by the underlying implementation."
+msgstr ""
+"Valeur de saturation comprise dans l'intervalle ``[0.0, 255.0]``. Les "
+"valeurs situées en dehors de cet intervalle sont traitées par "
+"l'implémentation sous-jacente."
+
+#: ../Palette.rst:161
+msgid "Scaling factor applied to the lightness component."
+msgstr "Facteur d'échelle appliqué à la composante de luminosité."
+
+#: ../Palette.rst:167
+msgid ""
+"A one-dimensional NumPy array of type ``uint8`` containing the generated "
+"packed RGB color values."
+msgstr ""
+"Un tableau NumPy à une dimension de type ``uint8`` contenant les valeurs "
+"RGB empaquetées générées."
+
+#: ../Palette.rst:171
+msgid ""
+"Palette generation is performed by the underlying ``make_palette_c()`` "
+"Cython/C routine."
+msgstr ""
+"La génération de la palette est effectuée par la routine Cython/C "
+"sous-jacente ``make_palette_c()``."
+
+#: ../Palette.rst:172
+msgid ""
+"The returned NumPy array references the memory produced by the underlying"
+" routine; the palette data is not copied."
+msgstr ""
+"Le tableau NumPy renvoyé référence la mémoire produite par la routine "
+"sous-jacente ; les données de la palette ne sont pas copiées."
+
+#: ../Palette.rst:173
+msgid ""
+"The palette is suitable for fast color lookup in rendering, "
+"visualization, image processing, and procedural graphics applications."
+msgstr ""
+"Cette palette convient à la recherche rapide de couleurs dans les "
+"applications de rendu, de visualisation, de traitement d'images et de "
+"graphisme procédural."
+
+#: ../Palette.rst:174
+msgid "The function is declared ``inline`` for efficient execution."
+msgstr ""
+"La fonction est déclarée ``inline`` afin d'assurer une exécution efficace."
+
+#: ../Palette.rst:180
+msgid ""
+"Creates a Pygame surface from a one-dimensional array of packed 32-bit "
+"RGB palette values."
+msgstr ""
+"Crée une surface Pygame à partir d'un tableau à une dimension de valeurs "
+"de palette RGB empaquetées sur 32 bits."
+
+#: ../Palette.rst:182
+msgid ""
+"Each palette entry is unpacked into its individual 8-bit red, green, and "
+"blue components to create an intermediate RGB image that is one pixel "
+"wide and contains one row per palette color. The intermediate image is "
+"then scaled to the requested dimensions using Pygame's "
+"``pygame.transform.smoothscale()``."
+msgstr ""
+"Chaque entrée de la palette est décomposée en ses composantes rouge, "
+"verte et bleue de 8 bits afin de créer une image RGB intermédiaire d'un "
+"pixel de largeur, comportant une ligne par couleur de la palette. Cette "
+"image intermédiaire est ensuite redimensionnée aux dimensions demandées "
+"à l'aide de ``pygame.transform.smoothscale()`` de Pygame."
+
+#: ../Palette.rst:184
+msgid "The resulting surface displays the palette colors as a vertical gradient."
+msgstr ""
+"La surface obtenue affiche les couleurs de la palette sous forme de "
+"dégradé vertical."
+
+#: ../Palette.rst:214
+msgid ""
+"One-dimensional contiguous array containing packed 32-bit RGB color "
+"values. Each entry represents one palette color."
+msgstr ""
+"Tableau contigu à une dimension contenant des valeurs de couleur RGB "
+"empaquetées sur 32 bits. Chaque entrée représente une couleur de la "
+"palette."
+
+#: ../Palette.rst:215
+msgid "Width of the output surface in pixels. Must be greater than zero."
+msgstr ""
+"Largeur de la surface de sortie en pixels. Doit être supérieure à zéro."
+
+#: ../Palette.rst:216
+msgid "Height of the output surface in pixels. Must be greater than zero."
+msgstr ""
+"Hauteur de la surface de sortie en pixels. Doit être supérieure à zéro."
+
+#: ../Palette.rst:222
+msgid ""
+"A Pygame surface containing the palette colors arranged as a vertical "
+"gradient and scaled to the requested ``(width, height)`` dimensions."
+msgstr ""
+"Une surface Pygame contenant les couleurs de la palette disposées sous "
+"forme de dégradé vertical et redimensionnées aux dimensions "
+"``(width, height)`` demandées."
+
+#: ../Palette.rst:226
+msgid ""
+"If ``palette_c`` is empty or if ``width`` or ``height`` is less than or "
+"equal to zero."
+msgstr ""
+"Si ``palette_c`` est vide ou si ``width`` ou ``height`` est inférieur "
+"ou égal à zéro."
+
+#: ../Palette.rst:227
+msgid "If the Pygame surface cannot be created."
+msgstr "Si la surface Pygame ne peut pas être créée."
+
+#: ../Palette.rst:231
+msgid ""
+"Each packed RGB value is unpacked into separate 8-bit red, green, and "
+"blue components."
+msgstr ""
+"Chaque valeur RGB empaquetée est décomposée en composantes rouge, verte "
+"et bleue distinctes de 8 bits."
+
+#: ../Palette.rst:232
+msgid ""
+"Color unpacking is performed without holding the Python Global "
+"Interpreter Lock (GIL)."
+msgstr ""
+"La décomposition des couleurs est effectuée sans conserver le verrou "
+"global de l'interpréteur Python (GIL)."
+
+#: ../Palette.rst:233
+msgid "An intermediate one-pixel-wide RGB image is created from the palette."
+msgstr ""
+"Une image RGB intermédiaire d'un pixel de largeur est créée à partir de "
+"la palette."
+
+#: ../Palette.rst:234
+msgid "The output surface is generated using ``pygame.transform.smoothscale()``."
+msgstr ""
+"La surface de sortie est générée à l'aide de "
+"``pygame.transform.smoothscale()``."
+
