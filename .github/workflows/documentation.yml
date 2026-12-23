@@ -5,10 +5,12 @@ on:
   push:
     branches:
       - main
+      - develop
 
   pull_request:
     branches:
       - main
+      - develop
 
   workflow_dispatch:
 
@@ -37,7 +39,8 @@ jobs:
           if [ -f Sphinx/requirements.txt ]; then
             python -m pip install -r Sphinx/requirements.txt
           else
-            python -m pip install sphinx
+            python -m pip install sphinx sphinxcontrib-youtube sphinx-intl
+            python -m pip install sphinxcontrib-video sphinx-rtd-theme sphinx-autodoc-typehints sphinx-copybutton myst-parser
           fi
 
       - name: Build Sphinx HTML
@@ -54,7 +57,7 @@ jobs:
     name: Deploy to GitHub Pages
     needs: build
 
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    if: github.event_name != 'pull_request' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/develop')
 
     runs-on: ubuntu-latest
 
