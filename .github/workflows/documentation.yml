@@ -38,6 +38,7 @@ jobs:
             python -m pip install -r Sphinx/requirements.txt
           else
             python -m pip install sphinx
+            python -m pip install sphinxcontrib-video sphinx-rtd-theme sphinx-autodoc-typehints sphinx-copybutton myst-parser
           fi
 
       - name: Build Sphinx HTML
