@@ -1,13 +1,12 @@
 # PygameShader Documentation
 
-[![Build and Deploy Sphinx Documentation](https://github.com/yoyoberenguer/PygameShader_Documentation/actions/workflows/documentation.yml/badge.svg?branch=develop&event=deployment_status)](https://github.com/yoyoberenguer/PygameShader_Documentation/actions/workflows/documentation.yml)
-[![Build and Deploy Sphinx Documentation](https://github.com/yoyoberenguer/PygameShader_Documentation/actions/workflows/documentation.yml/badge.svg?branch=develop&event=deployment)](https://github.com/yoyoberenguer/PygameShader_Documentation/actions/workflows/documentation.yml)
-[![Build and Deploy Sphinx Documentation](https://github.com/yoyoberenguer/PygameShader_Documentation/actions/workflows/documentation.yml/badge.svg?branch=main)](https://github.com/yoyoberenguer/PygameShader_Documentation/actions/workflows/documentation.yml)
+[![Documentation - develop](https://github.com/yoyoberenguer/PygameShader_Documentation/actions/workflows/documentation.yml/badge.svg?branch=develop&event=push)](https://github.com/yoyoberenguer/PygameShader_Documentation/actions/workflows/documentation.yml)
+[![Documentation - main](https://github.com/yoyoberenguer/PygameShader_Documentation/actions/workflows/documentation.yml/badge.svg?branch=main&event=push)](https://github.com/yoyoberenguer/PygameShader_Documentation/actions/workflows/documentation.yml)
 <br>
 ![GitHub stars](https://img.shields.io/github/stars/yoyoberenguer/PygameShader_Documentation?style=plastic)
 ![GitHub forks](https://img.shields.io/github/forks/yoyoberenguer/PygameShader_Documentation?style=plastic)
 ![GitHub issues](https://img.shields.io/github/issues/yoyoberenguer/PygameShader_Documentation?style=plastic)
-![GitHub last commit](https://img.shields.io/github/last-commit/yoyoberenguer/PygameShader_Documentation?plastic)
+![GitHub last commit](https://img.shields.io/github/last-commit/yoyoberenguer/PygameShader_Documentation?style=plastic)
 
 
 This repository contains the source files used to generate the **PygameShader documentation** with [Sphinx](https://www.sphinx-doc.org/).
