@@ -1,0 +1,6 @@
+sphinx
+sphinx-rtd-theme
+sphinxcontrib-youtube
+sphinx-autodoc-typehints
+sphinx-copybutton
+myst-parser
